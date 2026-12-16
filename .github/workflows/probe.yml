@@ -12,11 +12,12 @@ jobs:
           python3 - <<'PY'
           import re,html
           t=open('p.html',encoding='utf-8',errors='ignore').read()
-          m=re.search(r'(?s)<div[^>]*class="[^"]*(board_txt_area|fr-view|post_content|_board_view)[^"]*"[^>]*>(.*?)</div>\s*</div>',t)
-          body=m.group(2) if m else t
-          print('imgs:',re.findall(r'<img[^>]+src="([^"]+)"',body)[:10])
-          tx=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',body);tx=html.unescape(re.sub(r'<[^>]+>','\n',tx))
+          print('size',len(t))
+          print('imgs:',sorted(set(re.findall(r'(https://cdn\.imweb\.me/(?:upload|thumbnail)/[^"\' )]+)',t)))[:15])
+          tx=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',t);tx=html.unescape(re.sub(r'<[^>]+>','\n',tx))
           lines=[l.strip() for l in tx.splitlines() if l.strip()]
-          i=next((k for k,l in enumerate(lines) if '2026. 12. 17' in l),0)
-          print('\n'.join(lines[i:i+120]))
+          hits=[k for k,l in enumerate(lines) if re.search(r'\d{1,2}:\d{2}|12\. ?17|S관',l)]
+          print('hits',hits[:20])
+          s=max(0,(hits[0] if hits else 0)-5)
+          print('\n'.join(lines[s:s+150]))
           PY
