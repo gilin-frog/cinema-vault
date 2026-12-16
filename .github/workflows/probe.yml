@@ -6,12 +6,16 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0"
-          for u in https://laikacinema.imweb.me/sitemap.xml https://www.seoulfilmcenter.com/sitemap.xml; do echo "===== $u"; curl -sL -m 30 -A "$UA" "$u" | head -c 4000; echo; done
-          for u in https://laikacinema.imweb.me/ https://www.seoulfilmcenter.com/; do
-            echo "===== LINKS $u"
-            curl -sL -m 30 -A "$UA" "$u" | grep -oE '(href|src|action)="[^"]+"' | sort -u | grep -viE '\.(png|jpg|jpeg|gif|svg|woff2?|ico|css)' | head -120
-            echo "===== TEXT $u"
-            curl -sL -m 30 -A "$UA" "$u" | python3 -c "import sys,re,html;t=sys.stdin.read();t=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',t);t=re.sub(r'<[^>]+>','\n',t);t=html.unescape(t);print('\n'.join(l.strip() for l in t.splitlines() if l.strip())[:6000])"
-            echo "===== SCRIPT HINTS $u"
-            curl -sL -m 30 -A "$UA" "$u" | grep -oE "[\"'](/[A-Za-z0-9_/.-]*(api|ajax|schedule|movie|time)[A-Za-z0-9_/.?=&-]*)[\"']" | sort -u | head -60
-          done
+          T='import sys,re,html;t=sys.stdin.read();t=re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>"," ",t);t=re.sub(r"<[^>]+>","\n",t);t=html.unescape(t);print("\n".join(l.strip() for l in t.splitlines() if l.strip())[:5000])'
+          echo "===== LAIKA /schedule links"
+          curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/schedule | grep -oE 'href="[^"]*(idx|bmode)[^"]*"' | sort -u | head -20
+          P=$(curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/schedule | grep -oE 'href="[^"]*bmode=view[^"]*"' | head -1 | sed 's/href="//;s/"$//;s/&amp;/\&/g')
+          echo "===== LAIKA first post: $P"
+          curl -sL -m 30 -A "$UA" "https://laikacinema.imweb.me$P" > post.html
+          python3 -c "$T" < post.html
+          echo "===== LAIKA post images"
+          grep -oE 'src="[^"]*(cdn|upload)[^"]*"' post.html | head -10
+          echo "===== SFC index.do links"
+          curl -sL -m 30 -A "$UA" https://www.seoulfilmcenter.com/index.do | grep -oE '(href|src)="[^"]+"' | grep -viE '\.(png|jpg|svg|css|woff)' | sort -u | head -80
+          echo "===== SFC dtryx-booking.js"
+          curl -sL -m 30 -A "$UA" https://www.seoulfilmcenter.com/resource/cmm/dtryx/dtryx-booking.js | head -c 5000
