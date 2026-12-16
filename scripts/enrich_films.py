@@ -126,8 +126,8 @@ def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=fr
 
 
 def main(vault):
-    kobis_key = os.environ.get("KOBIS_API_KEY", "")
-    tmdb_key = os.environ.get("TMDB_API_KEY", "")
+    kobis_key = os.environ.get("KOBIS_API_KEY", "").strip().strip("\"'")
+    tmdb_key = os.environ.get("TMDB_API_KEY", "").strip().strip("\"'")
     changed = 0
     for path in sorted((Path(vault) / "films").glob("*.md")):
         try:
