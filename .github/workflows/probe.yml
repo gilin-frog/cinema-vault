@@ -6,16 +6,11 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0"
-          T='import sys,re,html;t=sys.stdin.read();t=re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>"," ",t);t=re.sub(r"<[^>]+>","\n",t);t=html.unescape(t);print("\n".join(l.strip() for l in t.splitlines() if l.strip())[:5000])'
-          echo "===== LAIKA /schedule links"
-          curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/schedule | grep -oE 'href="[^"]*(idx|bmode)[^"]*"' | sort -u | head -20
-          P=$(curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/schedule | grep -oE 'href="[^"]*bmode=view[^"]*"' | head -1 | sed 's/href="//;s/"$//;s/&amp;/\&/g')
-          echo "===== LAIKA first post: $P"
-          curl -sL -m 30 -A "$UA" "https://laikacinema.imweb.me$P" > post.html
-          python3 -c "$T" < post.html
-          echo "===== LAIKA post images"
-          grep -oE 'src="[^"]*(cdn|upload)[^"]*"' post.html | head -10
-          echo "===== SFC index.do links"
-          curl -sL -m 30 -A "$UA" https://www.seoulfilmcenter.com/index.do | grep -oE '(href|src)="[^"]+"' | grep -viE '\.(png|jpg|svg|css|woff)' | sort -u | head -80
-          echo "===== SFC dtryx-booking.js"
-          curl -sL -m 30 -A "$UA" https://www.seoulfilmcenter.com/resource/cmm/dtryx/dtryx-booking.js | head -c 5000
+          T='import sys,re,html;t=sys.stdin.read();t=re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>"," ",t);t=re.sub(r"<[^>]+>","\n",t);t=html.unescape(t);print("\n".join(l.strip() for l in t.splitlines() if l.strip())[:4000])'
+          B=https://www.seoulfilmcenter.com
+          echo "===== SFC cal TEXT"; curl -sL -m 30 -A "$UA" "$B/total/cal.do?key=2509190001" | python3 -c "$T"
+          echo "===== SFC cal ajax/script"; curl -sL -m 30 -A "$UA" "$B/total/cal.do?key=2509190001" | grep -oE "(url|action)\s*[:=]\s*[\"'][^\"']+[\"']|[\"']/[a-zA-Z/]+\.(do|json)[^\"']*[\"']" | sort -u | head -40
+          echo "===== SFC mvi view TEXT"; curl -sL -m 30 -A "$UA" "$B/mvi/view.do?MovieCd=030348&key=2508270008&sc_mviSeCd=001" | python3 -c "$T"
+          echo "===== SFC mvi view ajax"; curl -sL -m 30 -A "$UA" "$B/mvi/view.do?MovieCd=030348&key=2508270008&sc_mviSeCd=001" | grep -oE "(url|action)\s*[:=]\s*[\"'][^\"']+[\"']|[\"']/[a-zA-Z/]+\.(do|json)[^\"']*[\"']|dtryx[^\"' ]{0,80}" | sort -u | head -40
+          echo "===== LAIKA schedule raw post links"
+          curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/schedule | grep -oE '(href|data-[a-z-]+|onclick)="[^"]*(idx|view|post)[^"]*"' | sort -u | head -20
