@@ -17,6 +17,7 @@ from vaultlib import FRONT, split_note  # noqa: E402
 import yaml  # noqa: E402
 
 KOBIS_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieInfo.json"
+KOBIS_LIST_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieList.json"
 TMDB_SEARCH = "https://api.themoviedb.org/3/search/movie"
 POSTER_BASE = "https://image.tmdb.org/t/p/w185"
 MAX_CAST = 4
@@ -86,6 +87,29 @@ def norm(s):
     return re.sub(r"[\W_]+", "", (s or "").lower())
 
 
+def find_kobis_code(data, key):
+    """Look up a KOBIS code by Korean title. Returns '' unless the match is safe:
+    exactly one same-title film, or one whose open date matches the note."""
+    title = data.get("title_ko") or ""
+    if not title:
+        return ""
+    res = get_json(KOBIS_LIST_URL, {"key": key, "movieNm": title, "itemPerPage": 50})
+    if "faultInfo" in res:
+        fault = res["faultInfo"]
+        raise RuntimeError(f"KOBIS 오류 {fault.get('errorCode')}: {fault.get('message')}")
+    hits = [m for m in res.get("movieListResult", {}).get("movieList", [])
+            if norm(m.get("movieNm")) == norm(title)]
+    if len(hits) == 1:
+        return hits[0].get("movieCd", "")
+    date = str(data.get("release_kr") or "").replace("-", "")
+    month = date[:6] or str(data.get("release_month") or "").replace("-", "")
+    for prefix in [p for p in (date, month) if p]:
+        same = [m for m in hits if (m.get("openDt") or "").startswith(prefix)]
+        if len(same) == 1:
+            return same[0].get("movieCd", "")
+    return ""
+
+
 def from_tmdb(data, key):
     """Search TMDB; accept only an exact title match to avoid wrong posters."""
     wanted = {norm(data.get("title_en")), norm(data.get("title_ko"))} - {""}
@@ -103,7 +127,8 @@ def from_tmdb(data, key):
     return {}
 
 
-def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=from_tmdb):
+def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=from_tmdb,
+                lookup_code=find_kobis_code):
     text = path.read_text(encoding="utf-8")
     front, _ = split_note(text)
     data = yaml.safe_load(front) or {}
@@ -111,6 +136,10 @@ def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=fr
         return []
     found = {}
     code = str(data.get("kobis_code") or "").strip()
+    if kobis_key and not code:
+        code = lookup_code(data, kobis_key)
+        if code:
+            found["kobis_code"] = code
     if kobis_key and code:
         found.update({k: v for k, v in fetch_kobis(code, kobis_key).items() if not is_empty(v)})
     merged = dict(data)

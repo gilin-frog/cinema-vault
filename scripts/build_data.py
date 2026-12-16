@@ -97,7 +97,13 @@ def compat(films):
     weeks = {}
     for f in films:
         date = f.get("release_kr") or ""
-        month = date[:7] if re.match(r"^\d{4}-\d{2}", date) else "미정"
+        planned = str(f.get("release_month") or "")
+        if re.match(r"^\d{4}-\d{2}", date):
+            month = date[:7]
+        elif re.match(r"^\d{4}-\d{2}$", planned):
+            month = planned
+        else:
+            month = "미정"
         weeks.setdefault(month, []).append({
             "title": f.get("title_en") or "",
             "titleKo": f.get("title_ko") or f["id"],
