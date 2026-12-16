@@ -6,11 +6,17 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0"
-          T='import sys,re,html;t=sys.stdin.read();t=re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>"," ",t);t=re.sub(r"<[^>]+>","\n",t);t=html.unescape(t);print("\n".join(l.strip() for l in t.splitlines() if l.strip())[:4000])'
-          B=https://www.seoulfilmcenter.com
-          echo "===== SFC cal TEXT"; curl -sL -m 30 -A "$UA" "$B/total/cal.do?key=2509190001" | python3 -c "$T"
-          echo "===== SFC cal ajax/script"; curl -sL -m 30 -A "$UA" "$B/total/cal.do?key=2509190001" | grep -oE "(url|action)\s*[:=]\s*[\"'][^\"']+[\"']|[\"']/[a-zA-Z/]+\.(do|json)[^\"']*[\"']" | sort -u | head -40
-          echo "===== SFC mvi view TEXT"; curl -sL -m 30 -A "$UA" "$B/mvi/view.do?MovieCd=030348&key=2508270008&sc_mviSeCd=001" | python3 -c "$T"
-          echo "===== SFC mvi view ajax"; curl -sL -m 30 -A "$UA" "$B/mvi/view.do?MovieCd=030348&key=2508270008&sc_mviSeCd=001" | grep -oE "(url|action)\s*[:=]\s*[\"'][^\"']+[\"']|[\"']/[a-zA-Z/]+\.(do|json)[^\"']*[\"']|dtryx[^\"' ]{0,80}" | sort -u | head -40
-          echo "===== LAIKA schedule raw post links"
-          curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/schedule | grep -oE '(href|data-[a-z-]+|onclick)="[^"]*(idx|view|post)[^"]*"' | sort -u | head -20
+          U='https://laikacinema.imweb.me/schedule/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177033320&t=board'
+          curl -sL -m 30 -A "$UA" "$U" > p.html
+          echo "===== POST BODY"
+          python3 - <<'PY'
+          import re,html
+          t=open('p.html',encoding='utf-8',errors='ignore').read()
+          m=re.search(r'(?s)<div[^>]*class="[^"]*(board_txt_area|fr-view|post_content|_board_view)[^"]*"[^>]*>(.*?)</div>\s*</div>',t)
+          body=m.group(2) if m else t
+          print('imgs:',re.findall(r'<img[^>]+src="([^"]+)"',body)[:10])
+          tx=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',body);tx=html.unescape(re.sub(r'<[^>]+>','\n',tx))
+          lines=[l.strip() for l in tx.splitlines() if l.strip()]
+          i=next((k for k,l in enumerate(lines) if '2026. 12. 17' in l),0)
+          print('\n'.join(lines[i:i+120]))
+          PY
