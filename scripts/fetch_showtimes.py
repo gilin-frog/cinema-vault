@@ -1,0 +1,106 @@
+"""디트릭스 상영시간표 수집기 (사용자 PC에서 하루 한 번 실행).
+
+theaters/ 노트 중 booking_platform이 "디트릭스"이고 booking_url에 CinemaCd가 있는 극장의
+오늘부터 7일 뒤까지 상영시간표를 받아 data/showtimes/<극장이름>.json 으로 저장한다.
+Obsidian Git이 이 파일을 GitHub로 올리면, 사이트 데이터 빌드가 이어서 돈다.
+
+추가 설치 없이 Python 기본 기능만 쓴다. 남은 좌석 수는 매번 바뀌므로 저장하지 않는다.
+"""
+import datetime as dt
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+VAULT = Path(__file__).resolve().parent.parent
+OUT = VAULT / "data" / "showtimes"
+API = "https://www.dtryx.com/cinema/showseq_list.do"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "Referer": "https://www.dtryx.com/"}
+DAYS = 8
+KST = dt.timezone(dt.timedelta(hours=9))
+
+
+def front_value(text, key):
+    m = re.search(rf"^{key}:[ \t]*(.*)$", text, re.M)
+    if not m:
+        return ""
+    return m.group(1).strip().strip("\"'")
+
+
+def dtryx_theaters():
+    for path in sorted((VAULT / "theaters").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        if front_value(text, "booking_platform") != "디트릭스":
+            continue
+        url = front_value(text, "booking_url")
+        q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlparse(url).query).items()}
+        if not q.get("cinemacd"):
+            continue
+        yield {
+            "name": front_value(text, "name") or path.stem,
+            "cgid": q.get("cgid") or q.get("companyguid", ""),
+            "brand": q.get("brandcd", ""),
+            "cinema": q["cinemacd"],
+        }
+
+
+def fetch_day(t, day):
+    params = {"cgid": t["cgid"], "ssid": "", "tokn": "", "BrandCd": t["brand"],
+              "CinemaCd": t["cinema"], "PlaySDT": day, "_": int(time.time() * 1000)}
+    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    rows = []
+    for o in data.get("Showseqlist") or []:
+        rows.append({
+            "date": day,
+            "start": o.get("StartTime", ""),
+            "end": o.get("EndTime", ""),
+            "title": (o.get("MovieNm") or "").strip(),
+            "dtryx_movie": o.get("MovieCd", ""),
+            "screen": o.get("ScreenNm", ""),
+            "info": o.get("ScreeningInfo", ""),
+            "format": o.get("DisplayTypeDetailNm", ""),
+            "seats": o.get("TotalSeatCnt"),
+        })
+    return rows, ("Showseqlist" in data)
+
+
+def main():
+    today = dt.datetime.now(KST).date()
+    days = [(today + dt.timedelta(days=i)).isoformat() for i in range(DAYS)]
+    OUT.mkdir(parents=True, exist_ok=True)
+    log = [f"실행: {dt.datetime.now(KST):%Y-%m-%d %H:%M} KST"]
+    theaters = list(dtryx_theaters())
+    if not theaters:
+        log.append("디트릭스 예매 링크가 있는 극장이 없습니다.")
+    for t in theaters:
+        shows, errors, empty_shape = [], [], 0
+        for day in days:
+            try:
+                rows, ok = fetch_day(t, day)
+                shows += rows
+                empty_shape += 0 if ok else 1
+            except Exception as e:
+                errors.append(f"{day}: {e}")
+            time.sleep(1)
+        if errors and not shows:
+            log.append(f"FAIL {t['name']}: {errors[0]}")
+            continue
+        doc = {"theater": t["name"], "source": "디트릭스", "from": days[0], "to": days[-1],
+               "fetched_at": dt.datetime.now(KST).isoformat(timespec="minutes"), "shows": shows}
+        (OUT / f"{t['name']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+        note = f" (응답 형식 다름 {empty_shape}일)" if empty_shape else ""
+        note += f" (오류 {len(errors)}일)" if errors else ""
+        log.append(f"OK   {t['name']}: {len(shows)}회차{note}")
+    (OUT / "_last_run.txt").write_text("\n".join(log), encoding="utf-8")
+    print("\n".join(log))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

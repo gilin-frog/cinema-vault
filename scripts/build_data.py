@@ -150,6 +150,12 @@ def main(vault, out):
     films = sorted(items["film"].values(), key=lambda d: d["id"])
     (out / "newsletter_compat.json").write_text(
         json.dumps(compat(films), ensure_ascii=False), encoding="utf-8")
+    showtimes = []
+    for path in sorted((Path(vault) / "data" / "showtimes").glob("*.json")):
+        if not path.name.startswith("_"):
+            showtimes.append(json.loads(path.read_text(encoding="utf-8")))
+    (out / "showtimes.json").write_text(
+        json.dumps(showtimes, ensure_ascii=False), encoding="utf-8")
     report["generated_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     report["counts"] = {name: len(items[kind]) for kind, name in names.items()}
     (out / "report.json").write_text(

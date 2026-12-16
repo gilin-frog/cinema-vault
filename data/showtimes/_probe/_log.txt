@@ -1,9 +1,0 @@
-OK   robots.txt (23 chars)
-OK   laika_cinema_main.html (58127 chars)
-OK   sfc_booking_index.html (2832 chars)
-OK   sfc_booking_list.html (2663 chars)
-OK   js_00.js https://www.dtryx.com/resources/js/app.js
-OK   js_01.js https://www.dtryx.com/resources/js/app.js?v=1797408165587
-OK   js_02.js https://www.dtryx.com/resources/js/front.js
-OK   js_03.js https://www.dtryx.com/resources/js/front.js?v=1797408165587
-OK   js_04.js https://www.dtryx.com/resources/js/scrollbar.js

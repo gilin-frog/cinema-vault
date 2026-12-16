@@ -10,6 +10,7 @@ on:
       - "programs/**"
       - "curation/**"
       - "newsletter/**"
+      - "data/showtimes/*.json"
       - "scripts/**"
       - ".github/workflows/build.yml"
   workflow_dispatch:
