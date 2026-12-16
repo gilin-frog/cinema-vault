@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>디트릭스</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="title" content="디트릭스 영화예매, 박스오피스, 독립예술영화, 영화관정보, 이벤트, 매거진 제공">
+	<meta name="description" content="일반영화 및 독립예술영화 예매, 다양한 영화와 영화관 소식을 디트릭스에서 만나보세요.">
+	<meta property="og:title" content="디트릭스 영화예매, 박스오피스, 독립예술영화, 영화관정보, 이벤트, 매거진 제공">
+	<meta property="og:description" content="일반영화 및 독립예술영화 예매, 다양한 영화와 영화관 소식을 디트릭스에서 만나보세요.">
+	<link rel="stylesheet" type="text/css" href="/resources/css/swiper.min.css">
+	<link rel="stylesheet" type="text/css" href="/resources/css/front.css">
+	<script type="text/javascript" src="/resources/js/jquery-1.11.3.min.js"></script>
+	<script type="text/javascript" src="/resources/js/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/resources/js/jquery.number.min.js"></script>
+	<script type="text/javascript" src="/resources/js/jquery.cookie.min.js"></script>
+	<script type="text/javascript" src="/resources/js/scrollbar.js"></script>
+	<script type="text/javascript" src="/resources/js/swiper.min.js"></script>
+	<script type="text/javascript" src="/resources/js/front.js"></script>
+	<script type="text/javascript" src="/resources/js/app.js"></script>
+</head>
+<body>
+	<script type="text/javascript">
+sessionStorage.setItem("cgid","E2AFD380-1E53-4DC4-919C-16A72BB33ECC");
+sessionStorage.setItem("ssid","");
+sessionStorage.setItem("tokn","");
+goLink("/reserve/cinema.do", "TimeTableMovieCd=&TimeTableCinemaCd=000160&TimeTableScreenCd=&TimeTablePlaySDT=&TimeTableShowSeq=");
+</script><div class="modal" id="mAlert">
+		<div class="modal-dialog" style="max-width:340px">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h4>알림</h4>
+					<button type="button" class="close-modal" onclick="$('#mAlert').modal({show:0});">닫기</button>
+				</div>
+				<div class="modal-body">
+					<div class="modal-txt">
+					</div>
+					<div class="modal-bottom text-right">
+						<button type="button" class="btn-modal2 close-modal" onclick="$('#mAlert').modal({show:0});">확인</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="modal" id="oAlert">
+		<div class="modal-dialog" style="width:340px">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h4>알림</h4>
+					<button type="button" class="close-modal" onclick="closeModal('oAlert');">닫기</button>
+				</div>
+				<div class="modal-body">
+					<div class="modal-txt">
+					</div>
+					<div class="modal-bottom text-right">
+						<button type="button" class="btn-modal2 close-modal" onclick="closeModal('oAlert');">확인</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
