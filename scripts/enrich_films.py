@@ -62,6 +62,9 @@ def set_empty_fields(text, updates):
 
 def from_kobis(code, key):
     info = get_json(KOBIS_URL, {"key": key, "movieCd": code})
+    if "faultInfo" in info:
+        fault = info["faultInfo"]
+        raise RuntimeError(f"KOBIS 오류 {fault.get('errorCode')}: {fault.get('message')}")
     movie = info.get("movieInfoResult", {}).get("movieInfo") or {}
     if not movie:
         return {}
