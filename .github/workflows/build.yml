@@ -1,0 +1,62 @@
+# Vault -> site JSON. Runs whenever notes change, and after the daily auto-fill.
+name: 사이트 데이터 만들기
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "films/**"
+      - "theaters/**"
+      - "programs/**"
+      - "curation/**"
+      - "newsletter/**"
+      - "scripts/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      NEWSLETTER_TOKEN:
+        required: true
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 노트를 JSON으로 변환
+        run: |
+          pip install pyyaml
+          python scripts/build_data.py . out
+
+      - name: 사이트 저장소 가져오기
+        uses: actions/checkout@v4
+        with:
+          repository: gilin-frog/Newsletter
+          token: ${{ secrets.NEWSLETTER_TOKEN }}
+          path: site
+
+      - name: 사이트 저장소에 데이터 올리기
+        run: |
+          mkdir -p site/data
+          cp out/*.json site/data/
+          cd site
+          git config user.name "cinema-vault bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "바뀐 데이터 없음"
+          else
+            git commit -m "데이터 업데이트 (cinema-vault ${GITHUB_SHA::7})"
+            git push
+          fi

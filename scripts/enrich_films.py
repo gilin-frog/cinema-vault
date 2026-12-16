@@ -1,0 +1,142 @@
+"""Fill EMPTY fields in film notes from KOBIS and TMDB. Never overwrites a value.
+
+Usage: python enrich_films.py <vault_dir>
+Env: KOBIS_API_KEY, TMDB_API_KEY (either may be missing; that source is skipped)
+"""
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from vaultlib import FRONT, split_note  # noqa: E402
+
+import yaml  # noqa: E402
+
+KOBIS_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieInfo.json"
+TMDB_SEARCH = "https://api.themoviedb.org/3/search/movie"
+POSTER_BASE = "https://image.tmdb.org/t/p/w185"
+MAX_CAST = 4
+
+
+def get_json(url, params):
+    full = url + "?" + urllib.parse.urlencode(params)
+    with urllib.request.urlopen(full, timeout=20) as resp:
+        return json.load(resp)
+
+
+def is_empty(value):
+    return value is None or value == "" or value == []
+
+
+def render(key, value):
+    """One frontmatter entry in the same style the vault uses."""
+    if isinstance(value, list):
+        lines = [f"{key}:"] + [f"  - {json.dumps(v, ensure_ascii=False)}" for v in value]
+        return "\n".join(lines)
+    if isinstance(value, int):
+        return f"{key}: {value}"
+    if key in ("release_kr",):
+        return f"{key}: {value}"
+    return f"{key}: {json.dumps(value, ensure_ascii=False)}"
+
+
+def set_empty_fields(text, updates):
+    """Replace only empty `key:` / `key: []` lines; add keys that are missing."""
+    m = FRONT.match(text)
+    if not m or not updates:
+        return text
+    front = m.group(1)
+    for key, value in updates.items():
+        pattern = re.compile(rf"^{re.escape(key)}:[ \t]*(\[\])?[ \t]*$", re.M)
+        new_line = render(key, value)
+        if pattern.search(front):
+            front = pattern.sub(lambda _: new_line, front, count=1)
+        elif not re.search(rf"^{re.escape(key)}:", front, re.M):
+            front = front.rstrip("\n") + "\n" + new_line
+    return text[:m.start(1)] + front + text[m.end(1):]
+
+
+def from_kobis(code, key):
+    info = get_json(KOBIS_URL, {"key": key, "movieCd": code})
+    movie = info.get("movieInfoResult", {}).get("movieInfo") or {}
+    if not movie:
+        return {}
+    open_dt = movie.get("openDt") or ""
+    show_tm = movie.get("showTm") or ""
+    return {
+        "title_ko": movie.get("movieNm") or None,
+        "title_en": movie.get("movieNmEn") or None,
+        "director": [d["peopleNm"] for d in movie.get("directors", []) if d.get("peopleNm")],
+        "director_en": [d["peopleNmEn"] for d in movie.get("directors", []) if d.get("peopleNmEn")],
+        "cast": [a["peopleNm"] for a in movie.get("actors", [])[:MAX_CAST] if a.get("peopleNm")],
+        "country": [n["nationNm"] for n in movie.get("nations", []) if n.get("nationNm")],
+        "runtime": int(show_tm) if show_tm.isdigit() else None,
+        "release_kr": f"{open_dt[:4]}-{open_dt[4:6]}-{open_dt[6:8]}" if len(open_dt) == 8 else None,
+    }
+
+
+def norm(s):
+    return re.sub(r"[\W_]+", "", (s or "").lower())
+
+
+def from_tmdb(data, key):
+    """Search TMDB; accept only an exact title match to avoid wrong posters."""
+    wanted = {norm(data.get("title_en")), norm(data.get("title_ko"))} - {""}
+    for query in [data.get("title_en"), data.get("title_ko")]:
+        if not query:
+            continue
+        res = get_json(TMDB_SEARCH, {"api_key": key, "query": query, "language": "ko-KR"})
+        for hit in res.get("results", [])[:5]:
+            titles = {norm(hit.get("title")), norm(hit.get("original_title"))}
+            if titles & wanted:
+                out = {"tmdb_id": hit.get("id")}
+                if hit.get("poster_path"):
+                    out["poster"] = POSTER_BASE + hit["poster_path"]
+                return out
+    return {}
+
+
+def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=from_tmdb):
+    text = path.read_text(encoding="utf-8")
+    front, _ = split_note(text)
+    data = yaml.safe_load(front) or {}
+    if data.get("type") != "film":
+        return []
+    found = {}
+    code = str(data.get("kobis_code") or "").strip()
+    if kobis_key and code:
+        found.update({k: v for k, v in fetch_kobis(code, kobis_key).items() if not is_empty(v)})
+    merged = dict(data)
+    for k, v in found.items():
+        if is_empty(merged.get(k)):
+            merged[k] = v
+    if tmdb_key and (is_empty(data.get("poster")) or is_empty(data.get("tmdb_id"))):
+        found.update({k: v for k, v in fetch_tmdb(merged, tmdb_key).items() if not is_empty(v)})
+    updates = {k: v for k, v in found.items() if is_empty(data.get(k))}
+    if updates:
+        path.write_text(set_empty_fields(text, updates), encoding="utf-8")
+    return sorted(updates)
+
+
+def main(vault):
+    kobis_key = os.environ.get("KOBIS_API_KEY", "")
+    tmdb_key = os.environ.get("TMDB_API_KEY", "")
+    changed = 0
+    for path in sorted((Path(vault) / "films").glob("*.md")):
+        try:
+            filled = enrich_note(path, kobis_key, tmdb_key)
+        except Exception as err:  # one bad film should not stop the rest
+            print(f"skip {path.stem}: {err}")
+            continue
+        if filled:
+            changed += 1
+            print(f"{path.stem}: {', '.join(filled)}")
+    print(f"updated {changed} films")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
