@@ -5,12 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          mkdir -p dump && cd dump
           UA="Mozilla/5.0"
-          curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/ -o laika_home.html
-          curl -sL -m 30 -A "$UA" https://laikacinema.imweb.me/sitemap.xml -o laika_sitemap.xml
-          curl -sL -m 30 -A "$UA" https://www.seoulfilmcenter.com/ -o sfc_home.html
-          curl -sL -m 30 -A "$UA" https://www.seoulfilmcenter.com/sitemap.xml -o sfc_sitemap.xml
-          ls -la
-      - uses: actions/upload-artifact@v4
-        with: { name: dump, path: dump, retention-days: 1 }
+          for u in https://laikacinema.imweb.me/sitemap.xml https://www.seoulfilmcenter.com/sitemap.xml; do echo "===== $u"; curl -sL -m 30 -A "$UA" "$u" | head -c 4000; echo; done
+          for u in https://laikacinema.imweb.me/ https://www.seoulfilmcenter.com/; do
+            echo "===== LINKS $u"
+            curl -sL -m 30 -A "$UA" "$u" | grep -oE '(href|src|action)="[^"]+"' | sort -u | grep -viE '\.(png|jpg|jpeg|gif|svg|woff2?|ico|css)' | head -120
+            echo "===== TEXT $u"
+            curl -sL -m 30 -A "$UA" "$u" | python3 -c "import sys,re,html;t=sys.stdin.read();t=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',t);t=re.sub(r'<[^>]+>','\n',t);t=html.unescape(t);print('\n'.join(l.strip() for l in t.splitlines() if l.strip())[:6000])"
+            echo "===== SCRIPT HINTS $u"
+            curl -sL -m 30 -A "$UA" "$u" | grep -oE "[\"'](/[A-Za-z0-9_/.-]*(api|ajax|schedule|movie|time)[A-Za-z0-9_/.?=&-]*)[\"']" | sort -u | head -60
+          done
