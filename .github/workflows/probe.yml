@@ -6,8 +6,18 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
-          curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/assets/index-tKNgaNwO.js" -o t.js
-          echo "===== API_URL uses"; grep -oE '.{0,40}API_URL\}?[^,;)]{0,120}' t.js | head -20
-          echo "===== manager api strings"; grep -oE '"[^"]{0,60}([Mm]anager)[^"]{0,60}"' t.js | sort -u | head -40
-          grep -oE '`[^`]{0,40}([Mm]anager)[^`]{0,80}`' t.js | sort -u | head -40
-          echo "===== event list api strings"; grep -oE '["`]/(v[0-9]+/)?(event|events|eventManager|event-manager|manager)[a-zA-Z0-9/_${}.?=&-]{0,80}["`]' t.js | sort -u | head -60
+          echo "===== MODEL"
+          curl -sL -m 30 -A "$UA" -H "Origin: https://www.tinyticket.net" -H "Referer: https://www.tinyticket.net/" "https://api.tinyticket.net/main/v0-2/model" -o model.json -w "[HTTP %{http_code}] %{size_download}\n"
+          python3 - <<'PY'
+          import json,re
+          raw=open('model.json',encoding='utf-8',errors='ignore').read()
+          try:
+              d=json.loads(raw)
+          except Exception as e:
+              print('not json', raw[:800]); raise SystemExit
+          s=json.dumps(d,ensure_ascii=False)
+          print('top keys', list(d)[:20] if isinstance(d,dict) else type(d))
+          paths=sorted(set(re.findall(r'"(/?[a-zA-Z]+(?:/[a-zA-Z0-9_]+)+)"',s)))
+          print(len(paths)); print([p for p in paths if re.search(r'(?i)manager|event|show|schedule|round|session|time',p)][:120])
+          i=s.find('eventManager'); print(s[max(0,i-300):i+1500] if i>=0 else s[:1500])
+          PY
