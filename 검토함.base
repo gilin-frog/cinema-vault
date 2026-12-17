@@ -1,7 +1,8 @@
 # 자동으로 만들어진 영화 노트를 검토하는 표 (Obsidian Bases)
 filters:
-  and:
+  or:
     - file.inFolder("films")
+    - file.inFolder("programs")
 properties:
   note.title_en:
     displayName: "영어 제목"
@@ -21,11 +22,20 @@ properties:
     displayName: "TMDB 번호"
   note.poster:
     displayName: "포스터"
+  note.start:
+    displayName: "시작"
+  note.end:
+    displayName: "끝"
+  note.theaters:
+    displayName: "극장"
+  note.films:
+    displayName: "상영작"
 views:
   - type: table
     name: "개봉예정 초안"
     filters:
       and:
+        - file.inFolder("films")
         - file.hasTag("자동/개봉예정")
         - 'approved != true'
     sort:
@@ -43,6 +53,7 @@ views:
     name: "상영작 자동등록"
     filters:
       and:
+        - file.inFolder("films")
         - file.hasTag("자동/상영작")
     order:
       - poster
@@ -51,3 +62,20 @@ views:
       - director
       - year
       - tmdb_id
+  - type: table
+    name: "기획전 초안"
+    filters:
+      and:
+        - file.inFolder("programs")
+        - file.hasTag("자동/기획전")
+        - 'approved != true'
+    sort:
+      - property: start
+        direction: ASC
+    order:
+      - file.name
+      - theaters
+      - start
+      - end
+      - films
+      - approved

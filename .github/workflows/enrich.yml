@@ -33,13 +33,14 @@ jobs:
           pip install pyyaml
           python scripts/register_showing_films.py .
           python scripts/register_upcoming.py .
+          python scripts/register_programs.py .
           python scripts/enrich_films.py .
 
       - name: vault에 저장
         run: |
           git config user.name "cinema-vault bot"
           git config user.email "actions@users.noreply.github.com"
-          git add films
+          git add films programs
           if git diff --cached --quiet; then
             echo "채울 정보 없음"
           else
