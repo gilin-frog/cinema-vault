@@ -1,0 +1,53 @@
+# 자동으로 만들어진 영화 노트를 검토하는 표 (Obsidian Bases)
+filters:
+  and:
+    - file.inFolder("films")
+properties:
+  note.title_en:
+    displayName: "영어 제목"
+  note.release_kr:
+    displayName: "개봉일"
+  note.director:
+    displayName: "감독"
+  note.country:
+    displayName: "국가"
+  note.approved:
+    displayName: "사이트에 올리기"
+  note.editor_pick:
+    displayName: "추천"
+  note.year:
+    displayName: "연도"
+  note.tmdb_id:
+    displayName: "TMDB 번호"
+  note.poster:
+    displayName: "포스터"
+views:
+  - type: table
+    name: "개봉예정 초안"
+    filters:
+      and:
+        - file.hasTag("자동/개봉예정")
+        - 'approved != true'
+    sort:
+      - property: release_kr
+        direction: ASC
+    order:
+      - file.name
+      - release_kr
+      - title_en
+      - director
+      - country
+      - approved
+      - editor_pick
+  - type: cards
+    name: "상영작 자동등록"
+    filters:
+      and:
+        - file.hasTag("자동/상영작")
+    order:
+      - poster
+      - file.name
+      - title_en
+      - director
+      - year
+      - tmdb_id

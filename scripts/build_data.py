@@ -115,7 +115,7 @@ def compat(films):
             "runtime": f.get("runtime") or 0,
             "country": " / ".join(as_list(f.get("country"))),
             "type": f.get("film_type") or "",
-            "keywords": as_list(f.get("tags")),
+            "keywords": [t for t in as_list(f.get("tags")) if not str(t).startswith("자동/")],
             "status": STATUS_CODE.get(f.get("release_status"), "new"),
             "date": date,
             "pick": bool(f.get("editor_pick")),
