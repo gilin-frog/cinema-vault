@@ -6,16 +6,17 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
-          curl -sL -m 30 -A "$UA" "https://moviee.co.kr/Theater/Index?thsynid=121" -o m.html
-          echo "===== M 960-1010"; sed -n '960,1010p' m.html
-          echo "===== M 1100-1190"; sed -n '1100,1190p' m.html | grep -v '^\s*$' | head -80
-          echo "===== PROXY DEF"
-          curl -sL -m 30 -A "$UA" "https://moviee.co.kr/bundles/movieyes24js?version=20261008001" -o b.js; wc -c b.js
-          grep -oE '.{0,300}Proxy *[:=] *function.{0,900}' b.js | head -3
-          grep -oE '.{0,200}(ApiUrl|apiUrl|API_URL|baseUrl)[^;]{0,200}' b.js | head -8
-          curl -sL -m 20 -A "$UA" "https://moviee.co.kr/Scripts/config_app.js?v=1" | head -c 1500; echo
-          echo "===== TT JS"
-          curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/assets/index-tKNgaNwO.js" -o t.js; wc -c t.js
-          grep -oE 'https?://[a-zA-Z0-9.-]*(api|tinyticket)[a-zA-Z0-9./_-]*' t.js | sort | uniq -c | sort -rn | head -15
-          grep -oE '.{0,120}event-manager.{0,160}' t.js | head -12
-          grep -oE '"/(api|v[0-9])/[^"]{3,80}"' t.js | sort -u | head -60
+          curl -sL -m 30 -A "$UA" -c jar "https://moviee.co.kr/Theater/Index?thsynid=121" -o m.html
+          echo "===== M vars"; grep -nE '_saleProvider|P_ID|var tid|tid *=|ntid|NT_ID' m.html | head -20
+          PID=$(grep -oE 'P_ID["'"'"']? *[:=] *["'"'"']?[A-Za-z0-9_-]+' m.html | head -1 | grep -oE '[A-Za-z0-9_-]+$'); echo "PID=$PID"
+          echo "===== M dates"
+          curl -sL -m 30 -A "$UA" -b jar -H "Referer: https://moviee.co.kr/Theater/Index?thsynid=121" -H "X-Requested-With: XMLHttpRequest" "https://moviee.co.kr/api/TicketApi/GetPlayDateList?tIdList=121&mId=&groupCd=-1&mode=0&gId=&pId=$PID" | tee d.json | head -c 1500; echo
+          D=$(python3 -c "import json;d=json.load(open('d.json'));t=d.get('ResData',{}).get('Table') or [];print(t[0].get('PLAY_DT','') if t else '')" 2>/dev/null); N=$(python3 -c "import json;d=json.load(open('d.json'));t=d.get('ResData',{}).get('Table') or [];print(t[0].get('NT_ID','') if t else '')" 2>/dev/null)
+          echo "D=$D N=$N"
+          echo "===== M times"
+          curl -sL -m 30 -A "$UA" -b jar -H "Referer: https://moviee.co.kr/Theater/Index?thsynid=121" -H "X-Requested-With: XMLHttpRequest" "https://moviee.co.kr/api/TicketApi/GetPlayTimeList?tId=121&mId=&playDt=$D&ntId=$N&gId=" | head -c 2500; echo
+          echo "===== TT api context"
+          curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/assets/index-tKNgaNwO.js" -o t.js
+          grep -oE '.{0,200}api\.tinyticket\.net.{0,300}' t.js | head -3
+          grep -oE '.{0,60}(get|post)\(`?"?/[a-zA-Z/_${}-]*(manager|Manager)[a-zA-Z/_${}?=&-]*.{0,80}' t.js | head -15
+          grep -oE '`/[a-z-]+/\$\{[^}]+\}[a-zA-Z/_${}?=&-]*`' t.js | sort -u | head -60
