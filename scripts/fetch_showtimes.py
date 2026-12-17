@@ -1,6 +1,8 @@
-"""디트릭스 상영시간표 수집기 (사용자 PC에서 하루 한 번 실행).
+"""상영시간표 수집기 (사용자 PC에서 하루 한 번 실행).
 
-theaters/ 노트 중 booking_platform이 "디트릭스"이고 booking_url에 CinemaCd가 있는 극장의
+지원하는 예매처: 디트릭스, 무비이(moviee.co.kr). 타이니티켓은 아직 자동 수집 안 됨.
+theaters/ 노트 중 booking_platform이 "디트릭스"(booking_url에 CinemaCd) 또는
+"무비이"(booking_url에 thsynid)인 극장의
 오늘부터 7일 뒤까지 상영시간표를 받아 data/showtimes/<극장이름>.json 으로 저장한다.
 Obsidian Git이 이 파일을 GitHub로 올리면, 사이트 데이터 빌드가 이어서 돈다.
 
@@ -48,6 +50,73 @@ def dtryx_theaters():
         }
 
 
+def moviee_theaters():
+    for path in sorted((VAULT / "theaters").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        if front_value(text, "booking_platform") != "무비이":
+            continue
+        url = front_value(text, "booking_url")
+        q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlparse(url).query).items()}
+        if not q.get("thsynid"):
+            continue
+        yield {"name": front_value(text, "name") or path.stem, "thsynid": q["thsynid"], "url": url}
+
+
+def unsupported_theaters():
+    for path in sorted((VAULT / "theaters").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        if front_value(text, "booking_platform") == "타이니티켓":
+            yield front_value(text, "name") or path.stem
+
+
+MOVIEE = "https://moviee.co.kr"
+
+
+def moviee_get(path, params, referer):
+    req = urllib.request.Request(MOVIEE + path + "?" + urllib.parse.urlencode(params), headers={
+        "User-Agent": UA["User-Agent"], "Referer": referer, "X-Requested-With": "XMLHttpRequest"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def fetch_moviee(t, days):
+    """무비이: 극장 페이지에서 극장 번호를 읽고, 상영 날짜 목록 → 날짜별 회차를 받는다."""
+    page_url = f"{MOVIEE}/Theater/Index?thsynid={t['thsynid']}"
+    req = urllib.request.Request(page_url, headers={"User-Agent": UA["User-Agent"]})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        html = r.read().decode("utf-8", "replace")
+    tid = (re.search(r'var tid = "(\d+)"', html) or [None, t["thsynid"]])[1]
+    pid = (re.search(r'"P_ID":"([^"]+)"', html) or [None, "Y24"])[1]
+    dates = moviee_get("/api/TicketApi/GetPlayDateList",
+                       {"tIdList": tid, "mId": "", "groupCd": -1, "mode": 0, "gId": "", "pId": pid}, page_url)
+    want = [d.get("PLAY_DT") for d in (dates.get("ResData") or {}).get("Table") or [] if d.get("PLAY_DT") in days]
+    rows, errors = [], []
+    for day in want:
+        try:
+            data = moviee_get("/api/TicketApi/GetPlayTimeList",
+                              {"tId": tid, "mId": "", "playDt": day, "ntId": "", "gId": ""}, page_url)
+        except Exception as e:
+            errors.append(f"{day}: {e}")
+            continue
+        for o in (data.get("ResData") or {}).get("Table") or []:
+            st, en = o.get("PLAY_TIME") or "", o.get("END_TIME") or ""
+            fmt = (o.get("SUBTITLE") or "").strip()
+            rows.append({
+                "date": day,
+                "start": st[:2] + ":" + st[2:4] if len(st) >= 4 else st,
+                "end": en[:2] + ":" + en[2:4] if len(en) >= 4 else en,
+                "title": re.sub(r"\s*\((2D|3D|4K|디지털)\)\s*$", "", (o.get("M_NM") or "").strip()),
+                "moviee_movie": o.get("M_ID", ""),
+                "screen": o.get("TS_NM", ""),
+                "info": {"01": "조조", "02": "심야"}.get(o.get("TIME_TYPE") or "", ""),
+                "format": "" if fmt in ("2D", "") else fmt,
+                "seats": int(o["SEAT_CNT"]) if str(o.get("SEAT_CNT", "")).isdigit() else None,
+            })
+        time.sleep(1)
+    rows.sort(key=lambda x: (x["date"], x["start"]))
+    return rows, errors
+
+
 def fetch_day(t, day):
     params = {"cgid": t["cgid"], "ssid": "", "tokn": "", "BrandCd": t["brand"],
               "CinemaCd": t["cinema"], "PlaySDT": day, "_": int(time.time() * 1000)}
@@ -78,6 +147,21 @@ def main():
     theaters = list(dtryx_theaters())
     if not theaters:
         log.append("디트릭스 예매 링크가 있는 극장이 없습니다.")
+    for t in moviee_theaters():
+        try:
+            shows, errors = fetch_moviee(t, days)
+        except Exception as e:
+            log.append(f"FAIL {t['name']}: {e}")
+            continue
+        if errors and not shows:
+            log.append(f"FAIL {t['name']}: {errors[0]}")
+            continue
+        doc = {"theater": t["name"], "source": "무비이", "from": days[0], "to": days[-1],
+               "fetched_at": dt.datetime.now(KST).isoformat(timespec="minutes"), "shows": shows}
+        (OUT / f"{t['name']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+        log.append(f"OK   {t['name']}: {len(shows)}회차" + (f" (오류 {len(errors)}일)" if errors else ""))
+    for name in unsupported_theaters():
+        log.append(f"SKIP {name}: 타이니티켓은 아직 자동 수집 안 됨")
     for t in theaters:
         shows, errors, empty_shape = [], [], 0
         for day in days:
