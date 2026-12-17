@@ -6,18 +6,12 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
-          echo "===== MODEL"
-          curl -sL -m 30 -A "$UA" -H "Origin: https://www.tinyticket.net" -H "Referer: https://www.tinyticket.net/" "https://api.tinyticket.net/main/v0-2/model" -o model.json -w "[HTTP %{http_code}] %{size_download}\n"
-          python3 - <<'PY'
-          import json,re
-          raw=open('model.json',encoding='utf-8',errors='ignore').read()
-          try:
-              d=json.loads(raw)
-          except Exception as e:
-              print('not json', raw[:800]); raise SystemExit
-          s=json.dumps(d,ensure_ascii=False)
-          print('top keys', list(d)[:20] if isinstance(d,dict) else type(d))
-          paths=sorted(set(re.findall(r'"(/?[a-zA-Z]+(?:/[a-zA-Z0-9_]+)+)"',s)))
-          print(len(paths)); print([p for p in paths if re.search(r'(?i)manager|event|show|schedule|round|session|time',p)][:120])
-          i=s.find('eventManager'); print(s[max(0,i-300):i+1500] if i>=0 else s[:1500])
-          PY
+          curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/assets/index-tKNgaNwO.js" -o t.js
+          echo "===== RPC call impl"; grep -oE '.{0,400}axios\$1\.post\(`\$\{API_URL\}/main/v0-2\$\{d\}`.{0,500}' t.js | head -2
+          echo "===== route event-manager"; grep -oE '.{0,300}path:"/event-manager/:[a-zA-Z]+".{0,200}' t.js | head -3
+          echo "===== chunk names"; grep -oE 'assets/[A-Za-z]*(Manager|Event)[A-Za-z-]*\.js' t.js | sort -u
+          for c in $(grep -oE 'assets/(EventManager|Event)[A-Za-z]*-[A-Za-z0-9_]+\.js' t.js | sort -u | head -6); do
+            echo "===== CHUNK $c"; curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/$c" -o c.js; wc -c c.js
+            grep -oE '[a-zA-Z_$]+\.(eventManager|event|eventGroup|program)\.[a-zA-Z]+\.call\(\{[^}]{0,160}' c.js | sort -u | head -15
+          done
+          echo "===== model names in main"; grep -oE '(eventManager|event|eventGroup)\.[a-zA-Z]+\.call\(\{[^}]{0,120}' t.js | sort -u | head -30
