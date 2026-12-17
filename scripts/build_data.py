@@ -96,6 +96,8 @@ def compat(films):
     """Same shape as the old Apps Script response, so the current site can switch over."""
     weeks = {}
     for f in films:
+        if f.get("in_releases") is False:   # 상영작 자동등록 노트 등: 개봉 일정 표에서 제외
+            continue
         date = f.get("release_kr") or ""
         planned = str(f.get("release_month") or "")
         if re.match(r"^\d{4}-\d{2}", date):

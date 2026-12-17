@@ -19,6 +19,7 @@ import yaml  # noqa: E402
 KOBIS_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieInfo.json"
 KOBIS_LIST_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieList.json"
 TMDB_SEARCH = "https://api.themoviedb.org/3/search/movie"
+TMDB_MOVIE = "https://api.themoviedb.org/3/movie/"
 POSTER_BASE = "https://image.tmdb.org/t/p/w185"
 MAX_CAST = 4
 
@@ -99,6 +100,11 @@ def find_kobis_code(data, key):
         raise RuntimeError(f"KOBIS 오류 {fault.get('errorCode')}: {fault.get('message')}")
     hits = [m for m in res.get("movieListResult", {}).get("movieList", [])
             if norm(m.get("movieNm")) == norm(title)]
+    year = str(data.get("year") or "").strip()
+    if year:
+        # 연도 힌트가 있으면 제작연도나 개봉연도가 같은 것 하나만 인정
+        same = [m for m in hits if m.get("prdtYear") == year or (m.get("openDt") or "").startswith(year)]
+        return same[0].get("movieCd", "") if len(same) == 1 else ""
     if len(hits) == 1:
         return hits[0].get("movieCd", "")
     date = str(data.get("release_kr") or "").replace("-", "")
@@ -113,18 +119,30 @@ def find_kobis_code(data, key):
 def from_tmdb(data, key):
     """Search TMDB; accept only an exact title match to avoid wrong posters."""
     wanted = {norm(data.get("title_en")), norm(data.get("title_ko"))} - {""}
+    year = str(data.get("year") or "").strip()
     for query in [data.get("title_en"), data.get("title_ko")]:
         if not query:
             continue
-        res = get_json(TMDB_SEARCH, {"api_key": key, "query": query, "language": "ko-KR"})
+        params = {"api_key": key, "query": query, "language": "ko-KR"}
+        if year:
+            params["year"] = year
+        res = get_json(TMDB_SEARCH, params)
         for hit in res.get("results", [])[:5]:
             titles = {norm(hit.get("title")), norm(hit.get("original_title"))}
+            if year and not (hit.get("release_date") or "").startswith(year):
+                continue
             if titles & wanted:
                 out = {"tmdb_id": hit.get("id")}
                 if hit.get("poster_path"):
                     out["poster"] = POSTER_BASE + hit["poster_path"]
                 return out
     return {}
+
+
+def from_tmdb_id(tmdb_id, key):
+    """tmdb_id가 이미 적혀 있으면 그 번호의 포스터만 가져온다 (잘못된 포스터 고치기용)."""
+    movie = get_json(TMDB_MOVIE + str(tmdb_id), {"api_key": key, "language": "ko-KR"})
+    return {"poster": POSTER_BASE + movie["poster_path"]} if movie.get("poster_path") else {}
 
 
 def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=from_tmdb,
@@ -146,7 +164,9 @@ def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=fr
     for k, v in found.items():
         if is_empty(merged.get(k)):
             merged[k] = v
-    if tmdb_key and (is_empty(data.get("poster")) or is_empty(data.get("tmdb_id"))):
+    if tmdb_key and is_empty(data.get("poster")) and not is_empty(data.get("tmdb_id")):
+        found.update(from_tmdb_id(data["tmdb_id"], tmdb_key))
+    elif tmdb_key and (is_empty(data.get("poster")) or is_empty(data.get("tmdb_id"))):
         found.update({k: v for k, v in fetch_tmdb(merged, tmdb_key).items() if not is_empty(v)})
     updates = {k: v for k, v in found.items() if is_empty(data.get(k))}
     if updates:

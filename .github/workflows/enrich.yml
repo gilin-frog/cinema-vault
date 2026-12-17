@@ -31,6 +31,7 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           pip install pyyaml
+          python scripts/register_showing_films.py .
           python scripts/enrich_films.py .
 
       - name: vault에 저장
