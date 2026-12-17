@@ -19,7 +19,7 @@ release_status: "신작"
 release_kr: 2026-04-22
 editor_pick: false
 approved: true
-kobis_code:
+kobis_code: "20244564"
 tmdb_id: 1208270
 poster: "https://image.tmdb.org/t/p/w185/pSPv9MaIHHV5RkZNcvvJxOFDMiy.jpg"
 link:
