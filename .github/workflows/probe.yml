@@ -4,14 +4,28 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
-          curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/assets/index-tKNgaNwO.js" -o t.js
-          echo "===== RPC call impl"; grep -oE '.{0,400}axios\$1\.post\(`\$\{API_URL\}/main/v0-2\$\{d\}`.{0,500}' t.js | head -2
-          echo "===== route event-manager"; grep -oE '.{0,300}path:"/event-manager/:[a-zA-Z]+".{0,200}' t.js | head -3
-          echo "===== chunk names"; grep -oE 'assets/[A-Za-z]*(Manager|Event)[A-Za-z-]*\.js' t.js | sort -u
-          for c in $(grep -oE 'assets/(EventManager|Event)[A-Za-z]*-[A-Za-z0-9_]+\.js' t.js | sort -u | head -6); do
-            echo "===== CHUNK $c"; curl -sL -m 30 -A "$UA" "https://www.tinyticket.net/$c" -o c.js; wc -c c.js
-            grep -oE '[a-zA-Z_$]+\.(eventManager|event|eventGroup|program)\.[a-zA-Z]+\.call\(\{[^}]{0,160}' c.js | sort -u | head -15
-          done
-          echo "===== model names in main"; grep -oE '(eventManager|event|eventGroup)\.[a-zA-Z]+\.call\(\{[^}]{0,120}' t.js | sort -u | head -30
+      - run: pip install playwright -q && python -m playwright install chromium --with-deps > /dev/null 2>&1
+      - shell: python
+        run: |
+          from playwright.sync_api import sync_playwright
+          logs=[]
+          with sync_playwright() as p:
+              b=p.chromium.launch(); pg=b.new_page(locale="ko-KR")
+              def on_resp(r):
+                  if "api.tinyticket.net" in r.url:
+                      try: body=r.text()[:1800]
+                      except Exception as e: body=str(e)
+                      logs.append((r.request.method, r.url, (r.request.post_data or "")[:400], body))
+              pg.on("response", on_resp)
+              pg.goto("https://www.tinyticket.net/event-manager/EMusZONUABqg", wait_until="networkidle", timeout=60000)
+              pg.wait_for_timeout(4000)
+              print("===== TEXT"); print(pg.inner_text("body")[:2500])
+              links=pg.eval_on_selector_all("a[href]","els=>els.map(e=>e.getAttribute('href')).filter(h=>h&&h.includes('/event'))")
+              print("===== LINKS", sorted(set(links))[:30])
+              ev=[l for l in links if l.startswith("/event/")]
+              if ev:
+                  pg.goto("https://www.tinyticket.net"+ev[0], wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3000)
+                  print("===== EVENT TEXT", ev[0]); print(pg.inner_text("body")[:1500])
+              b.close()
+          for m,u,pd,body in logs:
+              print("===== CALL",m,u); print("BODY:",pd); print("RESP:",body)
