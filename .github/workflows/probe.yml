@@ -12,13 +12,14 @@ jobs:
           with sync_playwright() as p:
               b=p.chromium.launch(); pg=b.new_page(locale="ko-KR")
               def on_resp(r):
-                  if "api.tinyticket.net" in r.url:
+                  if r.request.resource_type in ("xhr","fetch","document"):
                       try: body=r.text()[:1800]
                       except Exception as e: body=str(e)
                       logs.append((r.request.method, r.url, (r.request.post_data or "")[:400], body))
               pg.on("response", on_resp)
-              pg.goto("https://www.tinyticket.net/event-manager/EMusZONUABqg", wait_until="networkidle", timeout=60000)
-              pg.wait_for_timeout(4000)
+              pg.goto("https://www.tinyticket.net/event-manager/EMusZONUABqg", wait_until="domcontentloaded", timeout=60000)
+              pg.wait_for_timeout(15000)
+              print("===== URL", pg.url)
               print("===== TEXT"); print(pg.inner_text("body")[:2500])
               links=pg.eval_on_selector_all("a[href]","els=>els.map(e=>e.getAttribute('href')).filter(h=>h&&h.includes('/event'))")
               print("===== LINKS", sorted(set(links))[:30])
