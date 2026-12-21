@@ -1,0 +1,7313 @@
+{
+ "kobis:19868242": {
+  "kobis_genres": [
+   "판타지",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 1987
+ },
+ "kobis:20255467": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "kobis:20267589": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 1999
+ },
+ "kobis:20269678": {
+  "kobis_genres": [
+   "애니메이션",
+   "액션",
+   "어드벤처"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1003596": {
+  "kobis_genres": [
+   "액션",
+   "어드벤처",
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "superhero",
+   "based on comic",
+   "sequel",
+   "superhero team",
+   "marvel cinematic universe (mcu)",
+   "team up",
+   "multiverse"
+  ],
+  "year": 2026
+ },
+ "tmdb:1013822": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Crime"
+  ],
+  "tmdb_keywords": [
+   "excavation",
+   "candid",
+   "understated",
+   "matter of fact",
+   "archaeology"
+  ],
+  "year": 2026
+ },
+ "tmdb:1019810": {
+  "kobis_genres": [
+   "어드벤처",
+   "드라마",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2023
+ },
+ "tmdb:1026227": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "History",
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "black and white",
+   "woman director",
+   "female empowerment",
+   "1940s",
+   "abusive husband",
+   "women empowerment",
+   "historical comedy",
+   "pastiche",
+   "post-war italy"
+  ],
+  "year": 2023
+ },
+ "tmdb:1033148": {
+  "kobis_genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "husband wife relationship",
+   "based on novel or book",
+   "pregnancy",
+   "dark comedy",
+   "surrealism",
+   "rural area",
+   "female protagonist",
+   "car accident",
+   "mental illness",
+   "barking dog",
+   "woman director",
+   "sexless marriage",
+   "domesticity",
+   "psychiatric treatment",
+   "mother-in-law daughter-in-law relationship"
+  ],
+  "year": 2025
+ },
+ "tmdb:10359": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Mystery",
+   "Thriller",
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "chicago, illinois",
+   "psychopath",
+   "detective",
+   "fbi",
+   "investigation",
+   "bible",
+   "diner",
+   "gore",
+   "knife",
+   "autopsy",
+   "priest",
+   "serial killer",
+   "brutality"
+  ],
+  "year": 1999
+ },
+ "tmdb:103794": {
+  "kobis_genres": [
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "classroom",
+   "yakuza",
+   "child murder",
+   "teacher",
+   "revenge",
+   "math teacher",
+   "video tape",
+   "criminal organization",
+   "confinement"
+  ],
+  "year": 1998
+ },
+ "tmdb:104310": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Mystery",
+   "Drama",
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "ship",
+   "island",
+   "jeju island"
+  ],
+  "year": 1977
+ },
+ "tmdb:1057888": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "countryside",
+   "photographer",
+   "missing person",
+   "independent film",
+   "mysterious disappearance",
+   "shot on iphone",
+   "georgia (country)"
+  ],
+  "year": 2026
+ },
+ "tmdb:1058": {
+  "kobis_genres": [
+   "드라마",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "mexico",
+   "police",
+   "eroticism",
+   "quickie",
+   "suspicion of murder",
+   "motel",
+   "seduction",
+   "final exam",
+   "on the run",
+   "los angeles, california",
+   "extramarital affair",
+   "taking a shower",
+   "runaway couple",
+   "simulated sex",
+   "sexy woman",
+   "fugitive lovers"
+  ],
+  "year": 1983
+ },
+ "tmdb:1058424": {
+  "kobis_genres": [
+   "SF",
+   "스릴러",
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Mystery",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "horse",
+   "shootout",
+   "dinosaur",
+   "police officer",
+   "duringcreditsstinger",
+   "hunted",
+   "police shootout",
+   "remote village",
+   "aliens",
+   "20th century",
+   "horror",
+   "fight for survival",
+   "chasing",
+   "unknown entity"
+  ],
+  "year": 2026
+ },
+ "tmdb:1081003": {
+  "kobis_genres": [
+   "액션",
+   "어드벤처"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "galaxy",
+   "hero",
+   "superhero",
+   "villain",
+   "based on comic",
+   "space",
+   "female protagonist",
+   "dog",
+   "super power",
+   "heroine",
+   "reboot",
+   "solitude",
+   "supervillain",
+   "rescue dog",
+   "dc universe (dcu)"
+  ],
+  "year": 2026
+ },
+ "tmdb:1082424": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "드라마",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1083381": {
+  "kobis_genres": [
+   "공포(호러)",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Mystery",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "california",
+   "monster",
+   "therapist",
+   "surrealism",
+   "childhood trauma",
+   "alcoholism",
+   "found footage",
+   "1990s",
+   "other dimension",
+   "based on web series",
+   "psychological",
+   "liminal",
+   "body horror",
+   "psychological horror",
+   "liminal space",
+   "analog horror",
+   "sci-fi horror",
+   "bewildered",
+   "foreboding",
+   "liminal horror"
+  ],
+  "year": 2026
+ },
+ "tmdb:1083624": {
+  "kobis_genres": [
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "college admission",
+   "college entrance exams",
+   "college scholastic ability test (csat)"
+  ],
+  "year": 2026
+ },
+ "tmdb:1084244": {
+  "kobis_genres": [
+   "애니메이션",
+   "어드벤처",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Family",
+   "Comedy",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "farm",
+   "island",
+   "pig",
+   "horse",
+   "rescue mission",
+   "rivalry",
+   "sequel",
+   "love",
+   "friends",
+   "stranded",
+   "wedding",
+   "family",
+   "tire swing",
+   "walkie talkie",
+   "cowgirl",
+   "blunt",
+   "cowboy",
+   "buddy comedy",
+   "duringcreditsstinger",
+   "toy comes to life",
+   "hippo",
+   "kids",
+   "abandonment",
+   "toilet paper",
+   "replacement",
+   "device",
+   "pretend marriage",
+   "toy",
+   "frog",
+   "3d animation",
+   "fiction",
+   "tablet",
+   "amused",
+   "enthusiastic",
+   "pretend play",
+   "pixar",
+   "bullying undertones"
+  ],
+  "year": 2026
+ },
+ "tmdb:1084736": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Action",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "count",
+   "revenge",
+   "wrongful conviction",
+   "hidden fortune",
+   "19th century",
+   "moral downfall",
+   "post‑napoleonic france",
+   "parisian aristocracy",
+   "marseille harbor",
+   "betrayal conspiracy",
+   "methodical vengeance",
+   "lost love tragedy",
+   "power corruption",
+   "luxurious estates"
+  ],
+  "year": 2024
+ },
+ "tmdb:1084920": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Comedy",
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [],
+  "year": 2023
+ },
+ "tmdb:10889": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "new york city",
+   "gangster",
+   "mobster",
+   "neighbor",
+   "remade"
+  ],
+  "year": 1980
+ },
+ "tmdb:1089512": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "philosophy",
+   "writer",
+   "portrait of an artist",
+   "celebrity interview",
+   "personal library",
+   "semiotics",
+   "umberto eco",
+   "literature history",
+   "public library",
+   "bibliophilia",
+   "rare books",
+   "italian literature"
+  ],
+  "year": 2023
+ },
+ "tmdb:109099": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "blackmail",
+   "seduction",
+   "remake",
+   "murder",
+   "embezzler",
+   "advertising",
+   "drunk",
+   "dream sequence",
+   "public humiliation",
+   "framed for murder",
+   "advertising agency",
+   "erotic movie",
+   "revenge plot",
+   "erotic thriller",
+   "slit throat",
+   "simulated sex",
+   "evil boss",
+   "workplace rival",
+   "workplace humiliation",
+   "women kissing"
+  ],
+  "year": 2013
+ },
+ "tmdb:1092936": {
+  "kobis_genres": [
+   "미스터리",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "ritual",
+   "teenage boy",
+   "serenity"
+  ],
+  "year": 2025
+ },
+ "tmdb:1100099": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "marriage",
+   "father",
+   "family relationships",
+   "romance",
+   "love",
+   "cancer",
+   "parenthood",
+   "relationship",
+   "family",
+   "tearjerker",
+   "kids",
+   "love story",
+   "sick mother",
+   "moving",
+   "modern",
+   "sad",
+   "bittersweet",
+   "heartfelt",
+   "meaningful"
+  ],
+  "year": 2024
+ },
+ "tmdb:1101179": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "female friendship",
+   "tokyo, japan",
+   "relationship",
+   "bittersweet"
+  ],
+  "year": 2025
+ },
+ "tmdb:1101383": {
+  "kobis_genres": [
+   "액션",
+   "어드벤처",
+   "미스터리",
+   "SF",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Mystery",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "teleportation",
+   "giant snake",
+   "time travel",
+   "wormhole",
+   "family relationships",
+   "suburbia",
+   "survival",
+   "prehistoric creature",
+   "dinosaur",
+   "survival horror",
+   "neighborhood",
+   "disturbed",
+   "1980s",
+   "suburban",
+   "nuclear family",
+   "survival adventure",
+   "suburbs"
+  ],
+  "year": 2026
+ },
+ "tmdb:11020": {
+  "kobis_genres": [
+   "드라마",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "australia",
+   "based on novel or book",
+   "orphanage",
+   "girls' boarding school",
+   "based on true story",
+   "coming of age",
+   "hanging rock",
+   "atmospheric",
+   "valentine's day",
+   "1900s",
+   "mysterious disappearance"
+  ],
+  "year": 1975
+ },
+ "tmdb:1102883": {
+  "kobis_genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Music",
+   "Thriller",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "pop star",
+   "supernatural",
+   "betrayal",
+   "dress",
+   "old grudge",
+   "estranged friend",
+   "psychosexual",
+   "absurd",
+   "intense",
+   "baffled"
+  ],
+  "year": 2026
+ },
+ "tmdb:1105422": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "short film",
+   "independent film"
+  ],
+  "year": 2023
+ },
+ "tmdb:1108427": {
+  "kobis_genres": [
+   "어드벤처",
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Family",
+   "Fantasy",
+   "Comedy",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "sailboat",
+   "sea",
+   "friendship",
+   "island",
+   "magic",
+   "ocean",
+   "leaving one's family",
+   "musical",
+   "remake",
+   "curse",
+   "explorer",
+   "based on movie",
+   "demigod",
+   "polynesia",
+   "sea adventure",
+   "giant crab",
+   "animal sidekick",
+   "seafarer",
+   "live action remake",
+   "fiction",
+   "female explorer"
+  ],
+  "year": 2026
+ },
+ "tmdb:1112547": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "artist",
+   "contemplative cinema"
+  ],
+  "year": 2023
+ },
+ "tmdb:1114873": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Fantasy",
+   "Adventure",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "wyoming, usa",
+   "1970s",
+   "forest",
+   "dirt bike",
+   "quest",
+   "16mm film",
+   "whimsical"
+  ],
+  "year": 2024
+ },
+ "tmdb:1114967": {
+  "kobis_genres": [
+   "코미디",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "second chance",
+   "personal growth",
+   "guardian angel",
+   "contemporary fantasy",
+   "search for identity",
+   "morals / life lessons",
+   "multiple jobs",
+   "heavenly intervention",
+   "life‑changing mishaps",
+   "struggling worker",
+   "opposite lives",
+   "celestial mission",
+   "divine mistake",
+   "social contrast",
+   "life imbalance",
+   "class divide"
+  ],
+  "year": 2025
+ },
+ "tmdb:1117898": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure",
+   "Family",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "sibling relationship",
+   "based on novel or book",
+   "hat",
+   "cat",
+   "based on children's book",
+   "goldfish",
+   "new town",
+   "talking cat",
+   "talking fish",
+   "fiction",
+   "lighthearted",
+   "absurd",
+   "cheer up",
+   "hilarious",
+   "whimsical",
+   "enthusiastic",
+   "ridiculous",
+   "dr. seuss"
+  ],
+  "year": 2026
+ },
+ "tmdb:1122573": {
+  "kobis_genres": [
+   "액션",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "mission",
+   "heist",
+   "agent",
+   "dangerous mission",
+   "irreverent",
+   "provocative",
+   "intense",
+   "audacious",
+   "enthusiastic",
+   "sarcastic"
+  ],
+  "year": 2026
+ },
+ "tmdb:1134463": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Thriller",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1134648": {
+  "kobis_genres": [
+   "공포(호러)",
+   "판타지",
+   "스릴러"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2023
+ },
+ "tmdb:1136558": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "horror"
+  ],
+  "year": 2024
+ },
+ "tmdb:1140535": {
+  "kobis_genres": [
+   "공포(호러)",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "husband wife relationship",
+   "new jersey",
+   "haunted house",
+   "grief",
+   "interracial marriage",
+   "psychological thriller",
+   "entity",
+   "death",
+   "real estate agent",
+   "ghost",
+   "found footage",
+   "voyeurism",
+   "family dynamics",
+   "death of best friend",
+   "first person view",
+   "mother son relationship",
+   "father daughter relationship",
+   "mother daughter relationship",
+   "brother sister relationship",
+   "supernatural horror",
+   "experimental cinema",
+   "psychological horror",
+   "drugging someone",
+   "horror",
+   "duchové",
+   "paranormální jevy",
+   "zlo"
+  ],
+  "year": 2025
+ },
+ "tmdb:1147572": {
+  "kobis_genres": [
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Fantasy",
+   "Family"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "based on children's book",
+   "imaginative",
+   "snow queen",
+   "heartfelt",
+   "portals",
+   "young children",
+   "otherworldly visitations",
+   "london"
+  ],
+  "year": 2027
+ },
+ "tmdb:1151272": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "rave",
+   "rave party",
+   "raver",
+   "earnest",
+   "excited",
+   "ridiculous"
+  ],
+  "year": 2025
+ },
+ "tmdb:1151356": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1154210": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary",
+   "Music"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1154538": {
+  "kobis_genres": [
+   "코미디",
+   "어드벤처",
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "toronto, canada",
+   "time travel",
+   "parody",
+   "road trip",
+   "mockumentary",
+   "psychotic",
+   "candid camera",
+   "publicity stunt",
+   "comedy of situation",
+   "based on web series",
+   "2000s",
+   "metafiction",
+   "adventure comedy",
+   "based on tv series",
+   "independent film",
+   "absurd",
+   "baffled",
+   "bewildered",
+   "bold",
+   "enchant",
+   "alt comedy",
+   "metatextual",
+   "semi-scripted"
+  ],
+  "year": 2026
+ },
+ "tmdb:1155828": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "prison",
+   "based on novel or book",
+   "male friendship",
+   "based on true story",
+   "wrongful imprisonment",
+   "sing sing",
+   "african american",
+   "pathetic",
+   "inspirational",
+   "theatre",
+   "direct",
+   "vibrant"
+  ],
+  "year": 2024
+ },
+ "tmdb:1156125": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "winter",
+   "village",
+   "forest",
+   "tokyo, japan",
+   "single father",
+   "multiple perspectives",
+   "angry",
+   "urbanism",
+   "father daughter relationship",
+   "ecological",
+   "bewildered",
+   "nagano, japan"
+  ],
+  "year": 2023
+ },
+ "tmdb:1156189": {
+  "kobis_genres": [
+   "공연",
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Music",
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "concert film",
+   "piano",
+   "instrumental music",
+   "live soundtrack"
+  ],
+  "year": 2023
+ },
+ "tmdb:1157869": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "moral ambiguity",
+   "neighbor",
+   "writer",
+   "interconnected stories"
+  ],
+  "year": 2026
+ },
+ "tmdb:1158996": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "illegal immigration",
+   "homelessness",
+   "working immigrants",
+   "worker exploitation"
+  ],
+  "year": 2024
+ },
+ "tmdb:1159831": {
+  "kobis_genres": [
+   "액션",
+   "멜로/로맨스",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Horror",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "chicago, illinois",
+   "new york city",
+   "prostitute",
+   "based on novel or book",
+   "musical",
+   "mad scientist",
+   "niagara falls",
+   "murder",
+   "loneliness",
+   "reanimation",
+   "police corruption",
+   "back from the dead",
+   "attempted rape",
+   "undercover operation",
+   "reanimated corpse",
+   "companion",
+   "woman director",
+   "sexual assault",
+   "femicide",
+   "1930s",
+   "gothic romance",
+   "female scientist",
+   "female revolution",
+   "frankenstein",
+   "women empowerment",
+   "monster girl",
+   "horror romance",
+   "fugitive lovers",
+   "romantic fantasy",
+   "mary shelley",
+   "sci-fi horror",
+   "horror musical",
+   "audacious",
+   "vibrant",
+   "spirit possession"
+  ],
+  "year": 2026
+ },
+ "tmdb:1165366": {
+  "kobis_genres": [
+   "전쟁",
+   "드라마",
+   "액션"
+  ],
+  "tmdb_genres": [
+   "History",
+   "Drama",
+   "War"
+  ],
+  "tmdb_keywords": [
+   "france",
+   "serious"
+  ],
+  "year": 2026
+ },
+ "tmdb:1165369": {
+  "kobis_genres": [
+   "액션",
+   "드라마",
+   "전쟁"
+  ],
+  "tmdb_genres": [
+   "History",
+   "Drama",
+   "War"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1168719": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "tree",
+   "1970s",
+   "sexism",
+   "female protagonist",
+   "counter-culture",
+   "period drama",
+   "woman director",
+   "botanical garden",
+   "botany",
+   "university town",
+   "1900s",
+   "covid-19",
+   "non-linear narrative",
+   "2020s",
+   "multiple timelines"
+  ],
+  "year": 2026
+ },
+ "tmdb:1170608": {
+  "kobis_genres": [
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "religious war",
+   "sequel",
+   "space",
+   "planet",
+   "desert",
+   "space opera",
+   "space adventure",
+   "messianic",
+   "political conspiracy"
+  ],
+  "year": 2026
+ },
+ "tmdb:1182861": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "scholarship",
+   "heroin",
+   "surrealism",
+   "family drama",
+   "nostalgic",
+   "2000s",
+   "hiv/aids epidemic",
+   "melodramatic"
+  ],
+  "year": 2025
+ },
+ "tmdb:11866": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "robbery",
+   "based on novel or book",
+   "sandstorm",
+   "affectation",
+   "pilot",
+   "gobi desert",
+   "mongolia",
+   "survival",
+   "disaster",
+   "airplane crash",
+   "struggle for survival",
+   "desert",
+   "based on movie",
+   "oil rig ",
+   "desert storm",
+   "inspirational",
+   "smugglers",
+   "cargo plane",
+   "crash survivor",
+   "absurd",
+   "admiring",
+   "adoring",
+   "appreciative",
+   "awestruck",
+   "baffled"
+  ],
+  "year": 2004
+ },
+ "tmdb:1188968": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "schizophrenia",
+   "sibling relationship",
+   "family secrets",
+   "dysfunctional family",
+   "mental illness",
+   "documentary",
+   "caregiver burden"
+  ],
+  "year": 2024
+ },
+ "tmdb:11948": {
+  "kobis_genres": [
+   "드라마",
+   "전쟁"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "war crimes",
+   "world war ii",
+   "prisoner of war",
+   "pacific war",
+   "court martial",
+   "prison camp",
+   "meditative",
+   "1940s",
+   "java, indonesia",
+   "depressing",
+   "complicated",
+   "distressing",
+   "frustrated"
+  ],
+  "year": 1983
+ },
+ "tmdb:1198994": {
+  "kobis_genres": [
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "bullying",
+   "role reversal",
+   "survival",
+   "struggle for survival",
+   "survival horror",
+   "deserted island",
+   "power struggle",
+   "colleagues",
+   "bullying in the workplace",
+   "plane crash",
+   "gender inequality",
+   "comedy thriller",
+   "comedy horror"
+  ],
+  "year": 2026
+ },
+ "tmdb:1208270": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1208271": {
+  "kobis_genres": [
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1208274": {
+  "kobis_genres": [
+   "드라마",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1208348": {
+  "kobis_genres": [
+   "드라마",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "self-discovery",
+   "tokyo, japan",
+   "candid",
+   "social isolation",
+   "actor",
+   "emotional healing",
+   "inner conflict",
+   "rental family",
+   "bold",
+   "hopeful",
+   "human connection",
+   "search for identity",
+   "surrogate roles",
+   "emotional bonding",
+   "expatriate life",
+   "professional actor",
+   "longing for belonging",
+   "coping with grief"
+  ],
+  "year": 2025
+ },
+ "tmdb:1214931": {
+  "kobis_genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "History",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "world war ii",
+   "nuremberg trials",
+   "based on true story",
+   "nuremberg, germany",
+   "post world war ii",
+   "historical drama",
+   "1940s",
+   "hermann göring"
+  ],
+  "year": 2025
+ },
+ "tmdb:1219556": {
+  "kobis_genres": [
+   "스릴러",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "disaster",
+   "madness",
+   "mysterious",
+   "dread",
+   "strange",
+   "psychological",
+   "suspense",
+   "psychological horror",
+   "horror",
+   "thriller",
+   "chime",
+   "cooking class"
+  ],
+  "year": 2024
+ },
+ "tmdb:1226777": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "sports",
+   "baseball",
+   "massachusetts",
+   "male friendship",
+   "new england",
+   "baseball field",
+   "amateur sports",
+   "1990s",
+   "baseball game",
+   "afternoon"
+  ],
+  "year": 2025
+ },
+ "tmdb:1226863": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Family",
+   "Comedy",
+   "Adventure",
+   "Fantasy",
+   "Animation"
+  ],
+  "tmdb_keywords": [
+   "galaxy",
+   "friendship",
+   "sibling relationship",
+   "space travel",
+   "sequel",
+   "space",
+   "based on video game",
+   "buddy comedy",
+   "aftercreditsstinger",
+   "duringcreditsstinger",
+   "space adventure",
+   "father son relationship",
+   "parallel universe",
+   "brother brother relationship",
+   "talking animal",
+   "magic land",
+   "3d animation"
+  ],
+  "year": 2026
+ },
+ "tmdb:1228710": {
+  "kobis_genres": [
+   "액션",
+   "어드벤처"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "galaxy",
+   "bounty hunter",
+   "spin off",
+   "space opera",
+   "space adventure",
+   "based on tv series",
+   "master apprentice relationship"
+  ],
+  "year": 2026
+ },
+ "tmdb:122906": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "london, england",
+   "soulmates",
+   "parent child relationship",
+   "time travel",
+   "family secrets",
+   "cornwall, england",
+   "family",
+   "second chance",
+   "time-manipulation",
+   "playful",
+   "introspective",
+   "intimate",
+   "whimsical",
+   "appreciative",
+   "celebratory",
+   "compassionate",
+   "exuberant",
+   "hopeful",
+   "viajes en el tiempo",
+   "viaje en el tiempo"
+  ],
+  "year": 2013
+ },
+ "tmdb:1232493": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "palestinian-israeli conflict",
+   "palestine",
+   "fascism",
+   "zionism",
+   "ethnic cleansing",
+   "colonisation",
+   "racism",
+   "inequality",
+   "anti-apartheid",
+   "occupation",
+   "palestinian resistance",
+   "jewish supremacy"
+  ],
+  "year": 2024
+ },
+ "tmdb:1235769": {
+  "kobis_genres": [
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Mystery",
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "loss of loved one",
+   "school trip",
+   "sister",
+   "revenge",
+   "death of sister",
+   "road movie",
+   "mother daughter relationship",
+   "sister sister relationship",
+   "gyeongju, south korea"
+  ],
+  "year": 2026
+ },
+ "tmdb:1241052": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "upper class",
+   "identity",
+   "female friendship",
+   "arkansas",
+   "coming of age",
+   "mother daughter relationship",
+   "2000s",
+   "best friends",
+   "theater kids"
+  ],
+  "year": 2026
+ },
+ "tmdb:1241436": {
+  "kobis_genres": [
+   "액션",
+   "드라마",
+   "전쟁"
+  ],
+  "tmdb_genres": [
+   "War",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "u.s. navy seal",
+   "docudrama",
+   "iraq war",
+   "platoon",
+   "desert",
+   "behind enemy lines",
+   "real time",
+   "rookie",
+   "post 9/11",
+   "2000s"
+  ],
+  "year": 2025
+ },
+ "tmdb:1241674": {
+  "kobis_genres": [
+   "스릴러",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2024
+ },
+ "tmdb:1244809": {
+  "kobis_genres": [
+   "미스터리",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Mystery",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on play or musical",
+   "snow",
+   "train station"
+  ],
+  "year": 2026
+ },
+ "tmdb:1246049": {
+  "kobis_genres": [
+   "판타지",
+   "멜로/로맨스",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Fantasy",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "paris, france",
+   "based on novel or book",
+   "vampire",
+   "beheading",
+   "parfum",
+   "gargoyle",
+   "gothic horror",
+   "music box",
+   "eternal love",
+   "19th century",
+   "15th century",
+   "loss of wife",
+   "dracula"
+  ],
+  "year": 2025
+ },
+ "tmdb:1246211": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "antagonistic",
+   "baffled",
+   "celebratory",
+   "disapproving"
+  ],
+  "year": 2024
+ },
+ "tmdb:1248832": {
+  "kobis_genres": [
+   "코미디",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "capitalism",
+   "greed",
+   "climate change",
+   "dark comedy",
+   "redemption",
+   "satire",
+   "billionaire",
+   "oil industry",
+   "ego",
+   "corporate power",
+   "political satire",
+   "aggressive",
+   "environmental disaster",
+   "satirical",
+   "ironic",
+   "political",
+   "power",
+   "absurd",
+   "depressing",
+   "assertive",
+   "earnest"
+  ],
+  "year": 2026
+ },
+ "tmdb:1251630": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1255833": {
+  "kobis_genres": [
+   "어드벤처",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "race against time",
+   "california",
+   "based on novel or book",
+   "escape",
+   "ocean",
+   "whale",
+   "oxygen",
+   "search",
+   "death of father",
+   "survival",
+   "fear",
+   "eaten alive",
+   "curious",
+   "coast",
+   "scuba diver",
+   "callous",
+   "embarrassed",
+   "sperm whale",
+   "survival thriller"
+  ],
+  "year": 2026
+ },
+ "tmdb:1257406": {
+  "kobis_genres": [
+   "기타"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Mystery",
+   "Thriller",
+   "History"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "based on true story",
+   "joseph stalin",
+   "prosecutor",
+   "government corruption",
+   "historical drama",
+   "1930s",
+   "courtroom drama",
+   "soviet union history",
+   "ussr"
+  ],
+  "year": 2025
+ },
+ "tmdb:1259102": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "코미디",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "afterlife",
+   "widow",
+   "marriage",
+   "romcom",
+   "woman between two men",
+   "first love",
+   "death of husband",
+   "eternity",
+   "death of spouse",
+   "reflective",
+   "difficult choice",
+   "memories",
+   "loving",
+   "fantasy",
+   "reminiscent",
+   "souls"
+  ],
+  "year": 2025
+ },
+ "tmdb:1260649": {
+  "kobis_genres": [
+   "액션",
+   "코미디",
+   "어드벤처",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Comedy",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "video game",
+   "winter",
+   "sequel",
+   "jungle",
+   "snow",
+   "body swap",
+   "christmas",
+   "animal",
+   "based on game",
+   "2026"
+  ],
+  "year": 2026
+ },
+ "tmdb:1263337": {
+  "kobis_genres": [
+   "드라마",
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "alaska",
+   "dog",
+   "special forces",
+   "military",
+   "american wilderness",
+   "man vs nature",
+   "plane crash",
+   "survival thriller",
+   "extreme conditions"
+  ],
+  "year": 2026
+ },
+ "tmdb:1265717": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1266127": {
+  "kobis_genres": [
+   "공포(호러)",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "escape",
+   "ritual",
+   "dark comedy",
+   "satanism",
+   "gore",
+   "pact with the devil",
+   "sequel",
+   "cat and mouse",
+   "game",
+   "exploding body",
+   "satanic ritual",
+   "satanic cult",
+   "estranged sister",
+   "sister sister relationship",
+   "mischievous",
+   "satanic",
+   "sisters",
+   "death game",
+   "horror",
+   "hilarious",
+   "intense",
+   "scathing"
+  ],
+  "year": 2026
+ },
+ "tmdb:1268127": {
+  "kobis_genres": [
+   "액션",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Action",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "double agent",
+   "double cross",
+   "undercover operation",
+   "south korea",
+   "north korea",
+   "inter-korean relations",
+   "national intelligence service (nis)",
+   "political conspiracy",
+   "spy vs spy",
+   "deadly alliance",
+   "trust no one",
+   "hidden truths",
+   "silent war",
+   "broken loyalty",
+   "shadow politics",
+   "cold betrayal",
+   "final operation",
+   "intelligence war",
+   "nis agent",
+   "humint"
+  ],
+  "year": 2026
+ },
+ "tmdb:1268800": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Documentary",
+   "Music"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1272837": {
+  "kobis_genres": [
+   "공포(호러)",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "england",
+   "satanism",
+   "cult",
+   "sequel",
+   "zombie",
+   "crucifix",
+   "survival horror",
+   "satanic cult",
+   "zombie apocalypse",
+   "woman director",
+   "northumberland",
+   "post-apocalyptic"
+  ],
+  "year": 2026
+ },
+ "tmdb:1275779": {
+  "kobis_genres": [
+   "SF",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "new york city",
+   "childhood trauma",
+   "alien",
+   "on the run",
+   "kansas city",
+   "mind reading",
+   "alien invasion",
+   "meteorologist",
+   "whistleblower",
+   "conspiracy thriller",
+   "cliché"
+  ],
+  "year": 2026
+ },
+ "tmdb:1276686": {
+  "kobis_genres": [
+   "미스터리",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1277872": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "sexuality",
+   "identity crisis",
+   "bourgeoisie",
+   "coming of age",
+   "crush",
+   "co-workers relationship",
+   "construction site",
+   "teenage boy",
+   "bricklayer",
+   "lgbt",
+   "construction worker",
+   "apprenticeship",
+   "war",
+   "war in ukraine",
+   "teenager",
+   "south of france"
+  ],
+  "year": 2025
+ },
+ "tmdb:1277884": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy",
+   "Music"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1283515": {
+  "kobis_genres": [
+   "범죄",
+   "드라마",
+   "미스터리",
+   "멜로/로맨스",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "psychological thriller",
+   "novelist",
+   "hidden truth",
+   "erotic thriller",
+   "ghost writer"
+  ],
+  "year": 2026
+ },
+ "tmdb:1284016": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Music",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "songwriting",
+   "boy band",
+   "music",
+   "past their prime"
+  ],
+  "year": 2026
+ },
+ "tmdb:1284465": {
+  "kobis_genres": [
+   "액션",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Drama",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "robin hood",
+   "based on myths, legends or folklore",
+   "grim",
+   "somber",
+   "salvation",
+   "grimdark"
+  ],
+  "year": 2026
+ },
+ "tmdb:1285895": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "new york city",
+   "poet"
+  ],
+  "year": 2026
+ },
+ "tmdb:1285965": {
+  "kobis_genres": [
+   "액션",
+   "스릴러",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "shark attack",
+   "animal attack",
+   "tape",
+   "serial killer",
+   "creature",
+   "shark",
+   "held captive",
+   "survival horror",
+   "tape recording  ",
+   "killer shark",
+   "ritual sacrifice",
+   "animal horror",
+   "female surfer",
+   "psychological horror",
+   "horror"
+  ],
+  "year": 2025
+ },
+ "tmdb:1287141": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "dark comedy",
+   "biker",
+   "male homosexuality",
+   "devotion",
+   "bdsm",
+   "lgbt",
+   "submission",
+   "shocking",
+   "dominance submissiveness",
+   "biker band",
+   "barbershop quartet",
+   "gay theme",
+   "serious",
+   "s&m",
+   "biker gang",
+   "disheartening",
+   "frustrated",
+   "harsh",
+   "kent"
+  ],
+  "year": 2025
+ },
+ "tmdb:1287846": {
+  "kobis_genres": [
+   "코미디",
+   "범죄",
+   "서부극(웨스턴)"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Western",
+   "Comedy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1288072": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "cake",
+   "supernatural",
+   "woods",
+   "torture",
+   "couple",
+   "anniversary",
+   "folk horror",
+   "psychological horror",
+   "supernatural presence",
+   "remote cabin",
+   "ominous silence",
+   "occult ritual",
+   "ancestral curse",
+   "mind distortion",
+   "unreliable reality",
+   "emotional rupture",
+   "shared guilt"
+  ],
+  "year": 2025
+ },
+ "tmdb:1290821": {
+  "kobis_genres": [
+   "액션",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "home invasion",
+   "mysterious girl",
+   "ghosts of the past",
+   "isolated island",
+   "child protection",
+   "audacious",
+   "solitary life",
+   "hidden secret",
+   "close‑quarters combat",
+   "dangerous escalation",
+   "storm rescue",
+   "unexpected threat",
+   "violent assault",
+   "protective instinct",
+   "lone protector",
+   "intense action thriller",
+   "siege situation"
+  ],
+  "year": 2026
+ },
+ "tmdb:1291595": {
+  "kobis_genres": [
+   "공포(호러)",
+   "미스터리",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "trauma",
+   "cult",
+   "sequel",
+   "evil spirit",
+   "demon",
+   "dentist",
+   "duringcreditsstinger",
+   "other dimension",
+   "mother daughter relationship",
+   "insidious",
+   "supernatural horror",
+   "horror"
+  ],
+  "year": 2026
+ },
+ "tmdb:1292585": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2024
+ },
+ "tmdb:1294380": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book"
+  ],
+  "year": 2026
+ },
+ "tmdb:1298085": {
+  "kobis_genres": [
+   "드라마",
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Fantasy",
+   "Horror"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1300926": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Animation",
+   "Comedy",
+   "Family",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "island",
+   "spider",
+   "catapult",
+   "father",
+   "sequel",
+   "family",
+   "based on video game",
+   "kids",
+   "birds",
+   "pigs",
+   "3d animation",
+   "comedy",
+   "sport"
+  ],
+  "year": 2026
+ },
+ "tmdb:1300968": {
+  "kobis_genres": [
+   "액션",
+   "스릴러",
+   "어드벤처"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "dystopia",
+   "post-apocalyptic future",
+   "killing fields",
+   "sequel",
+   "prequel",
+   "based on young adult novel",
+   "fiction",
+   "fantasy",
+   "violent revenge"
+  ],
+  "year": 2026
+ },
+ "tmdb:1302904": {
+  "kobis_genres": [
+   "판타지",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Fantasy",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "witch",
+   "based on novel or book",
+   "magic",
+   "halloween",
+   "family relationships",
+   "sequel",
+   "family",
+   "legacy",
+   "inspirational",
+   "provocative",
+   "dramatic",
+   "reminiscent",
+   "romantic",
+   "exuberant",
+   "foreboding",
+   "gloomy"
+  ],
+  "year": 2026
+ },
+ "tmdb:1304034": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2021
+ },
+ "tmdb:1304313": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "journalist",
+   "egypt",
+   "monster",
+   "ritual",
+   "kidnapping",
+   "pyramid",
+   "investigation",
+   "supernatural",
+   "mummy",
+   "possession",
+   "disappearance",
+   "curse",
+   "demon",
+   "tomb",
+   "missing person",
+   "mysterious",
+   "monster movie",
+   "supernatural horror",
+   "body horror",
+   "bewildered",
+   "frightened"
+  ],
+  "year": 2026
+ },
+ "tmdb:1306820": {
+  "kobis_genres": [
+   "드라마",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "dance",
+   "flamenco",
+   "single mother",
+   "perfectionist",
+   "mother daughter estrangement",
+   "bully victim",
+   "dance film",
+   "mother daughter relationship",
+   "civil servant",
+   "public servant",
+   "office worker",
+   "perfectionism"
+  ],
+  "year": 2026
+ },
+ "tmdb:1307247": {
+  "kobis_genres": [
+   "액션",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "sequel"
+  ],
+  "year": 2026
+ },
+ "tmdb:1310677": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "north korean defector",
+   "inter-korean relations"
+  ],
+  "year": 2026
+ },
+ "tmdb:1314481": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "new york city",
+   "based on novel or book",
+   "power takeover",
+   "sequel",
+   "fashion",
+   "fashion show",
+   "fashion magazine",
+   "haute couture",
+   "dramedy",
+   "magazine editor",
+   "fashion industry",
+   "milan, italy",
+   "workplace culture",
+   "business successor",
+   "fashionista",
+   "fashion week"
+  ],
+  "year": 2026
+ },
+ "tmdb:1315772": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Animation",
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "magic",
+   "sequel",
+   "alien",
+   "prequel",
+   "hollywood",
+   "spin off",
+   "henchman",
+   "filmmaking",
+   "silent film",
+   "framing device",
+   "duringcreditsstinger",
+   "women's suffrage",
+   "1920s",
+   "humanoid robot",
+   "3d animation",
+   "monsters",
+   "hilarious",
+   "vibrant",
+   "early sound film"
+  ],
+  "year": 2026
+ },
+ "tmdb:1315931": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2023
+ },
+ "tmdb:1316092": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "dying and death",
+   "infidelity",
+   "based on novel or book",
+   "forbidden love",
+   "grief",
+   "orphan",
+   "period drama",
+   "sexual sadism",
+   "kinky",
+   "foster child",
+   "18th century",
+   "woman director",
+   "gothic romance",
+   "whitewashing",
+   "passion and romance",
+   "romantic drama",
+   "violence",
+   "romantic",
+   "gothic period",
+   "pettiness",
+   "period romance",
+   "sensual",
+   "steamy romance"
+  ],
+  "year": 2026
+ },
+ "tmdb:1316147": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "tmdb_keywords": [
+   "car race",
+   "mouse",
+   "racing",
+   "race car driver",
+   "cartoon mouse",
+   "grand prix",
+   "motor racing",
+   "3d animation",
+   "race car driving",
+   "speed racing",
+   "animation",
+   "car racing"
+  ],
+  "year": 2025
+ },
+ "tmdb:1317288": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "infidelity",
+   "new york city",
+   "london, england",
+   "new jersey",
+   "paris, france",
+   "sports",
+   "capitalism",
+   "pregnancy",
+   "hustler",
+   "narcissism",
+   "ping pong",
+   "jewish american",
+   "police chase",
+   "tokyo, japan",
+   "post world war ii",
+   "shoe salesman",
+   "scheming",
+   "1950s",
+   "abused wife",
+   "dedication",
+   "american businessman",
+   "jewish",
+   "table tennis",
+   "bewildered"
+  ],
+  "year": 2025
+ },
+ "tmdb:1317410": {
+  "kobis_genres": [
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ],
+  "tmdb_keywords": [
+   "assassin",
+   "jungle"
+  ],
+  "year": 2026
+ },
+ "tmdb:1317512": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "high school"
+  ],
+  "year": 2025
+ },
+ "tmdb:1318413": {
+  "kobis_genres": [
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "History",
+   "War"
+  ],
+  "tmdb_keywords": [
+   "weather forecast",
+   "world war ii",
+   "metereologist",
+   "d-day",
+   "historical drama",
+   "1940s",
+   "clinical",
+   "extreme weather",
+   "matter of fact",
+   "unexpected problems",
+   "high‑stakes mission"
+  ],
+  "year": 2026
+ },
+ "tmdb:1321179": {
+  "kobis_genres": [
+   "사극",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "History",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "coup d'etat",
+   "exile",
+   "based on true story",
+   "king",
+   "period drama",
+   "middle ages (476-1453)",
+   "historical drama",
+   "depose",
+   "nobleman",
+   "15th century",
+   "joseon dynasty (1392–1910)",
+   "based on real person",
+   "the gyeyu rebellion"
+  ],
+  "year": 2026
+ },
+ "tmdb:1325734": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "infidelity",
+   "boston, massachusetts",
+   "dark comedy",
+   "romcom",
+   "engaged couple",
+   "trust issues",
+   "provocative",
+   "bewildered"
+  ],
+  "year": 2026
+ },
+ "tmdb:1327819": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Adventure",
+   "Comedy",
+   "Family",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "human vs nature",
+   "spy",
+   "beaver",
+   "oregon, usa",
+   "transhumanism",
+   "consciousness",
+   "aftercreditsstinger",
+   "duringcreditsstinger",
+   "human becoming an animal",
+   "robotic animal",
+   "mischievous",
+   "3d animation",
+   "amused",
+   "bold",
+   "enthusiastic",
+   "pixar"
+  ],
+  "year": 2026
+ },
+ "tmdb:1328539": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2022
+ },
+ "tmdb:1329853": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1329864": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1337732": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1338469": {
+  "kobis_genres": [
+   "다큐멘터리",
+   "드라마"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2024
+ },
+ "tmdb:1339713": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "obsession",
+   "supernatural",
+   "possession",
+   "wish",
+   "unrequited love",
+   "couple",
+   "absurdism",
+   "self-harm",
+   "supernatural horror",
+   "psychological",
+   "independent film",
+   "psychological horror",
+   "cursed object"
+  ],
+  "year": 2026
+ },
+ "tmdb:13398": {
+  "kobis_genres": [
+   "애니메이션",
+   "드라마",
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "baby",
+   "drag queen",
+   "holiday",
+   "tokyo, japan",
+   "alcoholic",
+   "blunt",
+   "lgbt",
+   "adult animation",
+   "christmas",
+   "anime",
+   "depressed",
+   "christmastime",
+   "compassionate",
+   "xmas",
+   "yuletide",
+   "christmastide"
+  ],
+  "year": 2003
+ },
+ "tmdb:1340331": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1353467": {
+  "kobis_genres": [
+   "드라마",
+   "가족"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1361545": {
+  "kobis_genres": [
+   "판타지",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1361562": {
+  "kobis_genres": [
+   "가족",
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1365683": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "History",
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "venice, italy",
+   "orphanage",
+   "violin",
+   "orphan",
+   "18th century",
+   "based on real person"
+  ],
+  "year": 2025
+ },
+ "tmdb:1365928": {
+  "kobis_genres": [
+   "코미디",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "high school",
+   "teacher"
+  ],
+  "year": 2026
+ },
+ "tmdb:1367642": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "wyoming, usa",
+   "based on novel or book",
+   "loss of loved one",
+   "forgiveness",
+   "release from prison",
+   "mistake",
+   "car accident",
+   "second chance",
+   "ex-con",
+   "child custody",
+   "return to hometown",
+   "romantic drama",
+   "romantic",
+   "apologetic",
+   "melodramatic",
+   "ridiculous",
+   "broken relationships",
+   "parental struggle",
+   "reconnecting with child",
+   "protective motherhood"
+  ],
+  "year": 2026
+ },
+ "tmdb:1367933": {
+  "kobis_genres": [
+   "미스터리",
+   "판타지",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1368166": {
+  "kobis_genres": [
+   "스릴러",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "manipulation",
+   "psychological thriller",
+   "housekeeper",
+   "dominance",
+   "attic",
+   "housemaid",
+   "enigmatic",
+   "vindictive",
+   "adaptation",
+   "secret",
+   "mystery",
+   "suspense thriller",
+   "ambiguous",
+   "antagonistic",
+   "authoritarian",
+   "cruel",
+   "power shift",
+   "social disparity"
+  ],
+  "year": 2025
+ },
+ "tmdb:1368337": {
+  "kobis_genres": [
+   "액션",
+   "드라마",
+   "어드벤처"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Action",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "ship",
+   "trojan war",
+   "greek mythology",
+   "historical fiction",
+   "ancient world",
+   "period drama",
+   "based on song, poem or rhyme",
+   "greek history",
+   "voyage",
+   "peplum",
+   "ancient",
+   "trojan horse",
+   "mediterranean sea",
+   "bronze age",
+   "mythical",
+   "odyssey",
+   "sword and sandal",
+   "epic fantasy"
+  ],
+  "year": 2026
+ },
+ "tmdb:1368535": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Fantasy",
+   "Romance",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1369553": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1369554": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2024
+ },
+ "tmdb:1371035": {
+  "kobis_genres": [
+   "코미디",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1371185": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Music",
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "wisconsin",
+   "based on true story",
+   "based on movie",
+   "milwaukee wisconsin",
+   "tribute band",
+   "sentimental",
+   "biographical drama",
+   "based on documentary"
+  ],
+  "year": 2025
+ },
+ "tmdb:1379219": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1383154": {
+  "kobis_genres": [
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "remake",
+   "based on movie",
+   "intense"
+  ],
+  "year": 2026
+ },
+ "tmdb:1384111": {
+  "kobis_genres": [
+   "SF",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Romance"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1384112": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1384113": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1384216": {
+  "kobis_genres": [
+   "액션",
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "dystopia",
+   "denver, colorado",
+   "pilot",
+   "colorado",
+   "grief",
+   "pandemic",
+   "detached",
+   "lonely man",
+   "death of wife",
+   "wonder",
+   "scavengers",
+   "loving",
+   "derisive",
+   "group",
+   "dogs",
+   "post-apocalyptic"
+  ],
+  "year": 2026
+ },
+ "tmdb:1384758": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Adventure",
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "ice age",
+   "sequel",
+   "snow",
+   "saber-toothed tiger",
+   "woolly mammoth"
+  ],
+  "year": 2027
+ },
+ "tmdb:1392527": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "coming of age",
+   "female protagonist",
+   "1980s",
+   "shōwa era (1926-89)",
+   "economic bubble"
+  ],
+  "year": 2025
+ },
+ "tmdb:1393083": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "jeju uprising",
+   "jeju island"
+  ],
+  "year": 2026
+ },
+ "tmdb:1393096": {
+  "kobis_genres": [
+   "가족",
+   "미스터리",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Mystery"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1394740": {
+  "kobis_genres": [
+   "범죄",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "gambling",
+   "based on comic",
+   "gambler",
+   "based on manhwa"
+  ],
+  "year": 2026
+ },
+ "tmdb:1396749": {
+  "kobis_genres": [
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "k-pop",
+   "idol group"
+  ],
+  "year": 2026
+ },
+ "tmdb:1400336": {
+  "kobis_genres": [
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "marriage",
+   "romcom",
+   "family relationships",
+   "sequel",
+   "overbearing father",
+   "daughter–in–law father–in–law relationship",
+   "grand",
+   "witty",
+   "amused",
+   "familiar"
+  ],
+  "year": 2026
+ },
+ "tmdb:1400837": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "supernatural",
+   "haunted house",
+   "evil spirit",
+   "demon",
+   "family",
+   "entity",
+   "ghost hunter",
+   "mother daughter estrangement",
+   "father daughter relationship",
+   "mother daughter relationship",
+   "supernatural horror",
+   "psychological",
+   "psychological horror"
+  ],
+  "year": 2026
+ },
+ "tmdb:1408207": {
+  "kobis_genres": [
+   "드라마",
+   "스릴러",
+   "가족"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "bethlehem",
+   "religion",
+   "prophet",
+   "virgin mary",
+   "biblical"
+  ],
+  "year": 2026
+ },
+ "tmdb:1411577": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Fantasy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "mother son relationship"
+  ],
+  "year": 2026
+ },
+ "tmdb:1418217": {
+  "kobis_genres": [
+   "미스터리",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Mystery",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "skeleton",
+   "based on novel or book",
+   "abusive father",
+   "genius",
+   "murder",
+   "kickboxing",
+   "police investigation",
+   "combat sports",
+   "knockout",
+   "shogi",
+   "abused child",
+   "inner conflict",
+   "mystery",
+   "human mystery",
+   "male protagonists",
+   "jkick",
+   "passion for games",
+   "human drama",
+   "nagano, japan"
+  ],
+  "year": 2025
+ },
+ "tmdb:1418428": {
+  "kobis_genres": [
+   "범죄",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Crime",
+   "Thriller",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "newspaper",
+   "journalist",
+   "politics",
+   "1970s",
+   "journalism",
+   "based on true story",
+   "press freedom",
+   "president",
+   "conspiracy theory",
+   "conspiracy",
+   "osaka, japan",
+   "first lady",
+   "political assassination",
+   "newspaper man",
+   "assassination attempt",
+   "korea president",
+   "park chung-hee",
+   "seoul, south korea",
+   "conspiracy thriller",
+   "korean central intelligence agency (kcia)"
+  ],
+  "year": 2026
+ },
+ "tmdb:1418811": {
+  "kobis_genres": [
+   "SF",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Fantasy",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "korean reunification"
+  ],
+  "year": 2026
+ },
+ "tmdb:1419053": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Fantasy",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "princess",
+   "marriage proposal",
+   "mermaid",
+   "futuristic society",
+   "anime",
+   "interspecies romance",
+   "love story",
+   "coexistence",
+   "urban fantasy"
+  ],
+  "year": 2025
+ },
+ "tmdb:1419076": {
+  "kobis_genres": [
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Crime"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1421903": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "monster",
+   "england",
+   "superstition",
+   "religion and supernatural",
+   "peasant",
+   "village",
+   "satanism",
+   "mute",
+   "curse",
+   "werewolf",
+   "creature",
+   "gothic horror",
+   "witchcraft",
+   "farmer",
+   "occult",
+   "metamorphosis",
+   "based on myths, legends or folklore",
+   "folk horror",
+   "lycanthrope",
+   "medieval england",
+   "14th century",
+   "grimdark",
+   "period piece",
+   "1300s"
+  ],
+  "year": 2026
+ },
+ "tmdb:1423191": {
+  "kobis_genres": [
+   "공포(호러)",
+   "액션",
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "infection",
+   "outbreak",
+   "survival",
+   "snow",
+   "zombie",
+   "based on video game",
+   "survival horror",
+   "reboot",
+   "zombie apocalypse",
+   "courier service",
+   "virus",
+   "body horror",
+   "amused",
+   "zombie horror",
+   "medical courier"
+  ],
+  "year": 2026
+ },
+ "tmdb:1425837": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1430077": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "witch",
+   "mushroom",
+   "supernatural",
+   "grave",
+   "gothic horror",
+   "alcoholic",
+   "gothic",
+   "novelist",
+   "elevator",
+   "haunted hotel",
+   "mysterious",
+   "folk horror",
+   "supernatural horror",
+   "rural ireland",
+   "horror",
+   "sinister",
+   "funeral urn"
+  ],
+  "year": 2026
+ },
+ "tmdb:143465": {
+  "kobis_genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "short film"
+  ],
+  "year": 1990
+ },
+ "tmdb:1437696": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "History"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "germany",
+   "road trip",
+   "grief",
+   "black and white",
+   "writer",
+   "docudrama",
+   "east germany",
+   "journey",
+   "1940s",
+   "west germany",
+   "father daughter relationship",
+   "cold war era",
+   "occupied germany",
+   "fatherland"
+  ],
+  "year": 2026
+ },
+ "tmdb:144": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "berlin, germany",
+   "dreams",
+   "library",
+   "circus",
+   "angel",
+   "berlin wall",
+   "immortality",
+   "observer",
+   "black and white",
+   "perception",
+   "thoughtful",
+   "mortality",
+   "sentimental",
+   "adoring",
+   "powerful"
+  ],
+  "year": 1987
+ },
+ "tmdb:1443": {
+  "kobis_genres": [
+   "미스터리",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "suicide",
+   "based on novel or book",
+   "michigan",
+   "suicide attempt",
+   "1970s",
+   "coming of age",
+   "suburb",
+   "lust",
+   "family",
+   "catholic",
+   "overprotective parent",
+   "teen suicide",
+   "femininity",
+   "woman director",
+   "male gaze",
+   "anxious",
+   "cautionary",
+   "sisters",
+   "disheartening"
+  ],
+  "year": 2000
+ },
+ "tmdb:1447630": {
+  "kobis_genres": [
+   "드라마",
+   "코미디",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1449863": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1451417": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1452168": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Music",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "cellist",
+   "los angeles, california"
+  ],
+  "year": 2026
+ },
+ "tmdb:1453301": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1453303": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "zainichi"
+  ],
+  "year": 2026
+ },
+ "tmdb:1454819": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1454824": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1457866": {
+  "kobis_genres": [
+   "액션",
+   "드라마",
+   "코미디",
+   "스릴러",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Crime",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "1970s",
+   "dark comedy",
+   "sequel",
+   "film noir",
+   "hollywood",
+   "los angeles, california",
+   "period drama",
+   "dramedy",
+   "fixer",
+   "irreverent",
+   "offbeat",
+   "witty",
+   "crime"
+  ],
+  "year": 2026
+ },
+ "tmdb:1461201": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Mystery",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "self-discovery",
+   "supernatural",
+   "redemption",
+   "family secrets",
+   "slice of life",
+   "guardian",
+   "shrine",
+   "spiritual journey",
+   "anime"
+  ],
+  "year": 2026
+ },
+ "tmdb:1461254": {
+  "kobis_genres": [
+   "공포(호러)",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "investigation",
+   "vengeful ghost",
+   "suspense",
+   "female ghost"
+  ],
+  "year": 2026
+ },
+ "tmdb:1462735": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "self-discovery",
+   "screenwriter",
+   "travel",
+   "based on manga",
+   "inn",
+   "human connection",
+   "rural japan"
+  ],
+  "year": 2025
+ },
+ "tmdb:1466302": {
+  "kobis_genres": [
+   "스릴러",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "japan",
+   "moral ambiguity",
+   "poverty",
+   "criminal underworld",
+   "mentor protégé relationship",
+   "social outcast",
+   "identity theft"
+  ],
+  "year": 2025
+ },
+ "tmdb:1470350": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1473635": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1477104": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Science Fiction",
+   "Comedy",
+   "Family"
+  ],
+  "tmdb_keywords": [
+   "farm",
+   "sheep",
+   "halloween",
+   "sequel",
+   "based on cartoon",
+   "horror for children",
+   "claymation",
+   "based on tv series",
+   "comedy",
+   "slapstick humor"
+  ],
+  "year": 2026
+ },
+ "tmdb:14784": {
+  "kobis_genres": [
+   "드라마",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Fantasy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "suicide attempt",
+   "stuntman",
+   "remake",
+   "morphine",
+   "hospital",
+   "patient",
+   "bandit",
+   "filmmaking",
+   "storytelling",
+   "1920s",
+   "grim",
+   "old hollywood",
+   "loving",
+   "playful",
+   "introspective",
+   "audacious",
+   "exuberant",
+   "hopeful",
+   "vibrant"
+  ],
+  "year": 2008
+ },
+ "tmdb:1480382": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "History"
+  ],
+  "tmdb_keywords": [
+   "palestinian-israeli conflict",
+   "palestine",
+   "war crimes",
+   "zionism",
+   "based on true story",
+   "child in peril",
+   "genocide",
+   "gaza strip",
+   "gaza",
+   "devastating",
+   "israeli war crimes",
+   "horrified",
+   "crimes against civilians",
+   "2020s",
+   "palestinian genocide",
+   "gaza massacres",
+   "colonial genocide",
+   "settler genocide",
+   "hind rajab"
+  ],
+  "year": 2025
+ },
+ "tmdb:1483525": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "factory worker",
+   "police brutality",
+   "husband wife relationship",
+   "strike",
+   "funeral",
+   "capitalism",
+   "interview",
+   "alcoholism",
+   "working class",
+   "skinny dipping",
+   "class differences",
+   "family",
+   "documentary filmmaking",
+   "drunkenness",
+   "workers union",
+   "layoffs",
+   "panic attack",
+   "social criticism",
+   "introspective",
+   "welder",
+   "filmmaker"
+  ],
+  "year": 2026
+ },
+ "tmdb:1496928": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "male friendship",
+   "nostalgia",
+   "coming of age",
+   "reunion",
+   "childhood friends",
+   "school life",
+   "anime",
+   "heisei",
+   "rural japan"
+  ],
+  "year": 2026
+ },
+ "tmdb:1498915": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1501239": {
+  "kobis_genres": [
+   "드라마",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1503762": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "class society",
+   "based on novel or book",
+   "england",
+   "feminism",
+   "affectation",
+   "love",
+   "social commentary",
+   "gender roles",
+   "18th century",
+   "courtship",
+   "sisterhood",
+   "searching for love",
+   "social norms",
+   "sister sister relationship",
+   "social criticism",
+   "playful",
+   "inspirational",
+   "period piece",
+   "understated",
+   "overcoming difficulties",
+   "life‑changing mishaps"
+  ],
+  "year": 2026
+ },
+ "tmdb:1511292": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1511305": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "dancer",
+   "trans woman",
+   "gender affirming surgery",
+   "lbgtq+",
+   "craftswoman"
+  ],
+  "year": 2026
+ },
+ "tmdb:1522668": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1522680": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1522686": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1522749": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "college scholastic ability test (csat)"
+  ],
+  "year": 2026
+ },
+ "tmdb:1525987": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "2024 south korean martial law"
+  ],
+  "year": 2026
+ },
+ "tmdb:1532388": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1532395": {
+  "kobis_genres": [
+   "드라마",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "coming of age"
+  ],
+  "year": 2026
+ },
+ "tmdb:1532477": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1534626": {
+  "kobis_genres": [
+   "공연"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2024
+ },
+ "tmdb:1535349": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "anthology",
+   "filmmaking",
+   "anniversary",
+   "cinema"
+  ],
+  "year": 2026
+ },
+ "tmdb:1535971": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "politics",
+   "demonstration",
+   "social justice",
+   "sewol"
+  ],
+  "year": 2026
+ },
+ "tmdb:1536538": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary",
+   "Music"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:1553200": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Mystery",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "sequel",
+   "romance",
+   "anime",
+   "series finale",
+   "based on light novel",
+   "japanese animation"
+  ],
+  "year": 2026
+ },
+ "tmdb:1553969": {
+  "kobis_genres": [
+   "드라마",
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "husband wife relationship",
+   "artificial intelligence (a.i.)",
+   "architect",
+   "arrest",
+   "grief",
+   "grieving parents",
+   "dead son",
+   "humanoid robot",
+   "mother daughter relationship",
+   "near future"
+  ],
+  "year": 2026
+ },
+ "tmdb:1555923": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "tokyo, japan"
+  ],
+  "year": 2026
+ },
+ "tmdb:1559185": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book"
+  ],
+  "year": 2026
+ },
+ "tmdb:1561848": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary",
+   "Adventure",
+   "Family"
+  ],
+  "tmdb_keywords": [
+   "christmas",
+   "gift",
+   "mysterious box"
+  ],
+  "year": 2026
+ },
+ "tmdb:1564614": {
+  "kobis_genres": [
+   "공포(호러)",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "priest",
+   "teenage boy",
+   "lgbt",
+   "lgbt teen",
+   "conversion therapy",
+   "queer",
+   "supernatural horror",
+   "gay theme",
+   "queer horror",
+   "psychological",
+   "independent film",
+   "psychological horror",
+   "teen horror"
+  ],
+  "year": 2026
+ },
+ "tmdb:1568460": {
+  "kobis_genres": [
+   "스릴러",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Horror"
+  ],
+  "tmdb_keywords": [],
+  "year": 2027
+ },
+ "tmdb:1586876": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "based on manga",
+   "anime",
+   "philosophical",
+   "reflective",
+   "complex",
+   "wonder",
+   "playful",
+   "lighthearted",
+   "intimate",
+   "critical",
+   "sentimental",
+   "witty",
+   "whimsical",
+   "admiring",
+   "adoring",
+   "amused",
+   "appreciative",
+   "awestruck",
+   "celebratory",
+   "cheerful",
+   "comforting",
+   "compassionate",
+   "empathetic",
+   "enthusiastic",
+   "euphoric",
+   "excited",
+   "gentle",
+   "powerful",
+   "sincere",
+   "sympathetic",
+   "urgent",
+   "vibrant"
+  ],
+  "year": 2026
+ },
+ "tmdb:1587473": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "test of courage",
+   "supernatural",
+   "mockumentary",
+   "disappearance",
+   "curse",
+   "psychological horror",
+   "university student",
+   "mystery",
+   "thriller",
+   "based on web novel",
+   "horror mockumentary",
+   "horrror"
+  ],
+  "year": 2026
+ },
+ "tmdb:15916": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Fantasy",
+   "Mystery",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "philosophy",
+   "dystopia",
+   "gothic",
+   "adult animation",
+   "anime",
+   "philosophical",
+   "original video animation (ova)",
+   "avant garde",
+   "ambiguous",
+   "subjective"
+  ],
+  "year": 1985
+ },
+ "tmdb:1592084": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "politics",
+   "parliament",
+   "president",
+   "korea president",
+   "korean army",
+   "2024 south korean martial law"
+  ],
+  "year": 2026
+ },
+ "tmdb:1603413": {
+  "kobis_genres": [
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "undercover cop"
+  ],
+  "year": 2027
+ },
+ "tmdb:1606729": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on webcomic or webtoon"
+  ],
+  "year": 2026
+ },
+ "tmdb:1614413": {
+  "kobis_genres": [
+   "스릴러",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2027
+ },
+ "tmdb:1619996": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on children's book"
+  ],
+  "year": 2027
+ },
+ "tmdb:1620822": {
+  "kobis_genres": [
+   "드라마",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Mystery",
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "k-pop"
+  ],
+  "year": 2026
+ },
+ "tmdb:1623376": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "football (soccer)",
+   "based on manga"
+  ],
+  "year": 2026
+ },
+ "tmdb:16307": {
+  "kobis_genres": [
+   "공포(호러)",
+   "스릴러",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "virgin",
+   "island",
+   "based on novel or book",
+   "sacrifice",
+   "scotland",
+   "ritual",
+   "cemetery",
+   "investigation",
+   "cult",
+   "human sacrifice",
+   "rural area",
+   "disappearance",
+   "paganism",
+   "policeman",
+   "bonfire",
+   "psychotronic",
+   "voyeurism",
+   "may day",
+   "folk horror",
+   "isolated island",
+   "song",
+   "sea plane",
+   "harvest festival",
+   "horror musical",
+   "awestruck",
+   "vibrant"
+  ],
+  "year": 1973
+ },
+ "tmdb:1637323": {
+  "kobis_genres": [
+   "가족",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "melancholy",
+   "black and white",
+   "drama",
+   "ambiguous"
+  ],
+  "year": 2025
+ },
+ "tmdb:1660982": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "2024 south korean martial law"
+  ],
+  "year": 2026
+ },
+ "tmdb:1691865": {
+  "kobis_genres": [
+   "공포(호러)",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "based on web series",
+   "based on tv series"
+  ],
+  "year": 2026
+ },
+ "tmdb:1706662": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "ocean",
+   "whale",
+   "dolphin",
+   "ecology",
+   "jeju island"
+  ],
+  "year": 2026
+ },
+ "tmdb:1707874": {
+  "kobis_genres": [
+   "공포(호러)",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "edited from tv series",
+   "k-pop",
+   "based on web series",
+   "idol group",
+   "k-pop group"
+  ],
+  "year": 2026
+ },
+ "tmdb:1708755": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "compilation",
+   "edited from tv series",
+   "based on web series",
+   "vertical cinema",
+   "based on webcomic or webtoon",
+   "based on manhwa"
+  ],
+  "year": 2026
+ },
+ "tmdb:1728590": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "painter",
+   "restaurant owner",
+   "female protagonist",
+   "stepsiblings",
+   "mother daughter relationship",
+   "jeju island",
+   "independent film",
+   "filmmaker",
+   "stepfather stepdaughter relationship"
+  ],
+  "year": 2026
+ },
+ "tmdb:1743604": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "biography",
+   "pianist",
+   "playing piano",
+   "piano",
+   "based on real person"
+  ],
+  "year": 2026
+ },
+ "tmdb:1765072": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "prison",
+   "california",
+   "husband wife relationship",
+   "texas",
+   "manipulation",
+   "fraud",
+   "silicon valley",
+   "business woman",
+   "scandal",
+   "con artist",
+   "psychological thriller",
+   "docudrama",
+   "reenactment",
+   "voyeurism",
+   "multiple perspectives",
+   "con woman",
+   "disgraced",
+   "dreary",
+   "gaslighting",
+   "meta",
+   "independent film",
+   "crime documentary",
+   "psychological drama",
+   "suspenseful",
+   "fraudster",
+   "intense",
+   "biographical documentary",
+   "emotional manipulation"
+  ],
+  "year": 2026
+ },
+ "tmdb:1766767": {
+  "kobis_genres": [
+   "드라마",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "slice of life",
+   "found family",
+   "psychological drama",
+   "human comedy",
+   "domestic fiction",
+   "secret cohabitation",
+   "adultery fallout"
+  ],
+  "year": 2026
+ },
+ "tmdb:1770881": {
+  "kobis_genres": [
+   "범죄",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Mystery"
+  ],
+  "tmdb_keywords": [],
+  "year": 1983
+ },
+ "tmdb:1777750": {
+  "kobis_genres": [
+   "애니메이션",
+   "액션",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Action",
+   "Mystery",
+   "Crime"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1799900": {
+  "kobis_genres": [
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:1803870": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Science Fiction",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2027
+ },
+ "tmdb:1827016": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "time travel",
+   "time machine"
+  ],
+  "year": 2027
+ },
+ "tmdb:184585": {
+  "kobis_genres": [
+   "스릴러",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "ancient civilization",
+   "deforestation",
+   "rainforest",
+   "land developer",
+   "mysterious death",
+   "genetic mutation",
+   "ancient temple"
+  ],
+  "year": 1999
+ },
+ "tmdb:192": {
+  "kobis_genres": [
+   "드라마",
+   "미스터리",
+   "스릴러",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "library",
+   "christianity",
+   "inquisition",
+   "monk",
+   "poison",
+   "secret passage",
+   "religion",
+   "labyrinth",
+   "rich",
+   "middle ages (476-1453)",
+   "persecution",
+   "medieval",
+   "franciscan",
+   "burned at the stake",
+   "poor",
+   "murder mystery",
+   "grotesque",
+   "thoughtful",
+   "theological debate",
+   "14th century",
+   "master disciple relationship",
+   "medieval italy",
+   "umberto eco",
+   "inspirational"
+  ],
+  "year": 1986
+ },
+ "tmdb:19596": {
+  "kobis_genres": [
+   "드라마",
+   "코미디",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Science Fiction",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "artificial intelligence (a.i.)",
+   "computer",
+   "love triangle",
+   "architect",
+   "cello",
+   "romcom",
+   "human vs computer",
+   "romantic rival",
+   "independent film",
+   "romantic"
+  ],
+  "year": 1984
+ },
+ "tmdb:199315": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2011
+ },
+ "tmdb:209274": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "nun",
+   "mine",
+   "family secrets",
+   "tragedy",
+   "black and white",
+   "poland",
+   "convent (nunnery)",
+   "1960s"
+  ],
+  "year": 2013
+ },
+ "tmdb:21610": {
+  "kobis_genres": [
+   "SF",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "police",
+   "undercover",
+   "chase",
+   "war veteran",
+   "murder",
+   "serial killer",
+   "terrorism",
+   "neo-noir"
+  ],
+  "year": 1981
+ },
+ "tmdb:227877": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Horror"
+  ],
+  "tmdb_keywords": [
+   "countryside",
+   "murder",
+   "torture",
+   "home invasion",
+   "family"
+  ],
+  "year": 2013
+ },
+ "tmdb:2433": {
+  "kobis_genres": [
+   "코미디",
+   "드라마",
+   "뮤지컬"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "new love",
+   "sibling relationship",
+   "mistake in person",
+   "unexpected happiness",
+   "twin sister",
+   "painting",
+   "fair",
+   "bridge",
+   "musical",
+   "man of one's dreams",
+   "ideal",
+   "ballet",
+   "twins",
+   "musical comedy",
+   "sister sister relationship"
+  ],
+  "year": 1967
+ },
+ "tmdb:254320": {
+  "kobis_genres": [
+   "판타지",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "hotel",
+   "suicide attempt",
+   "boat",
+   "dystopia",
+   "woods",
+   "romance",
+   "punishment",
+   "revenge",
+   "swimming",
+   "grave digging",
+   "dead rabbit",
+   "blind woman",
+   "manhunt",
+   "shooting an animal",
+   "irreverent",
+   "farcical",
+   "scathing"
+  ],
+  "year": 2015
+ },
+ "tmdb:25538": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "daughter",
+   "love triangle",
+   "businessman",
+   "photography",
+   "bullying",
+   "middle class",
+   "taiwan",
+   "wedding",
+   "family",
+   "taipei"
+  ],
+  "year": 2000
+ },
+ "tmdb:257211": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "new york city",
+   "friendship",
+   "san francisco, california",
+   "office",
+   "masseuse",
+   "website",
+   "tai chi",
+   "internet",
+   "fish out of water",
+   "brooklyn, new york city",
+   "business start-up",
+   "driver",
+   "senior citizen",
+   "ceo",
+   "father figure",
+   "intern",
+   "social media",
+   "gentleman",
+   "woman director",
+   "city life",
+   "chivalry",
+   "retired life",
+   "professional woman",
+   "internship",
+   "e-comm",
+   "elderly widower",
+   "online store"
+  ],
+  "year": 2015
+ },
+ "tmdb:258480": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "hotel",
+   "new year's eve",
+   "chicago, illinois",
+   "new york city",
+   "based on novel or book",
+   "parent child relationship",
+   "age difference",
+   "holiday",
+   "department store",
+   "photography",
+   "road trip",
+   "lesbian relationship",
+   "divorce",
+   "lesbian sex",
+   "lgbt",
+   "santa hat",
+   "child custody",
+   "older woman younger woman relationship",
+   "christmas",
+   "1950s",
+   "complex",
+   "lesbian",
+   "wistful",
+   "adoring",
+   "ambiguous",
+   "compassionate",
+   "exuberant"
+  ],
+  "year": 2015
+ },
+ "tmdb:261356": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2006
+ },
+ "tmdb:26302": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "History"
+  ],
+  "tmdb_keywords": [
+   "poet",
+   "armenian",
+   "awestruck",
+   "bewildered"
+  ],
+  "year": 1969
+ },
+ "tmdb:266": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "jealousy",
+   "based on novel or book",
+   "villa",
+   "love triangle",
+   "italy",
+   "movie business",
+   "capri",
+   "screenwriter",
+   "car crash",
+   "divorce",
+   "reflective",
+   "film industry",
+   "dramatic",
+   "bitter",
+   "antagonistic"
+  ],
+  "year": 1963
+ },
+ "tmdb:26638": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "adultery",
+   "depression",
+   "factory",
+   "husband wife relationship",
+   "italy",
+   "fog",
+   "loneliness",
+   "mother son relationship"
+  ],
+  "year": 1964
+ },
+ "tmdb:26935": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "terminal illness",
+   "romance"
+  ],
+  "year": 1998
+ },
+ "tmdb:27019": {
+  "kobis_genres": [
+   "판타지",
+   "미스터리",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "paris, france",
+   "magic",
+   "tarot cards",
+   "magic show",
+   "haunted house",
+   "surrealism",
+   "female friendship",
+   "female protagonist",
+   "murder mystery",
+   "librarian",
+   "repetition",
+   "psychotropic drugs",
+   "anarchic comedy",
+   "magician",
+   "female magician",
+   "canoeing",
+   "surreal comedy"
+  ],
+  "year": 1974
+ },
+ "tmdb:279159": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 1975
+ },
+ "tmdb:285024": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "drug dealer",
+   "infidelity",
+   "new york city",
+   "suicide",
+   "based on novel or book",
+   "suicide attempt",
+   "heroin",
+   "drug addiction",
+   "addiction",
+   "love",
+   "heroin addict",
+   "razor blade",
+   "homeless",
+   "homeless girl",
+   "abusive relationship",
+   "independent film"
+  ],
+  "year": 2015
+ },
+ "tmdb:313369": {
+  "kobis_genres": [
+   "드라마",
+   "뮤지컬",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "dancing",
+   "dance",
+   "jazz",
+   "musical",
+   "ambition",
+   "casting",
+   "romcom",
+   "coffee shop",
+   "jazz club",
+   "traffic jam",
+   "hollywood",
+   "los angeles, california",
+   "pianist",
+   "pier",
+   "audition",
+   "valentine's day",
+   "planetarium",
+   "aspiring actor",
+   "movie set",
+   "sunset",
+   "one-woman show",
+   "pool party",
+   "complex",
+   "griffith observatory",
+   "bold",
+   "embarrassed",
+   "empathetic",
+   "exuberant"
+  ],
+  "year": 2016
+ },
+ "tmdb:31414": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "farm",
+   "countryside",
+   "based on novel or book",
+   "cat",
+   "rain",
+   "hungary",
+   "loneliness",
+   "art house",
+   "poverty",
+   "black and white",
+   "writer",
+   "alcoholic",
+   "mental illness",
+   "remodernist",
+   "nonlinear timeline",
+   "multiple perspectives",
+   "contemplative cinema",
+   "powerful"
+  ],
+  "year": 1994
+ },
+ "tmdb:32802": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2004
+ },
+ "tmdb:354759": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "career",
+   "japan",
+   "relationship",
+   "divorce"
+  ],
+  "year": 2015
+ },
+ "tmdb:36592": {
+  "kobis_genres": [
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "japan",
+   "jazz",
+   "coming of age",
+   "summer",
+   "summer vacation",
+   "schoolgirl",
+   "big band",
+   "school club",
+   "japanese high school",
+   "high school band",
+   "teamwork",
+   "school music band",
+   "youth",
+   "vibrant",
+   "bukatsu",
+   "rural japan"
+  ],
+  "year": 2004
+ },
+ "tmdb:369374": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Western",
+   "Thriller"
+  ],
+  "tmdb_keywords": [],
+  "year": 2015
+ },
+ "tmdb:37943": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "island",
+   "greed",
+   "wealth"
+  ],
+  "year": 1983
+ },
+ "tmdb:38096": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "beach",
+   "coming of age",
+   "long island, new york",
+   "love",
+   "friends",
+   "seagull",
+   "summer",
+   "cruelty",
+   "drugs",
+   "teenage sexuality",
+   "fire island",
+   "peer pressure"
+  ],
+  "year": 1969
+ },
+ "tmdb:399360": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "wolf",
+   "ice age",
+   "human animal relationship",
+   "wilderness",
+   "survival",
+   "prehistory",
+   "snow",
+   "saber-toothed tiger",
+   "boy and dog",
+   "injury",
+   "pets",
+   "bison",
+   "upper palaeolithic",
+   "boar",
+   "appreciative",
+   "empathetic",
+   "pleistocene"
+  ],
+  "year": 2018
+ },
+ "tmdb:400033": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "composer",
+   "recording session",
+   "portrait of an artist",
+   "music documentary"
+  ],
+  "year": 1985
+ },
+ "tmdb:401246": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "satire",
+   "theft",
+   "installation",
+   "town square",
+   "shame",
+   "art museum",
+   "satirical",
+   "altruism",
+   "father daughter relationship",
+   "absurd",
+   "bold",
+   "informative"
+  ],
+  "year": 2017
+ },
+ "tmdb:4024": {
+  "kobis_genres": [
+   "드라마",
+   "미스터리",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "hotel",
+   "amnesia",
+   "card game",
+   "extramarital affair",
+   "mysterious",
+   "statue",
+   "chateau",
+   "complex",
+   "ghoulish"
+  ],
+  "year": 1961
+ },
+ "tmdb:422": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "dying and death",
+   "adultery",
+   "depression",
+   "individual",
+   "unsociability",
+   "screenplay",
+   "suicide attempt",
+   "missile",
+   "scapegoat",
+   "movie business",
+   "allegory",
+   "difficult childhood",
+   "creative crisis",
+   "kurort",
+   "black and white",
+   "extramarital affair",
+   "existence",
+   "semi autobiographical",
+   "thoughtful",
+   "complex",
+   "lighthearted",
+   "ambiguous",
+   "bold",
+   "compassionate"
+  ],
+  "year": 1963
+ },
+ "tmdb:440298": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Romance",
+   "Music",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "berlin, germany",
+   "paris, france",
+   "cold war",
+   "love",
+   "tragic love",
+   "black and white",
+   "1950s",
+   "1960s"
+  ],
+  "year": 2018
+ },
+ "tmdb:45935": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "shanghai, china",
+   "brothel",
+   "courtesan",
+   "19th century"
+  ],
+  "year": 1998
+ },
+ "tmdb:461291": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2017
+ },
+ "tmdb:467244": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "tmdb_keywords": [
+   "husband wife relationship",
+   "based on novel or book",
+   "nazi",
+   "concentration camp",
+   "holocaust (shoah)",
+   "world war ii",
+   "auschwitz-birkenau concentration camp",
+   "garden",
+   "biography",
+   "based on true story",
+   "nazi officer",
+   "genocide",
+   "1940s",
+   "commandant",
+   "complicity"
+  ],
+  "year": 2023
+ },
+ "tmdb:47002": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "winter",
+   "letter",
+   "love letter",
+   "nostalgia",
+   "romance",
+   "coming of age",
+   "grief",
+   "snow",
+   "nostalgic",
+   "correspondence",
+   "kobe japan",
+   "hokkaido, japan",
+   "childhood memory",
+   "pure love",
+   "kobe, hyōgo, japan"
+  ],
+  "year": 1995
+ },
+ "tmdb:47199": {
+  "kobis_genres": [
+   "드라마",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "mentally disabled",
+   "bomb",
+   "wife",
+   "brother-in-law",
+   "police inspector",
+   "greenwich london",
+   "older husband",
+   "shop owner"
+  ],
+  "year": 1996
+ },
+ "tmdb:477663": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2014
+ },
+ "tmdb:48139": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "spain"
+  ],
+  "year": 1983
+ },
+ "tmdb:487850": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "earthquake",
+   "disappearance",
+   "osaka, japan",
+   "tokyo, japan"
+  ],
+  "year": 2018
+ },
+ "tmdb:487871": {
+  "kobis_genres": [
+   "전쟁",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "woman director",
+   "short film"
+  ],
+  "year": 2009
+ },
+ "tmdb:490132": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy",
+   "History"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "southern usa",
+   "based on true story",
+   "road trip",
+   "racism",
+   "pianist",
+   "driver",
+   "lgbt",
+   "road movie",
+   "music tour",
+   "1960s",
+   "roadtrip",
+   "gay theme",
+   "feelgood",
+   "grand",
+   "appreciative"
+  ],
+  "year": 2018
+ },
+ "tmdb:493483": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2018
+ },
+ "tmdb:503919": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Fantasy",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "island",
+   "nightmare",
+   "isolation",
+   "hallucination",
+   "lighthouse",
+   "based on true story",
+   "black and white",
+   "male masturbation",
+   "new england",
+   "madness",
+   "drunkenness",
+   "19th century",
+   "isolated island",
+   "psychological horror",
+   "1890s"
+  ],
+  "year": 2019
+ },
+ "tmdb:508": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "london, england",
+   "usa president",
+   "rock star",
+   "school performance",
+   "love at first sight",
+   "holiday",
+   "war on terror",
+   "marseille, france",
+   "office",
+   "christmas party",
+   "language barrier",
+   "prime minister",
+   "press conference",
+   "bars and restaurants",
+   "valentine's day",
+   "heathrow airport",
+   "multiple storylines",
+   "christmas"
+  ],
+  "year": 2003
+ },
+ "tmdb:519141": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "quebec",
+   "lgbt",
+   "gay romance",
+   "gay theme"
+  ],
+  "year": 2019
+ },
+ "tmdb:524635": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "sexual abuse",
+   "suicide attempt",
+   "heroin",
+   "abusive father",
+   "swimmer",
+   "writer",
+   "based on memoir or autobiography",
+   "divorce",
+   "molestation",
+   "lgbt",
+   "alcoholic father",
+   "child molestation",
+   "flunking out of school",
+   "childhood sexual abuse",
+   "woman director",
+   "father daughter conflict",
+   "thoughtful",
+   "provocative",
+   "intense",
+   "directorial debut"
+  ],
+  "year": 2025
+ },
+ "tmdb:534506": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "zombie",
+   "short film"
+  ],
+  "year": 2017
+ },
+ "tmdb:5723": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Music",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "rock 'n' roll",
+   "lovesickness",
+   "love of one's life",
+   "composer",
+   "pop",
+   "music instrument",
+   "lovers",
+   "dublin, ireland",
+   "recording studio",
+   "pianist",
+   "ireland",
+   "music store",
+   "street musician",
+   "songwriting",
+   "busker",
+   "recording session",
+   "street singer",
+   "busking",
+   "irish"
+  ],
+  "year": 2007
+ },
+ "tmdb:578209": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "winter",
+   "photography",
+   "aunt niece relationship",
+   "love letter",
+   "forbidden love",
+   "first love",
+   "lgbt",
+   "buried memories",
+   "divorced parents",
+   "traveling",
+   "mother daughter relationship",
+   "girls' love (gl)"
+  ],
+  "year": 2019
+ },
+ "tmdb:5967": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "뮤지컬"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "car mechanic",
+   "letter",
+   "normandy, france",
+   "musical",
+   "single",
+   "umbrella",
+   "1950s",
+   "1960s",
+   "somber",
+   "cherbourg, france",
+   "earnest"
+  ],
+  "year": 1964
+ },
+ "tmdb:621304": {
+  "kobis_genres": [
+   "어드벤처",
+   "판타지",
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Fantasy",
+   "Action",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "magic",
+   "nigeria",
+   "fantasy world",
+   "companionship",
+   "quest",
+   "high fantasy",
+   "sword and sorcery",
+   "based on young adult novel",
+   "magic world",
+   "epic fantasy"
+  ],
+  "year": 2027
+ },
+ "tmdb:627": {
+  "kobis_genres": [
+   "드라마",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Crime"
+  ],
+  "tmdb_keywords": [
+   "drug dealer",
+   "friendship",
+   "london, england",
+   "drug abuse",
+   "based on novel or book",
+   "scotland",
+   "heroin",
+   "drug addiction",
+   "anti hero",
+   "junkie",
+   "nightclub",
+   "cold turkey",
+   "dark comedy",
+   "edinburgh, scotland",
+   "modern society",
+   "hallucination",
+   "surrealism",
+   "addiction",
+   "stealing",
+   "drug rehabilitation",
+   "drug dealing",
+   "drugs",
+   "schoolgirl",
+   "recovering addict",
+   "illegal drugs",
+   "social realism",
+   "shocking",
+   "drug culture",
+   "excited"
+  ],
+  "year": 1996
+ },
+ "tmdb:634807": {
+  "kobis_genres": [
+   "드라마",
+   "가족"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2018
+ },
+ "tmdb:635849": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "prototype",
+   "malfunction",
+   "short film",
+   "teleportation suit"
+  ],
+  "year": 2019
+ },
+ "tmdb:655": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "van",
+   "regret",
+   "amnesia",
+   "sibling relationship",
+   "texas",
+   "peep show",
+   "redemption",
+   "road trip",
+   "mute",
+   "los angeles, california",
+   "on the road",
+   "desert",
+   "family",
+   "modern-day western",
+   "neo-western",
+   "new german cinema",
+   "fugue state",
+   "psychological drama",
+   "sentimental",
+   "awestruck"
+  ],
+  "year": 1984
+ },
+ "tmdb:660435": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Family"
+  ],
+  "tmdb_keywords": [],
+  "year": 2019
+ },
+ "tmdb:665669": {
+  "kobis_genres": [
+   "드라마",
+   "가족"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "baseball player",
+   "busan, south korea"
+  ],
+  "year": 2026
+ },
+ "tmdb:67255": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "dark comedy",
+   "mental breakdown",
+   "satire",
+   "dysfunctional family",
+   "domestic violence",
+   "incest",
+   "japanese family",
+   "moving to a city",
+   "self-harm",
+   "shōwa era (1926-89)",
+   "comedy thriller"
+  ],
+  "year": 1984
+ },
+ "tmdb:678299": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "schizophrenia",
+   "cat",
+   "sense of life",
+   "earthquake",
+   "tsunami",
+   "tokyo, japan",
+   "based on short story",
+   "toad",
+   "science fiction",
+   "animation"
+  ],
+  "year": 2023
+ },
+ "tmdb:682012": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Family"
+  ],
+  "tmdb_keywords": [
+   "japan",
+   "based on novel or book",
+   "chocolate",
+   "housekeeper",
+   "nature",
+   "curiosity",
+   "chocolate bar",
+   "post war japan",
+   "belgian",
+   "foreigners",
+   "wonder",
+   "audacious",
+   "human connection",
+   "human connection in film"
+  ],
+  "year": 2025
+ },
+ "tmdb:687163": {
+  "kobis_genres": [
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Adventure",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "coma",
+   "based on novel or book",
+   "bravery",
+   "sun",
+   "language barrier",
+   "space travel",
+   "space mission",
+   "alien",
+   "space",
+   "memory loss",
+   "suicide mission",
+   "astronaut",
+   "scientist",
+   "science teacher",
+   "save the planet",
+   "spaceship",
+   "interspecies friendship"
+  ],
+  "year": 2026
+ },
+ "tmdb:691214": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "tahiti",
+   "gay theme",
+   "gay director"
+  ],
+  "year": 2022
+ },
+ "tmdb:720820": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
+ "tmdb:750334": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on movie"
+  ],
+  "year": 2027
+ },
+ "tmdb:758866": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "infidelity",
+   "japan",
+   "loss of loved one",
+   "theater play",
+   "theater director",
+   "road trip",
+   "hiroshima, japan",
+   "grief",
+   "rehearsal",
+   "audition",
+   "sensuality",
+   "old car",
+   "driver",
+   "artistic sex",
+   "based on short story",
+   "sign languages",
+   "reflective",
+   "slow cinema",
+   "bilingual",
+   "loss of child"
+  ],
+  "year": 2021
+ },
+ "tmdb:770523": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "night shift",
+   "taxi driver"
+  ],
+  "year": 2019
+ },
+ "tmdb:791523": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "magic",
+   "portland, oregon",
+   "horse",
+   "satanism",
+   "rescue mission",
+   "forest",
+   "oregon, usa",
+   "stop motion",
+   "coyote",
+   "owl",
+   "enchanted forest",
+   "incredulous",
+   "intense",
+   "bewildered",
+   "fairytale",
+   "kidnapped baby",
+   "epic adventure"
+  ],
+  "year": 2026
+ },
+ "tmdb:793": {
+  "kobis_genres": [
+   "드라마",
+   "스릴러",
+   "미스터리",
+   "범죄"
+  ],
+  "tmdb_genres": [
+   "Mystery",
+   "Thriller",
+   "Crime"
+  ],
+  "tmdb_keywords": [
+   "drug dealer",
+   "small town",
+   "sexual obsession",
+   "detective",
+   "nightclub",
+   "ear",
+   "surrealism",
+   "psychological abuse",
+   "murder",
+   "drugs",
+   "policeman",
+   "voyeurism",
+   "disturbed",
+   "neo-noir",
+   "erotic thriller",
+   "baffled"
+  ],
+  "year": 1986
+ },
+ "tmdb:804370": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Adventure",
+   "Family",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "affectation",
+   "time travel",
+   "family relationships",
+   "conspiracy theory",
+   "absent parent",
+   "environmental issues",
+   "near future",
+   "2070s",
+   "independent film",
+   "rainbow",
+   "science fantasy",
+   "male female friendship",
+   "compassionate",
+   "vibrant",
+   "21st century"
+  ],
+  "year": 2025
+ },
+ "tmdb:805627": {
+  "kobis_genres": [
+   "SF",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Science Fiction"
+  ],
+  "tmdb_keywords": [
+   "time travel",
+   "time loop"
+  ],
+  "year": 2020
+ },
+ "tmdb:822079": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "orchestra",
+   "orchestra conductor",
+   "women's rights",
+   "semi-biographical",
+   "celebrity interview",
+   "contemporary classical music",
+   "music documentary",
+   "symphony orchestra",
+   "female conductor",
+   "social struggle",
+   "orchestral music"
+  ],
+  "year": 2022
+ },
+ "tmdb:831395": {
+  "kobis_genres": [
+   "드라마",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Fantasy",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "woman director",
+   "mother daughter relationship"
+  ],
+  "year": 2024
+ },
+ "tmdb:832315": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "TV Movie"
+  ],
+  "tmdb_keywords": [],
+  "year": 1989
+ },
+ "tmdb:840430": {
+  "kobis_genres": [
+   "코미디",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "vietnam war",
+   "winter",
+   "boarding school",
+   "holiday",
+   "boston, massachusetts",
+   "1970s",
+   "alcoholism",
+   "grief",
+   "misfit",
+   "mental illness",
+   "teacher student relationship",
+   "new england",
+   "boys' boarding school",
+   "christmas",
+   "winter break",
+   "troubled youth",
+   "loss of son",
+   "christmastime",
+   "cook",
+   "adoring",
+   "hopeful",
+   "peaceful"
+  ],
+  "year": 2023
+ },
+ "tmdb:8416": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "paris, france",
+   "hitman",
+   "italy",
+   "fascism",
+   "childhood trauma",
+   "benito mussolini",
+   "political assassination",
+   "conformity",
+   "anti-fascism"
+  ],
+  "year": 1971
+ },
+ "tmdb:848791": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Thriller",
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "australia",
+   "friendship",
+   "paranoia",
+   "investigation",
+   "based on true story",
+   "undercover cop",
+   "criminal",
+   "sting operation",
+   "cold case",
+   "unsolved murder"
+  ],
+  "year": 2022
+ },
+ "tmdb:851710": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2013
+ },
+ "tmdb:858024": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "grief",
+   "historical fiction",
+   "death in family",
+   "motherhood",
+   "woman director",
+   "16th century",
+   "somber",
+   "period film",
+   "sentimental",
+   "compassionate",
+   "tragic",
+   "based on real person"
+  ],
+  "year": 2025
+ },
+ "tmdb:86267": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book"
+  ],
+  "year": 1996
+ },
+ "tmdb:863149": {
+  "kobis_genres": [
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "remake"
+  ],
+  "year": 2026
+ },
+ "tmdb:86829": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "chicago, illinois",
+   "depression",
+   "new york city",
+   "rock 'n' roll",
+   "guitar",
+   "winter",
+   "cat",
+   "subway",
+   "pregnancy",
+   "overdose",
+   "dark comedy",
+   "melancholy",
+   "folk music",
+   "aspiring singer",
+   "grief",
+   "hitchhiker",
+   "cafe",
+   "recording",
+   "hitchhiking",
+   "self expression",
+   "greenwich village",
+   "merchant marine",
+   "1960s",
+   "couchsurfing",
+   "bleak",
+   "struggling musician",
+   "death of friend"
+  ],
+  "year": 2013
+ },
+ "tmdb:868859": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2015
+ },
+ "tmdb:872247": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Romance",
+   "Drama",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [],
+  "year": 2022
+ },
+ "tmdb:887870": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "jazz",
+   "musician",
+   "saxophone",
+   "based on manga",
+   "anime"
+  ],
+  "year": 2023
+ },
+ "tmdb:891621": {
+  "kobis_genres": [
+   "미스터리",
+   "범죄",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Crime",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "central intelligence agency (cia)",
+   "1970s",
+   "fascism",
+   "coup d'etat",
+   "dictatorship",
+   "chile",
+   "cynical",
+   "easter island",
+   "unassuming",
+   "satirical",
+   "joyous",
+   "amused",
+   "cia coup d'etat",
+   "us intervention",
+   "cia"
+  ],
+  "year": 2026
+ },
+ "tmdb:900438": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2026
+ },
+ "tmdb:904548": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "lost film"
+  ],
+  "year": 1914
+ },
+ "tmdb:91322": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Adventure",
+   "Western",
+   "Comedy",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "romance",
+   "outlaw"
+  ],
+  "year": 2012
+ },
+ "tmdb:931285": {
+  "kobis_genres": [
+   "액션",
+   "어드벤처",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Fantasy",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "martial arts",
+   "magic",
+   "ninja fighter",
+   "gore",
+   "sequel",
+   "god",
+   "alternate dimension",
+   "ninja",
+   "fighting",
+   "based on video game",
+   "martial arts tournament",
+   "struggling actor",
+   "hand to hand combat",
+   "aggressive",
+   "amused"
+  ],
+  "year": 2026
+ },
+ "tmdb:9348": {
+  "kobis_genres": [
+   "스릴러",
+   "미스터리",
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Horror",
+   "Action"
+  ],
+  "tmdb_keywords": [
+   "genetics",
+   "telepathy",
+   "paranoia",
+   "dna",
+   "transformation",
+   "instinct",
+   "alien",
+   "femme fatale",
+   "decapitation",
+   "on the run",
+   "sexual attraction",
+   "los angeles, california",
+   "creature",
+   "scientist",
+   "sexual desire",
+   "cocoon",
+   "genetic engineering",
+   "interspecies romance",
+   "alien dna",
+   "gynophobia",
+   "amused",
+   "heteronormative"
+  ],
+  "year": 1995
+ },
+ "tmdb:936075": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Music",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "child abuse",
+   "sibling relationship",
+   "1970s",
+   "abusive father",
+   "ambition",
+   "biography",
+   "based on true story",
+   "singer",
+   "period drama",
+   "music history",
+   "price of fame",
+   "singer-songwriter",
+   "rise to fame",
+   "1980s",
+   "1960s",
+   "introspective",
+   "music",
+   "admiring",
+   "enchant",
+   "biographical drama",
+   "music drama",
+   "biopic",
+   "michael jackson"
+  ],
+  "year": 2026
+ },
+ "tmdb:940009": {
+  "kobis_genres": [
+   "애니메이션",
+   "코미디",
+   "스릴러",
+   "미스터리",
+   "판타지",
+   "SF"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Science Fiction",
+   "Crime",
+   "Mystery"
+  ],
+  "tmdb_keywords": [
+   "infidelity",
+   "flying car",
+   "laser gun",
+   "pop star",
+   "photographer",
+   "detective",
+   "dystopia",
+   "hologram",
+   "whiskey",
+   "alien",
+   "caper",
+   "alternate history",
+   "robot",
+   "private detective",
+   "adult animation",
+   "private eye",
+   "fictional language",
+   "ray gun",
+   "murder mystery",
+   "neo-noir",
+   "jetpack",
+   "futuristic city",
+   "retrofuturism",
+   "future noir",
+   "popstar",
+   "aliens",
+   "plot twist",
+   "3d animation",
+   "robots"
+  ],
+  "year": 2026
+ },
+ "tmdb:947493": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Drama",
+   "Family"
+  ],
+  "tmdb_keywords": [
+   "france",
+   "organ",
+   "family drama",
+   "pre-teen",
+   "1980s",
+   "father son relationship",
+   "brother brother relationship",
+   "rural",
+   "music"
+  ],
+  "year": 2026
+ },
+ "tmdb:948121": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2016
+ },
+ "tmdb:950028": {
+  "kobis_genres": [
+   "코미디",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "husband wife relationship",
+   "san francisco, california",
+   "dark comedy",
+   "remake",
+   "firefighter",
+   "sexologist",
+   "aggressive",
+   "candid",
+   "anxious",
+   "exuberant",
+   "neighbors"
+  ],
+  "year": 2026
+ },
+ "tmdb:961214": {
+  "kobis_genres": [
+   "액션"
+  ],
+  "tmdb_genres": [
+   "Action",
+   "Fantasy",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "based on webcomic or webtoon"
+  ],
+  "year": 2026
+ },
+ "tmdb:9682": {
+  "kobis_genres": [
+   "공포(호러)"
+  ],
+  "tmdb_genres": [
+   "Horror",
+   "Science Fiction",
+   "Mystery",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "suicide",
+   "hacker",
+   "computer virus",
+   "loss of loved one",
+   "website",
+   "remake",
+   "mysterious force",
+   "psychology student",
+   "wireless signal",
+   "suicide epidemic"
+  ],
+  "year": 2006
+ },
+ "tmdb:969681": {
+  "kobis_genres": [
+   "액션",
+   "어드벤처",
+   "판타지"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "tmdb_keywords": [
+   "mind control",
+   "new york city",
+   "hero",
+   "mutation",
+   "secret identity",
+   "superhero",
+   "spider",
+   "villain",
+   "based on comic",
+   "sequel",
+   "transhumanism",
+   "super power",
+   "masked vigilante",
+   "spider web",
+   "aftercreditsstinger",
+   "marvel cinematic universe (mcu)",
+   "masked superhero",
+   "fight for justice",
+   "genetic mutation"
+  ],
+  "year": 2026
+ },
+ "tmdb:975324": {
+  "kobis_genres": [
+   "다큐멘터리"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "matador (bullfighter)",
+   "behind the scenes",
+   "performance art",
+   "live performance",
+   "hidden truth",
+   "masculinity",
+   "bull fight",
+   "true-to-life",
+   "sports show",
+   "social & cultural documentary",
+   "great performances",
+   "spanish culture",
+   "apathetic",
+   "cruel",
+   "documentary portrait",
+   "realist"
+  ],
+  "year": 2025
+ },
+ "tmdb:988228": {
+  "kobis_genres": [
+   "코미디",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2022
+ },
+ "tmdb:991494": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Family",
+   "Animation",
+   "Comedy",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "sequel",
+   "based on cartoon",
+   "pirate",
+   "based on tv series",
+   "3d animation",
+   "underworld"
+  ],
+  "year": 2025
+ },
+ "tmdb:998107": {
+  "kobis_genres": [
+   "액션",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2007
+ }
+}

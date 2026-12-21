@@ -23,7 +23,9 @@ kobis_code: "20249624"
 tmdb_id: 1770881
 poster: "https://image.tmdb.org/t/p/w185/s4z1ek0vRtIa5ZOcK4EpdU6qen9.jpg"
 link:
-tags: []
+tags:
+  - "미스터리"
+  - "범죄"
 ---
 
 ## 한줄 소개

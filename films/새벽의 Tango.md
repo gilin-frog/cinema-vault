@@ -23,7 +23,8 @@ kobis_code: "20244564"
 tmdb_id: 1208270
 poster: "https://image.tmdb.org/t/p/w185/pSPv9MaIHHV5RkZNcvvJxOFDMiy.jpg"
 link:
-tags: []
+tags:
+  - "드라마"
 ---
 
 ## 한줄 소개

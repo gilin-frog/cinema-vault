@@ -25,6 +25,8 @@ poster: "https://image.tmdb.org/t/p/w185/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
 link:
 tags:
   - "자동/개봉예정"
+  - "드라마"
+  - "스릴러"
 ---
 
 ## 한줄 소개
