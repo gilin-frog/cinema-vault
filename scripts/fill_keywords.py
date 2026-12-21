@@ -1,4 +1,4 @@
-"""영화 노트에 키워드(장르)를 자동으로 붙인다. 기준은 vault의 `키워드 변환표.md`.
+"""영화 노트에 키워드(장르)와 비어 있는 형식(film_type)을 자동으로 채운다. 기준은 vault의 `키워드 변환표.md`.
 
 - TMDB(장르·키워드)와 KOBIS(장르)에서 받은 값을 `data/keyword_cache.json`에 저장해 두고,
   한 번 받은 영화는 다시 묻지 않는다. 표를 고쳐도 API를 다시 부르지 않고 바로 반영된다.
@@ -104,6 +104,32 @@ def fetch_source(data, tmdb_key, kobis_key, fetch=get_json):
     return src if got else None
 
 
+def film_type_of(src):
+    """장르로 film_type을 정한다: 다큐멘터리 → Documentary, 애니메이션 → Animation, 그 밖 → Live Action"""
+    g = {x.lower() for x in src.get("tmdb_genres", []) + src.get("kobis_genres", [])}
+    if not g:
+        return None
+    if g & {"documentary", "다큐멘터리"}:
+        return "Documentary"
+    if g & {"animation", "애니메이션"}:
+        return "Animation"
+    return "Live Action"
+
+
+def set_film_type(text, value):
+    """비어 있는 film_type 줄만 채운다."""
+    m = FRONT.match(text)
+    front = m.group(1)
+    new = f"film_type: {json.dumps(value, ensure_ascii=False)}"
+    if re.search(r"^film_type:[ \t]*$", front, re.M):
+        front = re.sub(r"^film_type:[ \t]*$", new, front, count=1, flags=re.M)
+    elif not re.search(r"^film_type:", front, re.M):
+        front += "\n" + new
+    else:
+        return text
+    return text[:m.start(1)] + front + text[m.end(1):]
+
+
 def add_tags(text, new):
     """frontmatter의 tags 목록 끝에 키워드를 더한다 (기존 줄은 그대로)."""
     m = FRONT.match(text)
@@ -135,7 +161,7 @@ def main(vault, fetch=get_json):
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     tmdb_key = os.environ.get("TMDB_API_KEY", "").strip().strip("\"'")
     kobis_key = os.environ.get("KOBIS_API_KEY", "").strip().strip("\"'")
-    filled = fetched = 0
+    filled = fetched = typed = 0
     for path in sorted((vault / "films").glob("*.md")):
         text = path.read_text(encoding="utf-8")
         m = FRONT.match(text)
@@ -143,8 +169,10 @@ def main(vault, fetch=get_json):
             continue
         data = yaml.safe_load(m.group(1)) or {}
         tags = [str(t) for t in (data.get("tags") or [])]
-        if any(not t.startswith("자동/") for t in tags):
-            continue  # 이미 키워드가 있음
+        need_kw = not any(not t.startswith("자동/") for t in tags)  # 키워드가 아직 없음
+        need_type = not data.get("film_type")
+        if not (need_kw or need_type):
+            continue
         key = f"tmdb:{data['tmdb_id']}" if data.get("tmdb_id") else (
             f"kobis:{data['kobis_code']}" if data.get("kobis_code") else None)
         if not key:
@@ -158,13 +186,19 @@ def main(vault, fetch=get_json):
         src = dict(cache[key])
         if isinstance(data.get("year"), int):
             src["year"] = data["year"]
-        kws = choose(rows, src)
+        new_text = text
+        if need_type and film_type_of(src):
+            new_text = set_film_type(new_text, film_type_of(src))
+            typed += 1
+        kws = choose(rows, src) if need_kw else []
         if kws:
-            path.write_text(add_tags(text, kws), encoding="utf-8")
+            new_text = add_tags(new_text, kws)
             filled += 1
+        if new_text != text:
+            path.write_text(new_text, encoding="utf-8")
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(f"키워드 변환표 {len(rows)}줄 · 새로 받은 영화 {fetched}편 · 키워드 붙인 노트 {filled}편")
+    print(f"키워드 변환표 {len(rows)}줄 · 새로 받은 영화 {fetched}편 · 키워드 붙인 노트 {filled}편 · 형식(film_type) 채운 노트 {typed}편")
 
 
 if __name__ == "__main__":
