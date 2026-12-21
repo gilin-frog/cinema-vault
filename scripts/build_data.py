@@ -92,6 +92,36 @@ def back_links(items):
             items["theater"][tid]["programs"].append(pid)
 
 
+def load_review_sites(vault):
+    """`리뷰 사이트.md` 표 → {도메인: (사이트 이름, 언어)}"""
+    path = Path(vault) / "리뷰 사이트.md"
+    sites = {}
+    if not path.exists():
+        return sites
+    for line in path.read_text(encoding="utf-8").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if line.startswith("|") and len(cells) >= 3 and "." in cells[1] and not set(cells[1]) <= set("-: "):
+            sites[cells[1].lower().removeprefix("www.")] = (cells[0], cells[2])
+    return sites
+
+
+def parse_reviews(raw, sites, titles):
+    """노트의 reviews 칸 → [{url, title, site, lang}]
+    한 줄 형식: "https://..." 또는 "글 제목 | https://..." """
+    out = []
+    for item in as_list(raw):
+        text = str(item).strip()
+        title, url = "", text
+        if " | " in text:
+            title, url = [x.strip() for x in text.rsplit(" | ", 1)]
+        if not re.match(r"^https?://", url):
+            continue
+        host = re.sub(r"^https?://", "", url).split("/")[0].lower().removeprefix("www.")
+        site, lang = next(((n, l) for d, (n, l) in sites.items() if host == d or host.endswith("." + d)), (host, ""))
+        out.append({"url": url, "title": title or titles.get(url, ""), "site": site, "lang": lang})
+    return out
+
+
 def compat(films):
     """Same shape as the old Apps Script response, so the current site can switch over."""
     weeks = {}
@@ -122,6 +152,7 @@ def compat(films):
             "link": f.get("link") or "",
             "movieCd": f.get("kobis_code") or "",
             "poster": f.get("poster") or "",
+            "reviews": f.get("reviews") or [],
         })
     for month in weeks:
         weeks[month].sort(key=lambda m: (m["date"], m["titleKo"]))
@@ -143,6 +174,11 @@ def main(vault, out):
     resolve_links(items, report)
     back_links(items)
     check(items, report)
+    sites = load_review_sites(vault)
+    titles_path = Path(vault) / "data" / "review_titles.json"
+    titles = json.loads(titles_path.read_text(encoding="utf-8")) if titles_path.exists() else {}
+    for f in items["film"].values():
+        f["reviews"] = parse_reviews(f.get("reviews"), sites, titles)
     names = {"film": "films", "theater": "theaters", "program": "programs",
              "curation": "curation", "newsletter": "newsletters"}
     for kind, name in names.items():
