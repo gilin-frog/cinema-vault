@@ -2,8 +2,7 @@
 
 Usage: python build_data.py <vault_dir> <out_dir>
 
-Writes films.json, theaters.json, programs.json, curation.json,
-newsletters.json, showtimes.json
+Writes films.json, theaters.json, programs.json, showtimes.json
 and report.json (broken links and other problems to fix in Obsidian).
 Notes with `approved: false` are drafts and are left out.
 """
@@ -18,8 +17,6 @@ from vaultlib import link_target, read_notes  # noqa: E402
 
 LINK_FIELDS = {
     "program": ["theaters", "films"],
-    "curation": ["films", "programs"],
-    "newsletter": ["films", "programs"],
 }
 LINK_KINDS = {"theaters": "theater", "films": "film", "programs": "program"}
 def as_list(value):
@@ -46,7 +43,7 @@ def body_text(body):
 
 def load(vault):
     items = {}
-    for kind in ["film", "theater", "program", "curation", "newsletter"]:
+    for kind in ["film", "theater", "program"]:
         items[kind] = {}
         for note_id, data, body in read_notes(vault, kind):
             if data.get("approved") is False:
@@ -91,7 +88,7 @@ def back_links(items):
 
 def load_review_sites(vault):
     """`리뷰 사이트.md` 표 → {도메인: (사이트 이름, 언어)}"""
-    path = Path(vault) / "리뷰 사이트.md"
+    path = Path(vault) / "설정" / "리뷰 사이트.md"
     sites = {}
     if not path.exists():
         return sites
@@ -139,8 +136,7 @@ def main(vault, out):
     titles = json.loads(titles_path.read_text(encoding="utf-8")) if titles_path.exists() else {}
     for f in items["film"].values():
         f["reviews"] = parse_reviews(f.get("reviews"), sites, titles)
-    names = {"film": "films", "theater": "theaters", "program": "programs",
-             "curation": "curation", "newsletter": "newsletters"}
+    names = {"film": "films", "theater": "theaters", "program": "programs"}
     for kind, name in names.items():
         rows = sorted(items[kind].values(), key=lambda d: d["id"])
         (out / f"{name}.json").write_text(

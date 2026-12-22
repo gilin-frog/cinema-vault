@@ -9,8 +9,6 @@ FOLDERS = {
     "film": "films",
     "theater": "theaters",
     "program": "programs",
-    "curation": "curation",
-    "newsletter": "newsletter",
 }
 LINK = re.compile(r"^\s*\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]\s*$")
 FRONT = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?", re.S)

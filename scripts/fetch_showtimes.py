@@ -182,6 +182,9 @@ def main():
         note += f" (오류 {len(errors)}일)" if errors else ""
         log.append(f"OK   {t['name']}: {len(shows)}회차{note}")
     (OUT / "_last_run.txt").write_text("\n".join(log), encoding="utf-8")
+    # Obsidian 「할 일」 노트에서 보이도록 같은 내용을 노트로도 남긴다
+    (OUT / "수집 상태.md").write_text("\n".join(["# 상영시간표 수집 상태", "", "PC 수집기가 마지막으로 돈 결과입니다. 실행 날짜가 오늘이 아니면 작업 스케줄러를 확인하세요.", ""] +
+                                              [("- " + line) for line in log]) + "\n", encoding="utf-8")
     print("\n".join(log))
     return 0
 

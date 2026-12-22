@@ -1,4 +1,4 @@
-"""영화 노트에 키워드(장르)와 비어 있는 형식(film_type)을 자동으로 채운다. 기준은 vault의 `키워드 변환표.md`.
+"""영화 노트에 키워드(장르)와 비어 있는 형식(film_type)을 자동으로 채운다. 기준은 vault의 `설정/키워드 변환표.md`.
 
 - TMDB(장르·키워드)와 KOBIS(장르)에서 받은 값을 `data/keyword_cache.json`에 저장해 두고 (KOBIS 원본은 apis.py가 data/api_cache.json에 저장),
   한 번 받은 영화는 다시 묻지 않는다. 표를 고쳐도 API를 다시 부르지 않고 바로 반영된다.
@@ -149,7 +149,7 @@ def add_tags(text, new):
 
 def main(vault, fetch=get_json):
     vault = Path(vault)
-    rows = load_map(vault / "키워드 변환표.md")
+    rows = load_map(vault / "설정" / "키워드 변환표.md")
     cache_path = vault / "data" / "keyword_cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     api_cache = Cache(vault)

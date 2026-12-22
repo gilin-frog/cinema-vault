@@ -1,7 +1,4 @@
 # 내가 손으로 확인할 것만 모은 목록. 「할 일」 노트에서 보기별로 보여 준다.
-formulas:
-  days_old: '(now() - file.mtime).days'
-  stale: 'if((now() - file.mtime).days >= 1, "오래됨", "")'
 properties:
   note.approved:
     displayName: 사이트에 올리기
@@ -29,10 +26,6 @@ properties:
     displayName: 홈페이지
   note.booking_url:
     displayName: 예매 링크
-  formula.days_old:
-    displayName: 며칠 전
-  formula.stale:
-    displayName: 확인
 views:
   - type: table
     name: 승인 대기 초안
@@ -40,7 +33,7 @@ views:
       and:
         - 'file.inFolder("films") || file.inFolder("programs")'
         - 'file.ext == "md"'
-        - 'approved == false'
+        - 'approved != true'
     order:
       - file.name
       - approved
@@ -97,17 +90,27 @@ views:
       - file.name
       - homepage
       - booking_url
-  - type: table
-    name: 상영시간표 수집 상태
+  - type: cards
+    name: 상영작 자동등록
     filters:
       and:
-        - file.inFolder("data/showtimes")
-        - 'file.ext == "json"'
+        - file.inFolder("films")
+        - file.hasTag("자동/상영작")
     order:
-      - file.basename
-      - file.mtime
-      - formula.days_old
-      - formula.stale
+      - poster
+      - file.name
+      - director
+  - type: table
+    name: 리포트 전체
+    filters:
+      and:
+        - file.inFolder("리포트")
+        - 'type == "report"'
+    order:
+      - file.name
+      - status
+      - category
+      - fixed
     sort:
       - property: file.mtime
-        direction: ASC
+        direction: DESC
