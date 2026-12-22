@@ -3,7 +3,7 @@
 Usage: python build_data.py <vault_dir> <out_dir>
 
 Writes films.json, theaters.json, programs.json, curation.json,
-newsletters.json, newsletter_compat.json (shape the current site reads),
+newsletters.json, showtimes.json
 and report.json (broken links and other problems to fix in Obsidian).
 Notes with `approved: false` are drafts and are left out.
 """
@@ -22,9 +22,6 @@ LINK_FIELDS = {
     "newsletter": ["films", "programs"],
 }
 LINK_KINDS = {"theaters": "theater", "films": "film", "programs": "program"}
-STATUS_CODE = {"신작": "new", "재개봉": "re"}
-
-
 def as_list(value):
     if value is None or value == "":
         return []
@@ -122,43 +119,6 @@ def parse_reviews(raw, sites, titles):
     return out
 
 
-def compat(films):
-    """Same shape as the old Apps Script response, so the current site can switch over."""
-    weeks = {}
-    for f in films:
-        if f.get("in_releases") is False:   # 상영작 자동등록 노트 등: 개봉 일정 표에서 제외
-            continue
-        date = f.get("release_kr") or ""
-        planned = str(f.get("release_month") or "")
-        if re.match(r"^\d{4}-\d{2}", date):
-            month = date[:7]
-        elif re.match(r"^\d{4}-\d{2}$", planned):
-            month = planned
-        else:
-            month = "미정"
-        weeks.setdefault(month, []).append({
-            "title": f.get("title_en") or "",
-            "titleKo": f.get("title_ko") or f["id"],
-            "dirEn": ", ".join(as_list(f.get("director_en"))),
-            "dirKo": ", ".join(as_list(f.get("director"))),
-            "cast": ", ".join(as_list(f.get("cast"))),
-            "runtime": f.get("runtime") or 0,
-            "country": " / ".join(as_list(f.get("country"))),
-            "type": f.get("film_type") or "",
-            "keywords": [t for t in as_list(f.get("tags")) if not str(t).startswith("자동/")],
-            "status": STATUS_CODE.get(f.get("release_status"), "new"),
-            "date": date,
-            "pick": bool(f.get("editor_pick")),
-            "link": f.get("link") or "",
-            "movieCd": f.get("kobis_code") or "",
-            "poster": f.get("poster") or "",
-            "reviews": f.get("reviews") or [],
-        })
-    for month in weeks:
-        weeks[month].sort(key=lambda m: (m["date"], m["titleKo"]))
-    return {"status": 200, "weeks": weeks, "festivals": {}}
-
-
 def check(items, report):
     for fid, f in items["film"].items():
         missing = [k for k in ("title_ko", "release_kr", "poster", "director") if not f.get(k)]
@@ -185,9 +145,6 @@ def main(vault, out):
         rows = sorted(items[kind].values(), key=lambda d: d["id"])
         (out / f"{name}.json").write_text(
             json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-    films = sorted(items["film"].values(), key=lambda d: d["id"])
-    (out / "newsletter_compat.json").write_text(
-        json.dumps(compat(films), ensure_ascii=False), encoding="utf-8")
     showtimes = []
     for path in sorted((Path(vault) / "data" / "showtimes").glob("*.json")):
         if not path.name.startswith("_"):
