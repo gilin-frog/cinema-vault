@@ -1,3 +1,4 @@
+# 「할 일」 노트에 보이는 표들. 직접 열면 "상영작 자동등록" 카드와 "리포트 전체" 표도 있다.
 properties:
   note.approved:
     displayName: 사이트에 올리기
@@ -30,9 +31,9 @@ views:
     name: 승인 대기 초안
     filters:
       and:
-        - file.inFolder("films") || file.inFolder("programs")
-        - file.ext == "md"
-        - approved != true
+        - 'file.inFolder("films") || file.inFolder("programs")'
+        - 'file.ext == "md"'
+        - 'approved != true'
     order:
       - file.name
       - approved
@@ -50,10 +51,10 @@ views:
     filters:
       and:
         - file.inFolder("films")
-        - approved == true
+        - 'approved == true'
         - or:
-            - "!poster"
-            - "!director"
+            - '!poster'
+            - '!director'
     order:
       - file.name
       - poster
@@ -68,10 +69,10 @@ views:
     filters:
       and:
         - file.inFolder("리포트")
-        - type == "report"
+        - 'type == "report"'
         - or:
-            - status == "고침"
-            - status == "승인 대기"
+            - 'status == "고침"'
+            - 'status == "승인 대기"'
     order:
       - file.name
       - status
@@ -83,8 +84,8 @@ views:
       and:
         - file.inFolder("theaters")
         - or:
-            - "!homepage"
-            - "!booking_url"
+            - '!homepage'
+            - '!booking_url'
     order:
       - file.name
       - homepage
@@ -104,7 +105,7 @@ views:
     filters:
       and:
         - file.inFolder("리포트")
-        - type == "report"
+        - 'type == "report"'
     order:
       - file.name
       - status
