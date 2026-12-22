@@ -2,7 +2,16 @@
 
 Usage: python enrich_films.py <vault_dir>
 Env: KOBIS_API_KEY, TMDB_API_KEY (either may be missing; that source is skipped)
+
+속도·절약 규칙
+- 빈 칸이 없는 영화는 KOBIS·TMDB에 묻지 않는다.
+- 3일 연속 아무것도 못 채운 영화는 일주일에 한 번만 다시 찾는다.
+  (노트를 고치면 바로 다시 찾는다.) 기록: data/enrich_state.json
+- KOBIS 영화 정보는 data/kobis_cache.json에 7일 동안 저장해 두고 다시 묻지 않는다.
+- 상영작 자동등록 노트가 최근(30일 전~앞으로) 개봉한 신작이면 개봉 일정에 넣는다.
 """
+import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -22,6 +31,12 @@ TMDB_SEARCH = "https://api.themoviedb.org/3/search/movie"
 TMDB_MOVIE = "https://api.themoviedb.org/3/movie/"
 POSTER_BASE = "https://image.tmdb.org/t/p/w185"
 MAX_CAST = 4
+KOBIS_FIELDS = ("title_ko", "title_en", "director", "director_en", "cast", "country", "runtime", "release_kr")
+MISS_LIMIT = 3        # 이만큼 연속으로 못 채우면
+REST_DAYS = 7         # 이 기간마다 한 번만 다시 찾는다
+CACHE_DAYS = 7        # KOBIS 정보 저장 기간
+NEW_BEFORE, NEW_AFTER = 30, 365   # 오늘 기준 개봉일이 이 범위면 신작으로 본다
+NEW_TAG = "자동/신작판별"
 
 
 def get_json(url, params):
@@ -154,11 +169,12 @@ def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=fr
         return []
     found = {}
     code = str(data.get("kobis_code") or "").strip()
-    if kobis_key and not code:
+    if kobis_key and not code and any(is_empty(data.get(k)) for k in KOBIS_FIELDS + ("kobis_code",)):
         code = lookup_code(data, kobis_key)
         if code:
             found["kobis_code"] = code
-    if kobis_key and code:
+    kobis_needed = any(is_empty(data.get(k)) for k in KOBIS_FIELDS)
+    if kobis_key and code and kobis_needed:
         found.update({k: v for k, v in fetch_kobis(code, kobis_key).items() if not is_empty(v)})
     merged = dict(data)
     for k, v in found.items():
@@ -174,20 +190,111 @@ def enrich_note(path, kobis_key, tmdb_key, fetch_kobis=from_kobis, fetch_tmdb=fr
     return sorted(updates)
 
 
+def needs_lookup(data, kobis_key, tmdb_key):
+    """KOBIS·TMDB로 채울 빈 칸이 하나라도 있는가."""
+    if kobis_key and any(is_empty(data.get(k)) for k in KOBIS_FIELDS + ("kobis_code",)):
+        return True
+    return bool(tmdb_key) and (is_empty(data.get("poster")) or is_empty(data.get("tmdb_id")))
+
+
+def signature(text):
+    return hashlib.sha1(split_note(text)[0].encode("utf-8")).hexdigest()[:12]
+
+
+def resting(entry, sig, today):
+    """연속으로 못 채운 영화는 쉬는 중이면 True. 노트가 바뀌었으면 바로 다시 찾는다."""
+    if not entry or entry.get("sig") != sig or entry.get("misses", 0) < MISS_LIMIT:
+        return False
+    tried = dt.date.fromisoformat(entry["tried"])
+    return (today - tried).days < REST_DAYS
+
+
+def cached_kobis(cache, today):
+    def fetch(code, key):
+        hit = cache.get(code)
+        if hit and (today - dt.date.fromisoformat(hit["at"])).days < CACHE_DAYS:
+            return hit["info"]
+        info = from_kobis(code, key)
+        cache[code] = {"at": today.isoformat(), "info": info}
+        return info
+    return fetch
+
+
+def mark_new_release(path, today):
+    """상영작 자동등록 노트가 최근 개봉 신작이면 in_releases: true. 한 번만 판별한다."""
+    text = path.read_text(encoding="utf-8")
+    data = yaml.safe_load(split_note(text)[0]) or {}
+    tags = data.get("tags") or []
+    if data.get("in_releases") is not False or "자동/상영작" not in tags or NEW_TAG in tags:
+        return False
+    try:
+        opened = dt.date.fromisoformat(str(data.get("release_kr") or ""))
+    except ValueError:
+        return False
+    if not (-NEW_BEFORE <= (opened - today).days <= NEW_AFTER):
+        return False
+    text = re.sub(r"^in_releases:.*$", "in_releases: true", text, count=1, flags=re.M)
+    if is_empty(data.get("release_status")):
+        text = set_empty_fields(text, {"release_status": "신작"})
+    text = re.sub(r'^(tags:[ \t]*\n)', lambda m: m.group(1) + f'  - "{NEW_TAG}"\n', text, count=1, flags=re.M)
+    path.write_text(text, encoding="utf-8")
+    return True
+
+
+def load_json(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def save_json(path, obj):
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def main(vault):
+    vault = Path(vault)
     kobis_key = os.environ.get("KOBIS_API_KEY", "").strip().strip("\"'")
     tmdb_key = os.environ.get("TMDB_API_KEY", "").strip().strip("\"'")
-    changed = 0
-    for path in sorted((Path(vault) / "films").glob("*.md")):
-        try:
-            filled = enrich_note(path, kobis_key, tmdb_key)
-        except Exception as err:  # one bad film should not stop the rest
-            print(f"skip {path.stem}: {err}")
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    state_path, cache_path = vault / "data" / "enrich_state.json", vault / "data" / "kobis_cache.json"
+    state, cache = load_json(state_path), load_json(cache_path)
+    fetch_kobis = cached_kobis(cache, today)
+    changed = full = rest = tried = 0
+    names = set()
+    for path in sorted((vault / "films").glob("*.md")):
+        names.add(path.stem)
+        text = path.read_text(encoding="utf-8")
+        data = yaml.safe_load(split_note(text)[0]) or {}
+        if data.get("type") != "film":
             continue
-        if filled:
-            changed += 1
-            print(f"{path.stem}: {', '.join(filled)}")
-    print(f"updated {changed} films")
+        if not needs_lookup(data, kobis_key, tmdb_key):
+            full += 1
+            state.pop(path.stem, None)
+        elif resting(state.get(path.stem), signature(text), today):
+            rest += 1
+        else:
+            tried += 1
+            try:
+                filled = enrich_note(path, kobis_key, tmdb_key, fetch_kobis=fetch_kobis)
+            except Exception as err:  # one bad film should not stop the rest
+                print(f"skip {path.stem}: {err}")
+                continue
+            entry = state.get(path.stem, {})
+            entry["misses"] = 0 if filled else entry.get("misses", 0) + 1
+            entry["tried"] = today.isoformat()
+            entry["sig"] = signature(path.read_text(encoding="utf-8"))
+            state[path.stem] = entry
+            if filled:
+                changed += 1
+                print(f"{path.stem}: {', '.join(filled)}")
+        if mark_new_release(path, today):
+            print(f"{path.stem}: 신작으로 판별 → 개봉 일정에 추가")
+    for gone in set(state) - names:
+        state.pop(gone)
+    save_json(state_path, state)
+    save_json(cache_path, cache)
+    print(f"updated {changed} films (찾아봄 {tried}, 다 채워짐 {full}, 쉬는 중 {rest})")
 
 
 if __name__ == "__main__":
