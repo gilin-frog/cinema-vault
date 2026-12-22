@@ -12,13 +12,12 @@ import json
 import os
 import re
 import sys
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from register_showing_films import file_name, known_titles, norm  # noqa: E402
 from vaultlib import split_note  # noqa: E402
+from apis import get_json as api_get_json  # noqa: E402
 
 import yaml  # noqa: E402
 
@@ -29,12 +28,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 
 
 def get_json(params):
-    with urllib.request.urlopen(KOBIS_LIST_URL + "?" + urllib.parse.urlencode(params), timeout=30) as r:
-        data = json.load(r)
-    if "faultInfo" in data:
-        f = data["faultInfo"]
-        raise RuntimeError(f"KOBIS 오류 {f.get('errorCode')}: {f.get('message')}")
-    return data.get("movieListResult", {})
+    return api_get_json(KOBIS_LIST_URL, params, timeout=30)
 
 
 def upcoming(key, today, fetch=get_json):

@@ -7,7 +7,7 @@ Env: KOBIS_API_KEY, TMDB_API_KEY (either may be missing; that source is skipped)
 - 빈 칸이 없는 영화는 KOBIS·TMDB에 묻지 않는다.
 - 3일 연속 아무것도 못 채운 영화는 일주일에 한 번만 다시 찾는다.
   (노트를 고치면 바로 다시 찾는다.) 기록: data/enrich_state.json
-- KOBIS 영화 정보는 data/kobis_cache.json에 7일 동안 저장해 두고 다시 묻지 않는다.
+- KOBIS 영화 정보는 data/api_cache.json에 7일 동안 저장해 두고 다시 묻지 않는다 (apis.py, 키워드 단계와 같이 씀).
 - 상영작 자동등록 노트가 최근(30일 전~앞으로) 개봉한 신작이면 개봉 일정에 넣는다.
 """
 import datetime as dt
@@ -16,8 +16,6 @@ import json
 import os
 import re
 import sys
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -25,24 +23,16 @@ from vaultlib import FRONT, split_note  # noqa: E402
 
 import yaml  # noqa: E402
 
-KOBIS_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieInfo.json"
-KOBIS_LIST_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieList.json"
-TMDB_SEARCH = "https://api.themoviedb.org/3/search/movie"
-TMDB_MOVIE = "https://api.themoviedb.org/3/movie/"
 POSTER_BASE = "https://image.tmdb.org/t/p/w185"
 MAX_CAST = 4
 KOBIS_FIELDS = ("title_ko", "title_en", "director", "director_en", "cast", "country", "runtime", "release_kr")
 MISS_LIMIT = 3        # 이만큼 연속으로 못 채우면
 REST_DAYS = 7         # 이 기간마다 한 번만 다시 찾는다
-CACHE_DAYS = 7        # KOBIS 정보 저장 기간
 NEW_BEFORE, NEW_AFTER = 30, 365   # 오늘 기준 개봉일이 이 범위면 신작으로 본다
 NEW_TAG = "자동/신작판별"
 
 
-def get_json(url, params):
-    full = url + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(full, timeout=20) as resp:
-        return json.load(resp)
+from apis import KOBIS_LIST as KOBIS_LIST_URL, TMDB_MOVIE, TMDB_SEARCH, Cache, get_json, kobis_info  # noqa: E402
 
 
 def is_empty(value):
@@ -77,12 +67,8 @@ def set_empty_fields(text, updates):
     return text[:m.start(1)] + front + text[m.end(1):]
 
 
-def from_kobis(code, key):
-    info = get_json(KOBIS_URL, {"key": key, "movieCd": code})
-    if "faultInfo" in info:
-        fault = info["faultInfo"]
-        raise RuntimeError(f"KOBIS 오류 {fault.get('errorCode')}: {fault.get('message')}")
-    movie = info.get("movieInfoResult", {}).get("movieInfo") or {}
+def from_kobis(code, key, cache=None):
+    movie = kobis_info(code, key, cache)
     if not movie:
         return {}
     open_dt = movie.get("openDt") or ""
@@ -110,9 +96,6 @@ def find_kobis_code(data, key):
     if not title:
         return ""
     res = get_json(KOBIS_LIST_URL, {"key": key, "movieNm": title, "itemPerPage": 50})
-    if "faultInfo" in res:
-        fault = res["faultInfo"]
-        raise RuntimeError(f"KOBIS 오류 {fault.get('errorCode')}: {fault.get('message')}")
     hits = [m for m in res.get("movieListResult", {}).get("movieList", [])
             if norm(m.get("movieNm")) == norm(title)]
     year = str(data.get("year") or "").strip()
@@ -209,15 +192,8 @@ def resting(entry, sig, today):
     return (today - tried).days < REST_DAYS
 
 
-def cached_kobis(cache, today):
-    def fetch(code, key):
-        hit = cache.get(code)
-        if hit and (today - dt.date.fromisoformat(hit["at"])).days < CACHE_DAYS:
-            return hit["info"]
-        info = from_kobis(code, key)
-        cache[code] = {"at": today.isoformat(), "info": info}
-        return info
-    return fetch
+def cached_kobis(cache):
+    return lambda code, key: from_kobis(code, key, cache)
 
 
 def mark_new_release(path, today):
@@ -257,9 +233,9 @@ def main(vault):
     kobis_key = os.environ.get("KOBIS_API_KEY", "").strip().strip("\"'")
     tmdb_key = os.environ.get("TMDB_API_KEY", "").strip().strip("\"'")
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
-    state_path, cache_path = vault / "data" / "enrich_state.json", vault / "data" / "kobis_cache.json"
-    state, cache = load_json(state_path), load_json(cache_path)
-    fetch_kobis = cached_kobis(cache, today)
+    state_path = vault / "data" / "enrich_state.json"
+    state, cache = load_json(state_path), Cache(vault)
+    fetch_kobis = cached_kobis(cache)
     changed = full = rest = tried = 0
     names = set()
     for path in sorted((vault / "films").glob("*.md")):
@@ -293,7 +269,7 @@ def main(vault):
     for gone in set(state) - names:
         state.pop(gone)
     save_json(state_path, state)
-    save_json(cache_path, cache)
+    cache.save()
     print(f"updated {changed} films (찾아봄 {tried}, 다 채워짐 {full}, 쉬는 중 {rest})")
 
 

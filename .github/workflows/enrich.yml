@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "cinema-vault bot"
           git config user.email "actions@users.noreply.github.com"
-          git add films programs data/keyword_cache.json data/enrich_state.json data/kobis_cache.json
+          git add films programs data/keyword_cache.json data/enrich_state.json data/api_cache.json
           if git diff --cached --quiet; then
             echo "채울 정보 없음"
           else

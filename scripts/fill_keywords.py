@@ -1,6 +1,6 @@
 """영화 노트에 키워드(장르)와 비어 있는 형식(film_type)을 자동으로 채운다. 기준은 vault의 `키워드 변환표.md`.
 
-- TMDB(장르·키워드)와 KOBIS(장르)에서 받은 값을 `data/keyword_cache.json`에 저장해 두고,
+- TMDB(장르·키워드)와 KOBIS(장르)에서 받은 값을 `data/keyword_cache.json`에 저장해 두고 (KOBIS 원본은 apis.py가 data/api_cache.json에 저장),
   한 번 받은 영화는 다시 묻지 않는다. 표를 고쳐도 API를 다시 부르지 않고 바로 반영된다.
 - 키워드가 하나도 없는 노트에만 붙인다(`자동/`으로 시작하는 태그는 키워드로 치지 않음).
 - 장르 줄에서 최대 2개, 주제 줄에서 최대 3개.
@@ -12,21 +12,15 @@ import json
 import os
 import re
 import sys
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 import yaml
 
-TMDB_MOVIE = "https://api.themoviedb.org/3/movie/"
-KOBIS_INFO = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieInfo.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from apis import TMDB_MOVIE, Cache, get_json, kobis_info  # noqa: E402
+
 FRONT = re.compile(r"\A---\n(.*?)\n---", re.S)
 MAX_GENRE, MAX_THEME = 2, 3
-
-
-def get_json(url, params):
-    with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(params), timeout=20) as r:
-        return json.load(r)
 
 
 def split_cells(cell):
@@ -76,7 +70,7 @@ def choose(rows, src):
     return list(dict.fromkeys(pick))
 
 
-def fetch_source(data, tmdb_key, kobis_key, fetch=get_json):
+def fetch_source(data, tmdb_key, kobis_key, fetch=get_json, api_cache=None):
     src = {"tmdb_genres": [], "tmdb_keywords": [], "kobis_genres": [], "year": None}
     got = False
     if tmdb_key and data.get("tmdb_id"):
@@ -92,8 +86,7 @@ def fetch_source(data, tmdb_key, kobis_key, fetch=get_json):
             print("  TMDB 실패:", data.get("tmdb_id"), e)
     if kobis_key and data.get("kobis_code"):
         try:
-            d = fetch(KOBIS_INFO, {"key": kobis_key, "movieCd": data["kobis_code"]})
-            info = d.get("movieInfoResult", {}).get("movieInfo", {})
+            info = kobis_info(data["kobis_code"], kobis_key, api_cache, fetch)
             src["kobis_genres"] = [g["genreNm"] for g in info.get("genres", [])]
             py = str(info.get("prdtYear") or "")
             if not src["year"] and py.isdigit():
@@ -159,6 +152,7 @@ def main(vault, fetch=get_json):
     rows = load_map(vault / "키워드 변환표.md")
     cache_path = vault / "data" / "keyword_cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    api_cache = Cache(vault)
     tmdb_key = os.environ.get("TMDB_API_KEY", "").strip().strip("\"'")
     kobis_key = os.environ.get("KOBIS_API_KEY", "").strip().strip("\"'")
     filled = fetched = typed = 0
@@ -178,7 +172,7 @@ def main(vault, fetch=get_json):
         if not key:
             continue
         if key not in cache:
-            src = fetch_source(data, tmdb_key, kobis_key, fetch)
+            src = fetch_source(data, tmdb_key, kobis_key, fetch, api_cache)
             if src is None:
                 continue
             cache[key] = src
@@ -198,6 +192,7 @@ def main(vault, fetch=get_json):
             path.write_text(new_text, encoding="utf-8")
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    api_cache.save()
     print(f"키워드 변환표 {len(rows)}줄 · 새로 받은 영화 {fetched}편 · 키워드 붙인 노트 {filled}편 · 형식(film_type) 채운 노트 {typed}편")
 
 
