@@ -31,11 +31,10 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           pip install pyyaml
-          python scripts/register_showing_films.py .
-          python scripts/register_upcoming.py .
-          python scripts/register_programs.py .
-          python scripts/enrich_films.py .
-          python scripts/fill_keywords.py .
+          # 한 단계가 실패해도(예: KOBIS 응답 지연) 나머지 단계는 계속 돌고, 실패는 경고로 남긴다
+          for s in register_showing_films register_upcoming register_programs enrich_films fill_keywords; do
+            python scripts/$s.py . || echo "::warning::$s 단계 실패 (다음 날 다시 시도)"
+          done
 
       - name: vault에 저장
         run: |
