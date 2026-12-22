@@ -1,0 +1,46 @@
+# 사이트 '오류 리포트'로 들어온 신고를 리포트/ 노트로 가져온다. 3시간마다, 또는 직접 실행.
+name: 사이트 신고 가져오기
+
+on:
+  schedule:
+    - cron: "11 */3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: reports
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 신고 가져오기
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          pip install -q firebase-admin
+          python scripts/fetch_reports.py .
+
+      - name: vault에 저장
+        run: |
+          git config user.name "cinema-vault bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add 리포트
+          if git diff --cached --quiet; then
+            echo "새 신고 없음"
+          else
+            git commit -m "자동: 사이트 신고 가져옴"
+            git pull --rebase origin main
+            git push
+          fi
