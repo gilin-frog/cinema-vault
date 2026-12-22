@@ -3,12 +3,14 @@ type: "program"
 kind: "기획전"
 title: "KU시네마테크 기획전 (이름 미정)"
 start: 2026-12-24
-end: 2026-12-24
+end: 2026-12-28
 theaters:
   - "[[KU시네마테크]]"
 films:
   - "[[더 폴 - 디렉터스 컷]]"
   - "[[석류의 빛깔]]"
+  - "[[이다]]"
+  - "[[햄넷]]"
 features: []
 source_url:
 poster:

@@ -558,6 +558,40 @@
   ],
   "year": 2025
  },
+ "tmdb:1093": {
+  "kobis_genres": [
+   "스릴러",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "secret love",
+   "paris, france",
+   "car race",
+   "suicide attempt",
+   "arms deal",
+   "photography",
+   "camera",
+   "suspicion of murder",
+   "hearing",
+   "defense industry",
+   "motel",
+   "blackout",
+   "suspicion",
+   "fake suicide",
+   "microfilm",
+   "photographic evidence",
+   "film noir",
+   "black and white",
+   "french noir",
+   "elevator"
+  ],
+  "year": 1958
+ },
  "tmdb:1100099": {
   "kobis_genres": [
    "멜로/로맨스",
@@ -1126,6 +1160,19 @@
   ],
   "year": 2024
  },
+ "tmdb:1159813": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "high school student",
+   "trainee"
+  ],
+  "year": 2025
+ },
  "tmdb:1159831": {
   "kobis_genres": [
    "액션",
@@ -1494,6 +1541,23 @@
   ],
   "year": 2024
  },
+ "tmdb:122259": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Mystery",
+   "Romance",
+   "Horror",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "butterfly"
+  ],
+  "year": 1978
+ },
  "tmdb:1226777": {
   "kobis_genres": [
    "드라마"
@@ -1602,6 +1666,25 @@
    "viaje en el tiempo"
   ],
   "year": 2013
+ },
+ "tmdb:1231035": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Music"
+  ],
+  "tmdb_keywords": [
+   "venice, italy",
+   "classical music",
+   "musical",
+   "19th century",
+   "girls' school",
+   "neoclassical",
+   "convent"
+  ],
+  "year": 2024
  },
  "tmdb:1232493": {
   "kobis_genres": [
@@ -4410,6 +4493,32 @@
   "tmdb_keywords": [],
   "year": 2025
  },
+ "tmdb:15383": {
+  "kobis_genres": [
+   "드라마",
+   "전쟁"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "czech",
+   "paris, france",
+   "based on novel or book",
+   "nazi",
+   "marseille, france",
+   "vichy regime",
+   "concentration camp",
+   "world war ii",
+   "french resistance",
+   "german occupation",
+   "historical fiction",
+   "1940s",
+   "psychological drama"
+  ],
+  "year": 1969
+ },
  "tmdb:1553200": {
   "kobis_genres": [
    "애니메이션"
@@ -4641,6 +4750,24 @@
    "president",
    "korea president",
    "korean army",
+   "2024 south korean martial law"
+  ],
+  "year": 2026
+ },
+ "tmdb:1600554": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Documentary"
+  ],
+  "tmdb_keywords": [
+   "politics",
+   "demonstration",
+   "parliament",
+   "president",
+   "gwangju uprising",
+   "korea president",
+   "korean army",
+   "seoul, south korea",
    "2024 south korean martial law"
   ],
   "year": 2026
@@ -5653,6 +5780,42 @@
   ],
   "year": 1969
  },
+ "tmdb:384127": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "helsinki, finland",
+   "adultery"
+  ],
+  "year": 2016
+ },
+ "tmdb:38884": {
+  "kobis_genres": [
+   "드라마",
+   "전쟁"
+  ],
+  "tmdb_genres": [
+   "War",
+   "Drama",
+   "History"
+  ],
+  "tmdb_keywords": [
+   "worker",
+   "spain",
+   "solidarity",
+   "revolution",
+   "fascism",
+   "spanish civil war (1936-39)",
+   "anarchist",
+   "franco regime (francoism)",
+   "betrayal",
+   "working class"
+  ],
+  "year": 1995
+ },
  "tmdb:399360": {
   "kobis_genres": [
    "드라마"
@@ -5778,6 +5941,42 @@
    "compassionate"
   ],
   "year": 1963
+ },
+ "tmdb:42506": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "스릴러"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "infidelity",
+   "poison",
+   "music teacher",
+   "piano lessons",
+   "black and white",
+   "maid",
+   "infatuation",
+   "rat",
+   "housemaid",
+   "uninvited guest",
+   "horror mystery"
+  ],
+  "year": 1960
+ },
+ "tmdb:431492": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "buddhist monk"
+  ],
+  "year": 1974
  },
  "tmdb:440298": {
   "kobis_genres": [],
@@ -6438,6 +6637,23 @@
   ],
   "year": 2026
  },
+ "tmdb:690": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "prison",
+   "france",
+   "unsociability",
+   "pickpocket",
+   "modern society",
+   "materialism",
+   "black and white"
+  ],
+  "year": 1959
+ },
  "tmdb:691214": {
   "kobis_genres": [
    "드라마"
@@ -6460,6 +6676,25 @@
   "tmdb_genres": [],
   "tmdb_keywords": [],
   "year": 2025
+ },
+ "tmdb:74402": {
+  "kobis_genres": [
+   "기타"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Mystery",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "paris, france",
+   "based on novel or book",
+   "serial killer",
+   "boarding house",
+   "french noir",
+   "police inspector"
+  ],
+  "year": 1942
  },
  "tmdb:750334": {
   "kobis_genres": [
@@ -6760,6 +6995,20 @@
   ],
   "tmdb_keywords": [],
   "year": 2013
+ },
+ "tmdb:85525": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "professor",
+   "film director",
+   "seoul, south korea"
+  ],
+  "year": 2011
  },
  "tmdb:858024": {
   "kobis_genres": [
