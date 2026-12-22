@@ -1,87 +1,10 @@
 {
  "theater": "에무시네마",
  "source": "디트릭스",
- "from": "2026-12-21",
- "to": "2026-12-28",
- "fetched_at": "2026-12-21T14:12+09:00",
+ "from": "2026-12-22",
+ "to": "2026-12-29",
+ "fetched_at": "2026-12-22T09:01+09:00",
  "shows": [
-  {
-   "date": "2026-12-21",
-   "start": "17:00",
-   "end": "19:09",
-   "title": "베를린 천사의 시",
-   "dtryx_movie": "019280",
-   "screen": "2관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "40"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "14:20",
-   "end": "16:46",
-   "title": "유레카",
-   "dtryx_movie": "028013",
-   "screen": "2관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "40"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "16:05",
-   "end": "17:50",
-   "title": "윤희에게",
-   "dtryx_movie": "019778",
-   "screen": "1관",
-   "info": "2D-기획전",
-   "format": "기획전",
-   "seats": "44"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "21:20",
-   "end": "23:05",
-   "title": "인사이드 르윈",
-   "dtryx_movie": "020243",
-   "screen": "2관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "40"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "18:00",
-   "end": "19:55",
-   "title": "장화, 홍련",
-   "dtryx_movie": "022164",
-   "screen": "1관",
-   "info": "2D-기획전",
-   "format": "기획전",
-   "seats": "44"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "19:20",
-   "end": "21:08",
-   "title": "행잉록에서의 소풍: 디렉터스 컷",
-   "dtryx_movie": "030198",
-   "screen": "2관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "40"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "20:10",
-   "end": "21:50",
-   "title": "호루몽",
-   "dtryx_movie": "026930",
-   "screen": "1관",
-   "info": "2D-#GV(자막)",
-   "format": "#GV",
-   "seats": "44"
-  },
   {
    "date": "2026-12-22",
    "start": "09:50",
@@ -631,6 +554,28 @@
    "info": "2D-#GV",
    "format": "#GV",
    "seats": "44"
+  },
+  {
+   "date": "2026-12-29",
+   "start": "19:00",
+   "end": "21:09",
+   "title": "베를린 천사의 시",
+   "dtryx_movie": "019280",
+   "screen": "1관",
+   "info": "2D-#GV(자막)",
+   "format": "#GV",
+   "seats": "44"
+  },
+  {
+   "date": "2026-12-29",
+   "start": "19:00",
+   "end": "21:09",
+   "title": "베를린 천사의 시",
+   "dtryx_movie": "019280",
+   "screen": "2관",
+   "info": "2D-#GV(자막)",
+   "format": "#GV",
+   "seats": "40"
   }
  ]
 }
