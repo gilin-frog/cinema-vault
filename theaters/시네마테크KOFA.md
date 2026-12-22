@@ -3,7 +3,7 @@ type: theater
 name: "시네마테크KOFA"
 name_en:
 area: "상암"
-address:
+address: "서울 마포구 월드컵북로 400 한국영상자료원"
 lat:
 lng:
 booking_url:

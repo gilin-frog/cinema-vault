@@ -3,13 +3,13 @@ type: theater
 name: "KT&G 상상마당"
 name_en:
 area: "홍대"
-address:
+address: "서울 마포구 어울마당로 65 지하4층"
 lat:
 lng:
 booking_url: "https://moviee.co.kr/Theater/Index?thsynid=123"
 booking_platform: "무비이"
 instagram:
-homepage:
+homepage: "https://www.sangsangmadang.com/"
 screens:
 stamp:
 tags:

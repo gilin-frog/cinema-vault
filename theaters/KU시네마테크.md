@@ -3,7 +3,7 @@ type: theater
 name: "KU시네마테크"
 name_en:
 area: "건대"
-address:
+address: "서울 광진구 능동로 120 건국대학교 예술문화관"
 lat:
 lng:
 booking_url: "https://moviee.co.kr/Theater/Index?thsynid=121"
