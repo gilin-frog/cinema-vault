@@ -1,0 +1,113 @@
+# 내가 손으로 확인할 것만 모은 목록. 「할 일」 노트에서 보기별로 보여 준다.
+formulas:
+  days_old: '(now() - file.mtime).days'
+  stale: 'if((now() - file.mtime).days >= 1, "오래됨", "")'
+properties:
+  note.approved:
+    displayName: 사이트에 올리기
+  note.release_kr:
+    displayName: 개봉일
+  note.title_ko:
+    displayName: 제목
+  note.director:
+    displayName: 감독
+  note.poster:
+    displayName: 포스터
+  note.tmdb_id:
+    displayName: TMDB 번호
+  note.start:
+    displayName: 시작
+  note.end:
+    displayName: 끝
+  note.status:
+    displayName: 상태
+  note.category:
+    displayName: 종류
+  note.fixed:
+    displayName: 고친 날
+  note.homepage:
+    displayName: 홈페이지
+  note.booking_url:
+    displayName: 예매 링크
+  formula.days_old:
+    displayName: 며칠 전
+  formula.stale:
+    displayName: 확인
+views:
+  - type: table
+    name: 승인 대기 초안
+    filters:
+      and:
+        - 'file.inFolder("films") || file.inFolder("programs")'
+        - 'file.ext == "md"'
+        - 'approved == false'
+    order:
+      - file.name
+      - approved
+      - release_kr
+      - start
+      - end
+      - file.folder
+    sort:
+      - property: file.folder
+        direction: ASC
+      - property: release_kr
+        direction: ASC
+  - type: table
+    name: 포스터·정보 빈 영화
+    filters:
+      and:
+        - file.inFolder("films")
+        - 'approved == true'
+        - or:
+            - '!poster'
+            - '!director'
+    order:
+      - file.name
+      - poster
+      - director
+      - tmdb_id
+      - release_kr
+    sort:
+      - property: release_kr
+        direction: DESC
+  - type: table
+    name: 리포트 확인
+    filters:
+      and:
+        - file.inFolder("리포트")
+        - 'type == "report"'
+        - or:
+            - 'status == "고침"'
+            - 'status == "승인 대기"'
+    order:
+      - file.name
+      - status
+      - category
+      - fixed
+  - type: table
+    name: 극장 빈 칸
+    filters:
+      and:
+        - file.inFolder("theaters")
+        - or:
+            - '!homepage'
+            - '!booking_url'
+    order:
+      - file.name
+      - homepage
+      - booking_url
+  - type: table
+    name: 상영시간표 수집 상태
+    filters:
+      and:
+        - file.inFolder("data/showtimes")
+        - 'file.ext == "json"'
+    order:
+      - file.basename
+      - file.mtime
+      - formula.days_old
+      - formula.stale
+    sort:
+      - property: file.mtime
+        direction: ASC
