@@ -1,76 +1,10 @@
 {
  "theater": "서울영화센터",
  "source": "디트릭스",
- "from": "2026-12-22",
- "to": "2026-12-29",
- "fetched_at": "2026-12-22T10:01+09:00",
+ "from": "2026-12-23",
+ "to": "2026-12-30",
+ "fetched_at": "2026-12-23T09:28+09:00",
  "shows": [
-  {
-   "date": "2026-12-22",
-   "start": "16:30",
-   "end": "18:13",
-   "title": "공무도하(公無渡河)",
-   "dtryx_movie": "027458",
-   "screen": "3관",
-   "info": "2D",
-   "format": "",
-   "seats": "68"
-  },
-  {
-   "date": "2026-12-22",
-   "start": "16:00",
-   "end": "17:58",
-   "title": "두 검사",
-   "dtryx_movie": "027649",
-   "screen": "2관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "78"
-  },
-  {
-   "date": "2026-12-22",
-   "start": "20:00",
-   "end": "21:38",
-   "title": "사진의 얼굴",
-   "dtryx_movie": "029394",
-   "screen": "3관",
-   "info": "2D",
-   "format": "",
-   "seats": "68"
-  },
-  {
-   "date": "2026-12-22",
-   "start": "14:00",
-   "end": "15:18",
-   "title": "수능 창시자",
-   "dtryx_movie": "026923",
-   "screen": "3관",
-   "info": "2D",
-   "format": "",
-   "seats": "68"
-  },
-  {
-   "date": "2026-12-22",
-   "start": "19:30",
-   "end": "21:28",
-   "title": "애정만세",
-   "dtryx_movie": "024884",
-   "screen": "2관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "78"
-  },
-  {
-   "date": "2026-12-22",
-   "start": "12:30",
-   "end": "14:42",
-   "title": "장미의 이름",
-   "dtryx_movie": "030295",
-   "screen": "2관",
-   "info": "2D-기획전(자막)",
-   "format": "기획전",
-   "seats": "78"
-  },
   {
    "date": "2026-12-23",
    "start": "13:00",
@@ -150,6 +84,28 @@
   },
   {
    "date": "2026-12-24",
+   "start": "14:00",
+   "end": "16:00",
+   "title": "2026SJFF 섹션1",
+   "dtryx_movie": "030350",
+   "screen": "1관",
+   "info": "2D",
+   "format": "",
+   "seats": "166"
+  },
+  {
+   "date": "2026-12-24",
+   "start": "16:30",
+   "end": "18:40",
+   "title": "2026SJFF 섹션2",
+   "dtryx_movie": "030351",
+   "screen": "1관",
+   "info": "2D",
+   "format": "",
+   "seats": "166"
+  },
+  {
+   "date": "2026-12-24",
    "start": "15:30",
    "end": "17:13",
    "title": "공무도하(公無渡河)",
@@ -224,6 +180,28 @@
    "info": "2D(자막)",
    "format": "",
    "seats": "78"
+  },
+  {
+   "date": "2026-12-25",
+   "start": "12:20",
+   "end": "14:35",
+   "title": "2026SJFF 섹션3",
+   "dtryx_movie": "030352",
+   "screen": "1관",
+   "info": "2D",
+   "format": "",
+   "seats": "166"
+  },
+  {
+   "date": "2026-12-25",
+   "start": "15:20",
+   "end": "17:10",
+   "title": "2026SJFF 섹션4",
+   "dtryx_movie": "030353",
+   "screen": "1관",
+   "info": "2D",
+   "format": "",
+   "seats": "166"
   },
   {
    "date": "2026-12-25",
