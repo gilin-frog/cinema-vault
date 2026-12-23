@@ -32,7 +32,7 @@ jobs:
         run: |
           pip install pyyaml
           # 한 단계가 실패해도(예: KOBIS 응답 지연) 나머지 단계는 계속 돌고, 실패는 경고로 남긴다
-          for s in register_showing_films register_upcoming register_programs enrich_films fill_keywords; do
+          for s in register_showing_films register_upcoming register_programs enrich_films fill_keywords find_reviews; do
             python scripts/$s.py . || echo "::warning::$s 단계 실패 (다음 날 다시 시도)"
           done
 
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "cinema-vault bot"
           git config user.email "actions@users.noreply.github.com"
-          git add films programs data/keyword_cache.json data/enrich_state.json data/api_cache.json
+          git add films programs data/keyword_cache.json data/enrich_state.json data/api_cache.json data/review_state.json
           if git diff --cached --quiet; then
             echo "채울 정보 없음"
           else
