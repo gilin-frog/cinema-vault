@@ -83,14 +83,8 @@ views:
     filters:
       and:
         - file.inFolder("theaters")
-<<<<<<< Updated upstream
         - 'file.ext == "md"'
         - 'homepage.isEmpty() || booking_url.isEmpty()'
-=======
-        - or:
-            - "!homepage"
-            - "!booking_url"
->>>>>>> Stashed changes
     order:
       - file.name
       - homepage

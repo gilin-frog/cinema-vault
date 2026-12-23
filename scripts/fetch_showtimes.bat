@@ -24,5 +24,11 @@ for /l %%i in (1,1,3) do (
 git add data/showtimes >> %LOG% 2>&1
 git diff --cached --quiet -- data/showtimes && (echo no changes>> %LOG% & goto :eof)
 git commit -m "auto: showtimes" -- data/showtimes >> %LOG% 2>&1
-git pull --rebase --autostash >> %LOG% 2>&1
+git push >> %LOG% 2>&1 && (echo uploaded OK>> %LOG% & goto :eof)
+rem GitHub has newer commits. Only pull when no other note has unsaved changes,
+rem so Obsidian edits are never stashed and merged by this script.
+set DIRTY=
+for /f "delims=" %%x in ('git status --porcelain') do set DIRTY=1
+if defined DIRTY (echo other notes have changes - not pulling. Use GitHub Desktop: Pull, then Push>> %LOG% & goto :eof)
+git pull --rebase >> %LOG% 2>&1 || (git rebase --abort >> %LOG% 2>&1 & echo pull failed - use GitHub Desktop>> %LOG% & goto :eof)
 git push >> %LOG% 2>&1 && echo uploaded OK>> %LOG%
