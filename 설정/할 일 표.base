@@ -84,9 +84,8 @@ views:
     filters:
       and:
         - file.inFolder("theaters")
-        - or:
-            - '!homepage'
-            - '!booking_url'
+        - 'file.ext == "md"'
+        - 'homepage.isEmpty() || booking_url.isEmpty()'
     order:
       - file.name
       - homepage
