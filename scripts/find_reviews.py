@@ -38,7 +38,9 @@ def get(url, params=None, accept="*/*", timeout=20):
     if params:
         url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    # 쿠키를 받아야 넘어가는 사이트가 있어서(같은 주소로 계속 돌려보냄) 쿠키를 기억한다
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor())
+    with opener.open(req, timeout=timeout) as r:
         return r.read()
 
 
