@@ -71,6 +71,7 @@ views:
         - file.inFolder("리포트")
         - 'type == "report"'
         - or:
+            - 'status == "접수"'
             - 'status == "고침"'
             - 'status == "승인 대기"'
     order:

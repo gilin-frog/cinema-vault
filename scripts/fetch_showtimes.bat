@@ -7,6 +7,9 @@ python scripts\fetch_showtimes.py > data\showtimes\_scheduler.txt 2>&1
 rem Upload only the showtime files to GitHub, so Obsidian does not need to be open.
 rem Other notes are left alone (Obsidian Git still syncs those).
 set LOG=data\showtimes\_upload.txt
+rem Never wait for a login window: if GitHub login is missing, fail and write it to the log.
+set GIT_TERMINAL_PROMPT=0
+set GCM_INTERACTIVE=never
 where git >nul 2>&1 || (echo git not found - Obsidian Git will upload later> %LOG% & goto :eof)
 echo %date% %time%> %LOG%
 for /l %%i in (1,1,3) do (
