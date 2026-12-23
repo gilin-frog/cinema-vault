@@ -65,6 +65,21 @@
   ],
   "year": 2026
  },
+ "tmdb:1007481": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "immigration",
+   "new zealand",
+   "expatriate"
+  ],
+  "year": 2024
+ },
  "tmdb:1013822": {
   "kobis_genres": [
    "드라마",
@@ -5949,6 +5964,24 @@
    "compassionate"
   ],
   "year": 1963
+ },
+ "tmdb:42481": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "sports",
+   "germany",
+   "football (soccer)",
+   "goalie",
+   "based on short story",
+   "new german cinema",
+   "goalkeeper"
+  ],
+  "year": 1975
  },
  "tmdb:42506": {
   "kobis_genres": [

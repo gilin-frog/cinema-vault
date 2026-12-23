@@ -528,6 +528,69 @@
     "typeNm": "장편"
    }
   },
+  "20161523": {
+   "at": "2026-12-23",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "아더 브라우스",
+      "peopleNmEn": "Arthur Brauss"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "카이 피셔",
+      "peopleNmEn": "Kai Fischer"
+     }
+    ],
+    "audits": [],
+    "companys": [
+     {
+      "companyCd": "20254262",
+      "companyNm": "(주)에무필름즈",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "빔 벤더스",
+      "peopleNmEn": "Wim Wenders"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20161523",
+    "movieNm": "페널티킥 앞에 선 골키퍼의 불안",
+    "movieNmEn": "The Goalie's Anxiety at the Penalty Kick",
+    "movieNmOg": "Die Angst des Tormanns beim Elfmeter",
+    "nations": [
+     {
+      "nationNm": "서독"
+     },
+     {
+      "nationNm": "오스트리아 "
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1972",
+    "showTm": "101",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20204561": {
    "at": "2026-12-22",
    "movie": {
@@ -808,6 +871,773 @@
       "peopleNm": "정지현",
       "peopleNmEn": "",
       "staffRoleNm": "배급진행"
+     }
+    ],
+    "typeNm": "장편"
+   }
+  },
+  "20226545": {
+   "at": "2026-12-23",
+   "movie": {
+    "actors": [
+     {
+      "cast": "주계나",
+      "castEn": "Kye-na",
+      "peopleNm": "고아성",
+      "peopleNmEn": "KO Asung"
+     },
+     {
+      "cast": "송지명",
+      "castEn": "Ji-myoung",
+      "peopleNm": "김우겸",
+      "peopleNmEn": "KIM Woo-kyum"
+     },
+     {
+      "cast": "박재인",
+      "castEn": "Jae-in",
+      "peopleNm": "주종혁",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "박경윤",
+      "castEn": "",
+      "peopleNm": "박승현",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "계나 부",
+      "castEn": "",
+      "peopleNm": "이상희",
+      "peopleNmEn": "LEE Jang-yoo"
+     },
+     {
+      "cast": "계나 모",
+      "castEn": "",
+      "peopleNm": "오민애",
+      "peopleNmEn": "OH Min-ae"
+     },
+     {
+      "cast": "주미나",
+      "castEn": "",
+      "peopleNm": "김뜻돌",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "김태은",
+      "castEn": "",
+      "peopleNm": "김지영",
+      "peopleNmEn": "KIM Ji-young"
+     },
+     {
+      "cast": "차상우",
+      "castEn": "",
+      "peopleNm": "박성일",
+      "peopleNmEn": "PARK Sung-il"
+     },
+     {
+      "cast": "홍원",
+      "castEn": "",
+      "peopleNm": "이현송",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "지명 모",
+      "castEn": "",
+      "peopleNm": "안민영",
+      "peopleNmEn": "AN Min-young"
+     },
+     {
+      "cast": "채복희",
+      "castEn": "",
+      "peopleNm": "정이랑",
+      "peopleNmEn": "JUNG Yi-rang"
+     },
+     {
+      "cast": "대리",
+      "castEn": "",
+      "peopleNm": "김우택",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "사원1",
+      "castEn": "",
+      "peopleNm": "서동근",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "사원2",
+      "castEn": "",
+      "peopleNm": "이금주",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "지명 누나",
+      "castEn": "",
+      "peopleNm": "김예별",
+      "peopleNmEn": ""
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2024-MF00649 ",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20101117",
+      "companyNm": "(주)모쿠슈라",
+      "companyNmEn": "MOCUSHURA",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20202921",
+      "companyNm": "(주)영화적순간",
+      "companyNmEn": "",
+      "companyPartNm": "공동제작사"
+     },
+     {
+      "companyCd": "20100123",
+      "companyNm": "(주)싸이더스",
+      "companyNmEn": "Sidus Corporation",
+      "companyPartNm": "공동제작사"
+     },
+     {
+      "companyCd": "20100036",
+      "companyNm": "㈜인디스토리",
+      "companyNmEn": "INDIESTORY Inc. ",
+      "companyPartNm": "공동제작사"
+     },
+     {
+      "companyCd": "20158370",
+      "companyNm": "(주)디스테이션",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20139757",
+      "companyNm": "(주)엔케이컨텐츠",
+      "companyNmEn": "",
+      "companyPartNm": "제공"
+     },
+     {
+      "companyCd": "20100103",
+      "companyNm": "(주)쇼박스",
+      "companyNmEn": "Showbox Corp",
+      "companyPartNm": "해외세일즈사"
+     },
+     {
+      "companyCd": "20242763",
+      "companyNm": "(사)한국농아인협회",
+      "companyNmEn": "",
+      "companyPartNm": "가치봄 제작처"
+     },
+     {
+      "companyCd": "20242764",
+      "companyNm": "한국시각장애인연합회",
+      "companyNmEn": "",
+      "companyPartNm": "가치봄 제작처"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "장건재",
+      "peopleNmEn": "JANG Kun-jae"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20226545",
+    "movieNm": "한국이 싫어서",
+    "movieNmEn": "Because I Hate Korea",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "한국"
+     }
+    ],
+    "openDt": "20240828",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2023",
+    "showTm": "106",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털 영문자막"
+     }
+    ],
+    "staffs": [
+     {
+      "peopleNm": "이희원",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "이재우",
+      "peopleNmEn": "LEE Jae-woo",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "김택균",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "김학윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "남기호",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "곽용수",
+      "peopleNmEn": "Stanley KWAK",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "이한대",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "김유경",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "김우리",
+      "peopleNmEn": "KIM Woo-ri",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "남진현",
+      "peopleNmEn": "",
+      "staffRoleNm": "프로듀서"
+     },
+     {
+      "peopleNm": "윤희영",
+      "peopleNmEn": "YOUN Hee-young",
+      "staffRoleNm": "프로듀서"
+     },
+     {
+      "peopleNm": "유승범",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작팀"
+     },
+     {
+      "peopleNm": "박상현",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작팀"
+     },
+     {
+      "peopleNm": "설연정",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작관리"
+     },
+     {
+      "peopleNm": "황예샘",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작관리"
+     },
+     {
+      "peopleNm": "김화범",
+      "peopleNmEn": "KIM Hwa-beom",
+      "staffRoleNm": "제작관리"
+     },
+     {
+      "peopleNm": "정소영",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작관리"
+     },
+     {
+      "peopleNm": "이진욱",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작관리"
+     },
+     {
+      "peopleNm": "이창호",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작관리"
+     },
+     {
+      "peopleNm": "김우리",
+      "peopleNmEn": "KIM Woo-ri",
+      "staffRoleNm": "데이타매니저"
+     },
+     {
+      "peopleNm": "장건재",
+      "peopleNmEn": "JANG Kun-jae",
+      "staffRoleNm": "시나리오(각본)"
+     },
+     {
+      "peopleNm": "김정은",
+      "peopleNmEn": "KIM Jung-eun",
+      "staffRoleNm": "각색"
+     },
+     {
+      "peopleNm": "정철",
+      "peopleNmEn": "",
+      "staffRoleNm": "각색"
+     },
+     {
+      "peopleNm": "백승빈",
+      "peopleNmEn": "BAEK Seung-bin",
+      "staffRoleNm": "각색"
+     },
+     {
+      "peopleNm": "현민지",
+      "peopleNmEn": "HYUN Minji",
+      "staffRoleNm": "조감독"
+     },
+     {
+      "peopleNm": "이다영",
+      "peopleNmEn": "LEE Dayoung",
+      "staffRoleNm": "연출팀"
+     },
+     {
+      "peopleNm": "정다우리",
+      "peopleNmEn": "",
+      "staffRoleNm": "연출팀"
+     },
+     {
+      "peopleNm": "류한규",
+      "peopleNmEn": "",
+      "staffRoleNm": "스크립터"
+     },
+     {
+      "peopleNm": "나희석",
+      "peopleNmEn": "NA Hui-seok",
+      "staffRoleNm": "촬영"
+     },
+     {
+      "peopleNm": "김도현",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "이수진",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "이정준",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "정세영",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명"
+     },
+     {
+      "peopleNm": "배성준",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "진은비",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "고영규",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "송지호",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "김선하",
+      "peopleNmEn": "Kim Sunha",
+      "staffRoleNm": "미술/프로덕션 디자인"
+     },
+     {
+      "peopleNm": "이나연",
+      "peopleNmEn": "",
+      "staffRoleNm": "미술팀"
+     },
+     {
+      "peopleNm": "김도윤",
+      "peopleNmEn": "Kim Do Yun",
+      "staffRoleNm": "미술팀"
+     },
+     {
+      "peopleNm": "홍택현",
+      "peopleNmEn": "",
+      "staffRoleNm": "동시녹음"
+     },
+     {
+      "peopleNm": "최은비",
+      "peopleNmEn": "",
+      "staffRoleNm": "붐오퍼레이터"
+     },
+     {
+      "peopleNm": "이은혜",
+      "peopleNmEn": "",
+      "staffRoleNm": "동시녹음팀"
+     },
+     {
+      "peopleNm": "고수복",
+      "peopleNmEn": "",
+      "staffRoleNm": "동시녹음팀"
+     },
+     {
+      "peopleNm": "유경단",
+      "peopleNmEn": "",
+      "staffRoleNm": "의상"
+     },
+     {
+      "peopleNm": "정경지",
+      "peopleNmEn": "",
+      "staffRoleNm": "의상팀"
+     },
+     {
+      "peopleNm": "유경단",
+      "peopleNmEn": "",
+      "staffRoleNm": "분장"
+     },
+     {
+      "peopleNm": "정경지",
+      "peopleNmEn": "",
+      "staffRoleNm": "분장팀"
+     },
+     {
+      "peopleNm": "오병연",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수차량"
+     },
+     {
+      "peopleNm": "이연정",
+      "peopleNmEn": "LEE Yeon-jeong",
+      "staffRoleNm": "편집"
+     },
+     {
+      "peopleNm": "서동실",
+      "peopleNmEn": "SEO Dong-sil",
+      "staffRoleNm": "편집팀"
+     },
+     {
+      "peopleNm": "이종훈",
+      "peopleNmEn": "",
+      "staffRoleNm": "편집팀"
+     },
+     {
+      "peopleNm": "권현정",
+      "peopleNmEn": "KWON Hyun-jeong",
+      "staffRoleNm": "음악"
+     },
+     {
+      "peopleNm": "장철호",
+      "peopleNmEn": "CHANG Chul-ho",
+      "staffRoleNm": "사운드"
+     },
+     {
+      "peopleNm": "박진홍",
+      "peopleNmEn": "PARK Jin-hong",
+      "staffRoleNm": "사운드믹싱"
+     },
+     {
+      "peopleNm": "노효진",
+      "peopleNmEn": "",
+      "staffRoleNm": "폴리"
+     },
+     {
+      "peopleNm": "김한얼",
+      "peopleNmEn": "",
+      "staffRoleNm": "폴리"
+     },
+     {
+      "peopleNm": "문재홍",
+      "peopleNmEn": "MOON Jae-hong",
+      "staffRoleNm": "폴리"
+     },
+     {
+      "peopleNm": "박성진",
+      "peopleNmEn": "",
+      "staffRoleNm": "시각효과"
+     },
+     {
+      "peopleNm": "류인종",
+      "peopleNmEn": "",
+      "staffRoleNm": "기타"
+     },
+     {
+      "peopleNm": "박태현",
+      "peopleNmEn": "Park TaeHyeon",
+      "staffRoleNm": "VFX 매니지먼트"
+     },
+     {
+      "peopleNm": "최가영",
+      "peopleNmEn": "CHOI Gayoung",
+      "staffRoleNm": "VFX 매니지먼트"
+     },
+     {
+      "peopleNm": "박용석",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "이현정",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "정다운",
+      "peopleNmEn": "Jung Dawoon",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "제하영",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "서민경",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "이온유",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "이정은",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "이경면",
+      "peopleNmEn": "",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "권윤경",
+      "peopleNmEn": "KWON Youn-kyoung",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "손효정",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이주연",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "강진권",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "김태주",
+      "peopleNmEn": "KIM Tae-joo",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "박수현",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이슬비",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "정난희",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "최은영",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "장하윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "구수연",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "남성령",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "오지현",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김고은",
+      "peopleNmEn": "KIM Go-eun",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "조아라",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "배기정",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "박인혜",
+      "peopleNmEn": "",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "이서연",
+      "peopleNmEn": "",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "이유희",
+      "peopleNmEn": "LEE Yu-hee",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "박재호",
+      "peopleNmEn": "PARK Jae-ho",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "김우리",
+      "peopleNmEn": "KIM Woo-ri",
+      "staffRoleNm": "포스터사진"
+     },
+     {
+      "peopleNm": "박병덕",
+      "peopleNmEn": "",
+      "staffRoleNm": "포스터사진"
+     },
+     {
+      "peopleNm": "김우리",
+      "peopleNmEn": "KIM Woo-ri",
+      "staffRoleNm": "스틸"
+     },
+     {
+      "peopleNm": "박병덕",
+      "peopleNmEn": "",
+      "staffRoleNm": "스틸"
+     },
+     {
+      "peopleNm": "김우리",
+      "peopleNmEn": "KIM Woo-ri",
+      "staffRoleNm": "메이킹필름"
+     },
+     {
+      "peopleNm": "박병덕",
+      "peopleNmEn": "",
+      "staffRoleNm": "메이킹필름"
+     },
+     {
+      "peopleNm": "김상태",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "이채훈",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "김주호",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "조혜미",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김정원",
+      "peopleNmEn": "Joy KIM",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "안정원",
+      "peopleNmEn": "Judy AHN",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "이다영",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "이지은",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "심유경",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "박민주",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "강서현",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "구혜림",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "이수련",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "오원석",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "지용현",
+      "peopleNmEn": "JI YONG-HYUN",
+      "staffRoleNm": "캐스팅"
+     },
+     {
+      "peopleNm": "안용진",
+      "peopleNmEn": "",
+      "staffRoleNm": "기타"
+     },
+     {
+      "peopleNm": "이솔",
+      "peopleNmEn": "",
+      "staffRoleNm": "VFX 아티스트"
      }
     ],
     "typeNm": "장편"
