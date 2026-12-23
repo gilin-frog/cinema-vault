@@ -10,6 +10,10 @@ set LOG=data\showtimes\_upload.txt
 rem Never wait for a login window: if GitHub login is missing, fail and write it to the log.
 set GIT_TERMINAL_PROMPT=0
 set GCM_INTERACTIVE=never
+set GIT_EDITOR=true
+rem If an earlier upload stopped halfway, undo it first (the showtime files stay).
+if exist .git\rebase-merge git rebase --abort >> %LOG% 2>&1
+if exist .git\rebase-apply git rebase --abort >> %LOG% 2>&1
 where git >nul 2>&1 || (echo git not found - Obsidian Git will upload later> %LOG% & goto :eof)
 echo %date% %time%> %LOG%
 for /l %%i in (1,1,3) do (
