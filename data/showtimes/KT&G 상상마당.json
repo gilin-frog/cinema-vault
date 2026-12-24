@@ -1,54 +1,10 @@
 {
  "theater": "KT&G 상상마당",
  "source": "무비이",
- "from": "2026-12-23",
- "to": "2026-12-30",
- "fetched_at": "2026-12-23T10:00+09:00",
+ "from": "2026-12-24",
+ "to": "2026-12-31",
+ "fetched_at": "2026-12-24T09:01+09:00",
  "shows": [
-  {
-   "date": "2026-12-23",
-   "start": "10:10",
-   "end": "11:32",
-   "title": "파더랜드",
-   "moviee_movie": "M000122156",
-   "screen": "1관",
-   "info": "조조",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-23",
-   "start": "11:50",
-   "end": "13:27",
-   "title": "8월의 크리스마스",
-   "moviee_movie": "M000122174",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-23",
-   "start": "13:45",
-   "end": "15:42",
-   "title": "러브레터",
-   "moviee_movie": "M000120533",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-23",
-   "start": "16:00",
-   "end": "17:28",
-   "title": "레위기",
-   "moviee_movie": "M000121833",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
   {
    "date": "2026-12-24",
    "start": "09:45",
@@ -277,6 +233,17 @@
    "moviee_movie": "M000120533",
    "screen": "1관",
    "info": "",
+   "format": "",
+   "seats": 76
+  },
+  {
+   "date": "2026-12-29",
+   "start": "10:40",
+   "end": "12:27",
+   "title": "행잉록에서의 소풍: 디렉터스 컷",
+   "moviee_movie": "M000122119",
+   "screen": "1관",
+   "info": "조조",
    "format": "",
    "seats": 76
   },
