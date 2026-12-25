@@ -528,6 +528,105 @@
     "typeNm": "장편"
    }
   },
+  "20149629": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "키이라 나이틀리",
+      "peopleNmEn": "Keira Knightley"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "마크 러팔로",
+      "peopleNmEn": "Mark Ruffalo"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "애덤 리바인",
+      "peopleNmEn": "Adam Levine"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "헤일리 스테인펠드",
+      "peopleNmEn": "Hailee Steinfeld"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "제임스 코든",
+      "peopleNmEn": "James Corden"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "캐서린 키너",
+      "peopleNmEn": "Catherine Keener"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2014-MF00782 ",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100285",
+      "companyNm": "판씨네마(주)",
+      "companyNmEn": "Pancinema Corp.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20100285",
+      "companyNm": "판씨네마(주)",
+      "companyNmEn": "Pancinema Corp.",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "존 카니",
+      "peopleNmEn": "John Carney"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "20149629",
+    "movieNm": "비긴 어게인",
+    "movieNmEn": "Begin Again",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "미국"
+     }
+    ],
+    "openDt": "20140813",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2013",
+    "showTm": "103",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20161523": {
    "at": "2026-12-23",
    "movie": {
@@ -585,6 +684,417 @@
      {
       "showTypeGroupNm": "2D",
       "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20176049": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "아담 드라이버",
+      "peopleNmEn": "Adam Driver"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "골시프테 파라하니",
+      "peopleNmEn": "Golshifteh Farahani"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2017-MF01966",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20123058",
+      "companyNm": "그린나래미디어(주)",
+      "companyNmEn": "GREEN NARAE MEDIA",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20123058",
+      "companyNm": "그린나래미디어(주)",
+      "companyNmEn": "GREEN NARAE MEDIA",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20137115",
+      "companyNm": "(주)인터파크",
+      "companyNmEn": "",
+      "companyPartNm": "제공"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "짐 자무쉬",
+      "peopleNmEn": "Jim Jarmusch"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20176049",
+    "movieNm": "패터슨",
+    "movieNmEn": "Paterson",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "프랑스"
+     },
+     {
+      "nationNm": "독일"
+     },
+     {
+      "nationNm": "미국"
+     }
+    ],
+    "openDt": "20171221",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2016",
+    "showTm": "118",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20182546": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이자벨 웨인가튼",
+      "peopleNmEn": "Isabelle Weingarten"
+     }
+    ],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "로베르 브레송",
+      "peopleNmEn": "Robert Bresson"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "20182546",
+    "movieNm": "몽상가의 나흘 밤",
+    "movieNmEn": "Four Nights of a Dreamer",
+    "movieNmOg": "Les quatre nuits d’un reveur",
+    "nations": [
+     {
+      "nationNm": "프랑스"
+     },
+     {
+      "nationNm": "이탈리아"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1971",
+    "showTm": "87",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20187142": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "히구라시 타카유키",
+      "castEn": "",
+      "peopleNm": "하마츠 타카유키",
+      "peopleNmEn": "Takayuki Hamatsu"
+     },
+     {
+      "cast": "마츠모토 아이카",
+      "castEn": "",
+      "peopleNm": "아키야마 유즈키",
+      "peopleNmEn": "Yuzuki Akiyama"
+     },
+     {
+      "cast": "카미야 카즈유키",
+      "castEn": "",
+      "peopleNm": "나가야 카즈아키",
+      "peopleNmEn": "Kazuaki Nagaya"
+     },
+     {
+      "cast": "히구라시 하루미",
+      "castEn": "",
+      "peopleNm": "슈하마 하루미",
+      "peopleNmEn": "Harumi Shuhama"
+     },
+     {
+      "cast": "마오",
+      "castEn": "",
+      "peopleNm": "마오",
+      "peopleNmEn": "Mao"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2018-MF01360",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20142088",
+      "companyNm": "(주)얼리버드픽쳐스",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20161941",
+      "companyNm": "(주)디오시네마",
+      "companyNmEn": "D.O.CINEMA",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20172421",
+      "companyNm": "(주)영화사 그램",
+      "companyNmEn": "gram FILMS",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20142088",
+      "companyNm": "(주)얼리버드픽쳐스",
+      "companyNmEn": "",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20161941",
+      "companyNm": "(주)디오시네마",
+      "companyNmEn": "D.O.CINEMA",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "우에다 신이치로",
+      "peopleNmEn": "Shinichiro Ueda"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "공포(호러)"
+     },
+     {
+      "genreNm": "코미디"
+     }
+    ],
+    "movieCd": "20187142",
+    "movieNm": "카메라를 멈추면 안 돼!",
+    "movieNmEn": "One Cut of the Dead",
+    "movieNmOg": "カメラを止めるな！",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "20180823",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2017",
+    "showTm": "95",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20190276": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "서니 설직",
+      "peopleNmEn": "Sunny Suljic"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "캐서린 워터스턴",
+      "peopleNmEn": "Katherine Waterston"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "루카스 헤지스",
+      "peopleNmEn": "Lucas Hedges"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2019-MF01957",
+      "watchGradeNm": "청소년관람불가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20101102",
+      "companyNm": "오드",
+      "companyNmEn": "AUD",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20101102",
+      "companyNm": "오드",
+      "companyNmEn": "AUD",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "조나 힐",
+      "peopleNmEn": "Jonah Hill"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20190276",
+    "movieNm": "미드 90",
+    "movieNmEn": "Mid90s",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "미국"
+     }
+    ],
+    "openDt": "20190925",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2018",
+    "showTm": "85",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20193265": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "탕웨이",
+      "peopleNmEn": "Tang Wei"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "황각",
+      "peopleNmEn": "Jue Huang"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2019-MF01140",
+      "watchGradeNm": "12세이상관람가"
+     },
+     {
+      "auditNo": "2021-MF03062",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20061718",
+      "companyNm": "찬란",
+      "companyNmEn": "Challan Film",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20061718",
+      "companyNm": "찬란",
+      "companyNmEn": "Challan Film",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "비간",
+      "peopleNmEn": "Gan Bi"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "미스터리"
+     }
+    ],
+    "movieCd": "20193265",
+    "movieNm": "지구 최후의 밤",
+    "movieNmEn": "Long Day's Journey Into Night",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "중국"
+     }
+    ],
+    "openDt": "20190725",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2018",
+    "showTm": "138",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     },
+     {
+      "showTypeGroupNm": "3D",
+      "showTypeNm": "3D 디지털"
      }
     ],
     "staffs": [],
@@ -753,6 +1263,81 @@
       "staffRoleNm": "기타"
      }
     ],
+    "typeNm": "장편"
+   }
+  },
+  "20206197": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "베나즈 자파리",
+      "peopleNmEn": "Behnaz Jafari"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "자파르 파나히",
+      "peopleNmEn": "Jafar Panahi"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2020-MF01480",
+      "watchGradeNm": "15세이상관람가"
+     },
+     {
+      "auditNo": "2021-MF00078",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20186981",
+      "companyNm": "주식회사 플릭스코",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20186981",
+      "companyNm": "주식회사 플릭스코",
+      "companyNmEn": "",
+      "companyPartNm": "제공"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "자파르 파나히",
+      "peopleNmEn": "Jafar Panahi"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20206197",
+    "movieNm": "3개의 얼굴들",
+    "movieNmEn": "3 FACES",
+    "movieNmOg": "Se rokh",
+    "nations": [
+     {
+      "nationNm": "프랑스"
+     }
+    ],
+    "openDt": "20210304",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2018",
+    "showTm": "100",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
     "typeNm": "장편"
    }
   },
@@ -1640,6 +2225,95 @@
       "staffRoleNm": "VFX 아티스트"
      }
     ],
+    "typeNm": "장편"
+   }
+  },
+  "20230082": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "세이디 하를라",
+      "peopleNmEn": "Seidi Haarla"
+     },
+     {
+      "cast": "",
+      "castEn": "Ljoha",
+      "peopleNm": "유리 보리소프",
+      "peopleNmEn": "Yuriy Borisov"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2022-MF03187",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100123",
+      "companyNm": "(주)싸이더스",
+      "companyNmEn": "Sidus Corporation",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20239901",
+      "companyNm": "스튜디오 에이드",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20100123",
+      "companyNm": "(주)싸이더스",
+      "companyNmEn": "Sidus Corporation",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "유호 쿠오스마넨",
+      "peopleNmEn": "Juho Kuosmanen"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "20230082",
+    "movieNm": "6번 칸",
+    "movieNmEn": "Compartment No. 6",
+    "movieNmOg": "Hytti nro 6",
+    "nations": [
+     {
+      "nationNm": "독일"
+     },
+     {
+      "nationNm": "핀란드"
+     },
+     {
+      "nationNm": "러시아"
+     },
+     {
+      "nationNm": "에스토니아"
+     }
+    ],
+    "openDt": "20230308",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2021",
+    "showTm": "107",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
     "typeNm": "장편"
    }
   },
@@ -6394,6 +7068,101 @@
     "typeNm": "장편"
    }
   },
+  "20264608": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "헤일리 스테인펠드",
+      "peopleNmEn": "Hailee Steinfeld"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "라시다 존스",
+      "peopleNmEn": "Rashida Jones"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03238",
+      "watchGradeNm": "전체관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20161801",
+      "companyNm": "월트디즈니컴퍼니코리아 유한책임회사",
+      "companyNmEn": "The Walt Disney Company Korea",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20161801",
+      "companyNm": "월트디즈니컴퍼니코리아 유한책임회사",
+      "companyNmEn": "The Walt Disney Company Korea",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "폰 비라선손",
+      "peopleNmEn": "Fawn Veerasunthorn"
+     },
+     {
+      "peopleNm": "제이슨 핸드",
+      "peopleNmEn": "Jason Hand"
+     },
+     {
+      "peopleNm": "조시 트리니다드",
+      "peopleNmEn": "JOSIE TRINIDAD"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "애니메이션"
+     }
+    ],
+    "movieCd": "20264608",
+    "movieNm": "헥스: 마녀왕국",
+    "movieNmEn": "HEXED",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "미국"
+     }
+    ],
+    "openDt": "20261125",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2026",
+    "showTm": "109",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털 더빙"
+     },
+     {
+      "showTypeGroupNm": "4D",
+      "showTypeNm": "4D 더빙"
+     },
+     {
+      "showTypeGroupNm": "4D",
+      "showTypeNm": "4D"
+     },
+     {
+      "showTypeGroupNm": "DOLBYCINEMA",
+      "showTypeNm": "DOLBYCINEMA"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20264753": {
    "at": "2026-12-22",
    "movie": {
@@ -7455,6 +8224,103 @@
      {
       "showTypeGroupNm": "2D",
       "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20268441": {
+   "at": "2026-12-25",
+   "movie": {
+    "actors": [
+     {
+      "cast": "짱구",
+      "castEn": "",
+      "peopleNm": "박영남",
+      "peopleNmEn": "PARK Yoeng-nam"
+     },
+     {
+      "cast": "엄마",
+      "castEn": "",
+      "peopleNm": "소연",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "아빠",
+      "castEn": "",
+      "peopleNm": "김환진",
+      "peopleNmEn": "KIM Hwan-chin"
+     },
+     {
+      "cast": "짱아",
+      "castEn": "",
+      "peopleNm": "여민정",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "할아버지",
+      "castEn": "",
+      "peopleNm": "김기흥",
+      "peopleNmEn": "KIM Ki-heung"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03215",
+      "watchGradeNm": "전체관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20110854",
+      "companyNm": "(주)씨제이이엔엠",
+      "companyNmEn": "CJ ENM Corp.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20110854",
+      "companyNm": "(주)씨제이이엔엠",
+      "companyNmEn": "CJ ENM Corp.",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "와타나베 마사키",
+      "peopleNmEn": "Watanabe Masaki"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "애니메이션"
+     }
+    ],
+    "movieCd": "20268441",
+    "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+    "movieNmEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
+    "movieNmOg": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "20261203",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2026",
+    "showTm": "100",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털 더빙"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털 가치봄"
      }
     ],
     "staffs": [],
