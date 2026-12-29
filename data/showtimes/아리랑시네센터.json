@@ -3,7 +3,7 @@
  "source": "디트릭스",
  "from": "2026-12-29",
  "to": "2027-01-05",
- "fetched_at": "2026-12-29T09:14+09:00",
+ "fetched_at": "2026-12-29T10:01+09:00",
  "shows": [
   {
    "date": "2026-12-29",
@@ -26,17 +26,6 @@
    "info": "2D",
    "format": "",
    "seats": "127"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "09:30",
-   "end": "12:00",
-   "title": "듄: 파트 3",
-   "dtryx_movie": "030269",
-   "screen": "1관(Laser)",
-   "info": "2D",
-   "format": "",
-   "seats": "172"
   },
   {
    "date": "2026-12-29",
@@ -90,17 +79,6 @@
    "dtryx_movie": "030308",
    "screen": "2관(Laser)",
    "info": "2D(더빙)",
-   "format": "",
-   "seats": "142"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "09:50",
-   "end": "12:44",
-   "title": "유 캔 씨 에브리씽",
-   "dtryx_movie": "030292",
-   "screen": "2관(Laser)",
-   "info": "2D(자막)",
    "format": "",
    "seats": "142"
   },
