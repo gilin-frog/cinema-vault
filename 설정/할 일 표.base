@@ -61,6 +61,8 @@ views:
       - tmdb_id
       - release_kr
     sort:
+      - property: director
+        direction: ASC
       - property: release_kr
         direction: DESC
   - type: table
@@ -83,8 +85,8 @@ views:
     filters:
       and:
         - file.inFolder("theaters")
-        - 'file.ext == "md"'
-        - 'homepage.isEmpty() || booking_url.isEmpty()'
+        - file.ext == "md"
+        - homepage.isEmpty() || booking_url.isEmpty()
     order:
       - file.name
       - homepage
