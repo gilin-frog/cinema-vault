@@ -489,6 +489,19 @@
   "tmdb_keywords": [],
   "year": 2023
  },
+ "tmdb:1086037": {
+  "kobis_genres": [
+   "드라마",
+   "미스터리"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on play or musical"
+  ],
+  "year": 2026
+ },
  "tmdb:10889": {
   "kobis_genres": [
    "드라마"
@@ -4542,6 +4555,31 @@
   ],
   "year": 1969
  },
+ "tmdb:1538497": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Animation",
+   "Adventure",
+   "Fantasy",
+   "Family",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "witch",
+   "magic",
+   "coming of age",
+   "teenage girl",
+   "mother daughter relationship",
+   "wonder",
+   "3d animation",
+   "lighthearted",
+   "magical",
+   "magical realm"
+  ],
+  "year": 2026
+ },
  "tmdb:1553200": {
   "kobis_genres": [
    "애니메이션"
@@ -4774,6 +4812,35 @@
    "korea president",
    "korean army",
    "2024 south korean martial law"
+  ],
+  "year": 2026
+ },
+ "tmdb:1598766": {
+  "kobis_genres": [
+   "애니메이션"
+  ],
+  "tmdb_genres": [
+   "Adventure",
+   "Animation",
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "tmdb_keywords": [
+   "supernatural",
+   "vacation",
+   "based on manga",
+   "summer vacation",
+   "family",
+   "ghost",
+   "seinen",
+   "youkai",
+   "anime",
+   "comedy",
+   "adventure",
+   "rural japan",
+   "akita, japan",
+   "family teamwork"
   ],
   "year": 2026
  },
@@ -5255,6 +5322,32 @@
    "romantic"
   ],
   "year": 1984
+ },
+ "tmdb:198277": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Music",
+   "Romance",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "new york city",
+   "cheating",
+   "divorcee",
+   "music recording",
+   "singer-songwriter",
+   "street musician",
+   "city life",
+   "recording session",
+   "street singer",
+   "inspirational",
+   "cheating wife",
+   "cheating boyfriend"
+  ],
+  "year": 2014
  },
  "tmdb:199315": {
   "kobis_genres": [],
@@ -5765,6 +5858,44 @@
   "tmdb_keywords": [],
   "year": 2015
  },
+ "tmdb:370755": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "husband wife relationship",
+   "new jersey",
+   "poetry",
+   "routine",
+   "eavesdropping",
+   "beer",
+   "notebook",
+   "bus driver",
+   "hobby",
+   "twins",
+   "dog",
+   "drink",
+   "veteran",
+   "aspiration",
+   "ex-boyfriend ex-girlfriend relationship",
+   "cupcake",
+   "female artist",
+   "baking",
+   "meditative",
+   "calm",
+   "repetition",
+   "bulldog",
+   "aspiring artist",
+   "poem writing",
+   "fame-seeking",
+   "loving",
+   "mundanity"
+  ],
+  "year": 2016
+ },
  "tmdb:37943": {
   "kobis_genres": [
    "드라마"
@@ -6018,6 +6149,31 @@
    "buddhist monk"
   ],
   "year": 1974
+ },
+ "tmdb:437586": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "tmdb_keywords": [
+   "california",
+   "skateboarding",
+   "dysfunctional family",
+   "coming of age",
+   "los angeles, california",
+   "misogyny",
+   "fitting in",
+   "1990s",
+   "skate punk",
+   "gay theme",
+   "teenager",
+   "teen smoking",
+   "wayward teens"
+  ],
+  "year": 2018
  },
  "tmdb:440298": {
   "kobis_genres": [],
@@ -6280,6 +6436,39 @@
   ],
   "year": 2003
  },
+ "tmdb:513434": {
+  "kobis_genres": [
+   "공포(호러)",
+   "코미디"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Horror",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "cinema on cinema",
+   "film in film",
+   "zombie",
+   "filmmaking",
+   "making of",
+   "found footage",
+   "live stream",
+   "repurposed footage",
+   "zom-com"
+  ],
+  "year": 2017
+ },
+ "tmdb:517731": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [],
+  "year": 2018
+ },
  "tmdb:519141": {
   "kobis_genres": [
    "드라마"
@@ -6342,6 +6531,27 @@
   ],
   "year": 2017
  },
+ "tmdb:55847": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "paris, france",
+   "based on novel or book",
+   "suicide attempt",
+   "artist",
+   "painter",
+   "idealism",
+   "love",
+   "loneliness"
+  ],
+  "year": 1972
+ },
  "tmdb:5723": {
   "kobis_genres": [
    "드라마"
@@ -6397,6 +6607,29 @@
    "girls' love (gl)"
   ],
   "year": 2019
+ },
+ "tmdb:588182": {
+  "kobis_genres": [
+   "드라마",
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "language barrier",
+   "snowstorm",
+   "cultural difference",
+   "opposites attract",
+   "road movie",
+   "unlikely friendship",
+   "1990s",
+   "mine worker",
+   "post soviet union",
+   "train station"
+  ],
+  "year": 2021
  },
  "tmdb:5967": {
   "kobis_genres": [
@@ -7528,6 +7761,29 @@
    "genetic mutation"
   ],
   "year": 2026
+ },
+ "tmdb:972435": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "loss of loved one",
+   "female friendship",
+   "school trip",
+   "high school student",
+   "lgbt teen",
+   "field trip",
+   "high school girl",
+   "sewol",
+   "2010s",
+   "lesbian",
+   "girls' love (gl)",
+   "friends to lovers",
+   "teenager"
+  ],
+  "year": 2023
  },
  "tmdb:975324": {
   "kobis_genres": [
