@@ -1,98 +1,10 @@
 {
  "theater": "아트나인",
  "source": "디트릭스",
- "from": "2026-12-29",
- "to": "2027-01-05",
- "fetched_at": "2026-12-29T10:01+09:00",
+ "from": "2026-12-30",
+ "to": "2027-01-06",
+ "fetched_at": "2026-12-30T10:01+09:00",
  "shows": [
-  {
-   "date": "2026-12-29",
-   "start": "16:00",
-   "end": "18:59",
-   "title": "드라이브 마이 카",
-   "dtryx_movie": "019181",
-   "screen": "0관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "92"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "14:20",
-   "end": "15:21",
-   "title": "밤을 기다리는 사람들",
-   "dtryx_movie": "030291",
-   "screen": "9관",
-   "info": "2D",
-   "format": "",
-   "seats": "58"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "13:30",
-   "end": "15:39",
-   "title": "베를린 천사의 시",
-   "dtryx_movie": "019280",
-   "screen": "0관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "92"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "10:10",
-   "end": "13:04",
-   "title": "유 캔 씨 에브리씽",
-   "dtryx_movie": "030292",
-   "screen": "0관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "92"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "15:40",
-   "end": "18:34",
-   "title": "유 캔 씨 에브리씽",
-   "dtryx_movie": "030292",
-   "screen": "9관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "58"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "21:20",
-   "end": "22:42",
-   "title": "파더랜드",
-   "dtryx_movie": "030154",
-   "screen": "9관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "58"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "12:20",
-   "end": "14:00",
-   "title": "호루몽",
-   "dtryx_movie": "026930",
-   "screen": "9관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "58"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "19:20",
-   "end": "21:23",
-   "title": "흐르는 여정",
-   "dtryx_movie": "028235",
-   "screen": "0관",
-   "info": "2D-#GV",
-   "format": "#GV",
-   "seats": "92"
-  },
   {
    "date": "2026-12-30",
    "start": "16:10",
@@ -183,32 +95,10 @@
   },
   {
    "date": "2026-12-30",
-   "start": "09:40",
-   "end": "11:02",
-   "title": "파더랜드",
-   "dtryx_movie": "030154",
-   "screen": "0관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "92"
-  },
-  {
-   "date": "2026-12-30",
    "start": "16:30",
    "end": "17:52",
    "title": "파더랜드",
    "dtryx_movie": "030154",
-   "screen": "9관",
-   "info": "2D(자막)",
-   "format": "",
-   "seats": "58"
-  },
-  {
-   "date": "2026-12-30",
-   "start": "09:40",
-   "end": "11:28",
-   "title": "행잉록에서의 소풍: 디렉터스 컷",
-   "dtryx_movie": "030198",
    "screen": "9관",
    "info": "2D(자막)",
    "format": "",
@@ -730,6 +620,17 @@
    "info": "2D(자막)",
    "format": "",
    "seats": "58"
+  },
+  {
+   "date": "2027-01-06",
+   "start": "19:30",
+   "end": "21:19",
+   "title": "랜드 앤 프리덤",
+   "dtryx_movie": "030270",
+   "screen": "0관",
+   "info": "2D-#GV(자막)",
+   "format": "#GV",
+   "seats": "92"
   }
  ]
 }
