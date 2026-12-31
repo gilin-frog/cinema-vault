@@ -132,6 +132,10 @@ def main(vault, fetch=get_json, today=None):
     films_dir = Path(vault) / "films"
     today = today or dt.datetime.now(KST).date()
     codes, titles = known_codes(films_dir), known_titles(films_dir)
+    from vaultlib import load_made, save_made
+    made_before = load_made(vault)
+    codes |= made_before["codes"]   # 예전에 만들었다가 주인이 지운 초안은 다시 만들지 않는다
+    titles |= made_before["titles"]
     made = []
     for m in upcoming(key, today, fetch):
         code, title = m.get("movieCd", ""), (m.get("movieNm") or "").strip()
@@ -146,7 +150,10 @@ def main(vault, fetch=get_json, today=None):
                                     date=f"{od[:4]}-{od[4:6]}-{od[6:8]}", code=code), encoding="utf-8")
         codes.add(code)
         titles.add(norm(title))
+        made_before["codes"].add(code)
+        made_before["titles"].add(norm(title))
         made.append(f"{od[:4]}-{od[4:6]}-{od[6:8]} {title}")
+    save_made(vault, made_before)
     for line in sorted(made):
         print(f"draft: {line}")
     print(f"upcoming drafts {len(made)}")
