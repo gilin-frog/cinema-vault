@@ -6,7 +6,7 @@ area: "상암"
 address: "서울 마포구 월드컵북로 400 한국영상자료원"
 lat:
 lng:
-booking_url: "https://www.koreafilm.or.kr/cinematheque/calendar/screenings"
+booking_url: "https://koreafilm.or.kr/cinematheque/schedule"
 booking_platform: "자체"
 instagram:
 homepage: "https://www.koreafilm.or.kr/cinematheque"
