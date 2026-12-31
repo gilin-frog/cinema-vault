@@ -67,7 +67,7 @@ def load_made(vault):
         d = json.loads(p.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         d = {}
-    return {"titles": set(d.get("titles", [])), "codes": set(d.get("codes", [])),
+    return {"titles": set(d.get("titles", [])), "codes": set(d.get("codes", [])), "urls": set(d.get("urls", [])),
             "programs": {k: set(v) for k, v in (d.get("programs") or {}).items()}}
 
 
@@ -76,6 +76,6 @@ def save_made(vault, made):
     from pathlib import Path
     p = Path(vault) / "data" / "auto_made.json"
     p.parent.mkdir(parents=True, exist_ok=True)
-    out = {"titles": sorted(made["titles"]), "codes": sorted(made["codes"]),
+    out = {"titles": sorted(made["titles"]), "codes": sorted(made["codes"]), "urls": sorted(made.get("urls", [])),
            "programs": {k: sorted(v) for k, v in sorted(made["programs"].items())}}
     p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

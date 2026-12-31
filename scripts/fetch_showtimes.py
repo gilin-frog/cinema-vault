@@ -1,6 +1,7 @@
 """상영시간표 수집기 (사용자 PC에서 하루 한 번 실행).
 
 지원하는 예매처: 디트릭스, 무비이(moviee.co.kr). 타이니티켓은 아직 자동 수집 안 됨.
+극장 기획전 페이지(programs_url): 아트하우스 모모 → data/showtimes/_programs.json
 theaters/ 노트 중 booking_platform이 "디트릭스"(booking_url에 CinemaCd) 또는
 "무비이"(booking_url에 thsynid)인 극장의
 오늘부터 7일 뒤까지 상영시간표를 받아 data/showtimes/<극장이름>.json 으로 저장한다.
@@ -139,6 +140,65 @@ def fetch_day(t, day):
     return rows, ("Showseqlist" in data)
 
 
+# ---- 극장 기획전 목록 페이지 (programs_url) ----
+# 지금은 아트하우스 모모(그누보드 게시판)만. robots.txt가 이 페이지를 허용한다.
+# 결과는 data/showtimes/_programs.json 에 남기고, 매일 새벽 작업이 기획전 초안으로 만든다.
+def program_pages():
+    for path in sorted((VAULT / "theaters").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        url = front_value(text, "programs_url")
+        if url and "arthousemomo.co.kr/special-program" in url:
+            yield {"name": front_value(text, "name") or path.stem, "url": url, "kind": "momo"}
+
+
+def _ymd(y, m, d):
+    try:
+        return dt.date(int(y), int(m), int(d))
+    except ValueError:
+        return None
+
+
+def parse_momo_dates(title, excerpt):
+    """제목 '2027년 1월 9일(토) ~ 1월 30일(토)' 또는 소개 '2026.12.2 - 2027.1.10' 에서 시작·끝 날짜."""
+    m = re.search(r"(\d{4})\.(\d{1,2})\.(\d{1,2})\s*[-~]\s*(?:(\d{4})\.)?(\d{1,2})\.(\d{1,2})", excerpt)
+    if m:
+        y1, m1, d1, y2, m2, d2 = m.groups()
+    else:
+        m = re.search(r"(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일[^~\-]*[~\-]\s*(?:(\d{4})년\s*)?(\d{1,2})월\s*(\d{1,2})일", title)
+        if not m:
+            return None, None
+        y1, m1, d1, y2, m2, d2 = m.groups()
+    start = _ymd(y1, m1, d1)
+    if not start:
+        return None, None
+    y2 = int(y2) if y2 else (start.year + 1 if int(m2) < start.month else start.year)
+    return start, _ymd(y2, m2, d2)
+
+
+def fetch_momo(page, today):
+    import html as _html
+    req = urllib.request.Request(page["url"], headers={"User-Agent": UA["User-Agent"]})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        body = r.read().decode("utf-8", "replace")
+    return parse_momo(body, page["name"], today)
+
+
+def parse_momo(body, theater, today):
+    import html as _html
+    items = []
+    blocks = re.findall(r'class="momo-board-list__title">\s*<a href="([^"]+)">\s*(.*?)\s*</a>.*?class="momo-board-list__excerpt"><a[^>]*>(.*?)</a>', body, re.S)
+    for url, title, excerpt in blocks:
+        title = _html.unescape(re.sub(r"\s+", " ", title)).strip()
+        excerpt = _html.unescape(re.sub(r"</?[a-zA-Z][^>]*>", "", excerpt)).replace("\u200b", "").strip()
+        start, end = parse_momo_dates(title, excerpt)
+        if not start or not end or end < today:
+            continue
+        name = re.match(r"\[(.+?)\]", title)
+        items.append({"theater": theater, "title": name.group(1) if name else title, "start": start.isoformat(),
+                      "end": end.isoformat(), "url": url, "excerpt": excerpt[:300]})
+    return items
+
+
 def main():
     today = dt.datetime.now(KST).date()
     days = [(today + dt.timedelta(days=i)).isoformat() for i in range(DAYS)]
@@ -181,6 +241,16 @@ def main():
         note = f" (응답 형식 다름 {empty_shape}일)" if empty_shape else ""
         note += f" (오류 {len(errors)}일)" if errors else ""
         log.append(f"OK   {t['name']}: {len(shows)}회차{note}")
+    programs = []
+    for page in program_pages():
+        try:
+            got = fetch_momo(page, today)
+            programs += got
+            log.append(f"OK   {page['name']} 기획전 페이지: 진행 중·예정 {len(got)}개")
+        except Exception as e:
+            log.append(f"FAIL {page['name']} 기획전 페이지: {e}")
+    (OUT / "_programs.json").write_text(json.dumps({"fetched_at": dt.datetime.now(KST).isoformat(timespec="minutes"),
+                                                    "items": programs}, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "_last_run.txt").write_text("\n".join(log), encoding="utf-8")
     # Obsidian 「할 일」 노트에서 보이도록 같은 내용을 노트로도 남긴다
     (OUT / "수집 상태.md").write_text("\n".join(["# 상영시간표 수집 상태", "", "PC 수집기가 마지막으로 돈 결과입니다. 실행 날짜가 오늘이 아니면 작업 스케줄러를 확인하세요.", ""] +
