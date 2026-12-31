@@ -10,6 +10,7 @@ booking_url: "https://koreafilm.or.kr/cinematheque/schedule"
 booking_platform: "자체"
 instagram:
 homepage: "https://www.koreafilm.or.kr/cinematheque"
+programs_url: "https://koreafilm.or.kr/cinematheque/programs"
 screens:
 stamp:
 tags:
