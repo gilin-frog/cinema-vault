@@ -1,6 +1,6 @@
 """상영시간표 수집기 (사용자 PC에서 하루 한 번 실행).
 
-지원하는 예매처: 디트릭스, 무비이(moviee.co.kr). 타이니티켓은 아직 자동 수집 안 됨.
+지원하는 예매처: 디트릭스, 무비이(moviee.co.kr), 타이니티켓(Playwright 설치 필요).
 극장 기획전 페이지(programs_url): 아트하우스 모모 → data/showtimes/_programs.json
 theaters/ 노트 중 booking_platform이 "디트릭스"(booking_url에 CinemaCd) 또는
 "무비이"(booking_url에 thsynid)인 극장의
@@ -63,11 +63,76 @@ def moviee_theaters():
         yield {"name": front_value(text, "name") or path.stem, "thsynid": q["thsynid"], "url": url}
 
 
-def unsupported_theaters():
+def tiny_theaters():
     for path in sorted((VAULT / "theaters").glob("*.md")):
         text = path.read_text(encoding="utf-8")
-        if front_value(text, "booking_platform") == "타이니티켓":
-            yield front_value(text, "name") or path.stem
+        url = front_value(text, "booking_url")
+        if front_value(text, "booking_platform") == "타이니티켓" and "tinyticket.net/event-manager/" in url:
+            yield {"name": front_value(text, "name") or path.stem, "url": url}
+
+
+# ---- 타이니티켓 ----
+# 예매 페이지는 브라우저에서 내용을 그린다. 내부 API는 쓰지 않고, 화면 없는 브라우저(Playwright)로
+# 공개 예매 페이지를 열어 사람이 보는 글자를 그대로 읽는다. robots.txt가 이 페이지를 허용한다.
+def tiny_page_text(urls):
+    from playwright.sync_api import sync_playwright
+    out = {}
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page(user_agent=UA["User-Agent"], locale="ko-KR")
+        for url in urls:
+            try:
+                page.goto(url, wait_until="networkidle", timeout=60000)
+                page.wait_for_selector("text=/schedule \\d{2}:\\d{2}/", timeout=30000)
+                out[url] = page.inner_text("body")
+            except Exception as e:
+                out[url] = e
+            time.sleep(2)
+        browser.close()
+    return out
+
+
+def parse_tiny(text, today, days):
+    """날짜 줄(12/31 목요일) 아래로 [등급] / radio_button_checked제목 / schedule 시작-끝 / (잔여a/b) / 상영관."""
+    lines = [ln.strip() for ln in text.splitlines()]
+    rows, day = [], None
+    for i, ln in enumerate(lines):
+        m = re.fullmatch(r"(\d{2})/(\d{2}) .요일", ln)
+        if m:
+            mo, d = int(m.group(1)), int(m.group(2))
+            year = today.year + (1 if mo < today.month else 0)
+            try:
+                day = dt.date(year, mo, d).isoformat()
+            except ValueError:
+                day = None
+            continue
+        if not day or not ln.startswith("radio_button_checked"):
+            continue
+        sched = re.fullmatch(r"schedule (\d{2}:\d{2})-(\d{2}:\d{2})", lines[i + 1] if i + 1 < len(lines) else "")
+        if not sched or day not in days:
+            continue
+        raw = ln[len("radio_button_checked"):].strip()
+        seats = re.fullmatch(r"\(잔여\d+/(\d+)\)", lines[i + 2] if i + 2 < len(lines) else "")
+        screen = lines[i + 3] if seats and i + 3 < len(lines) else ""
+        info = []
+        pre = re.match(r"\[([^\]]+)\]\s*", raw)
+        if pre:
+            info.append(pre.group(1))
+            raw = raw[pre.end():]
+        if " + " in raw:
+            raw, extra = raw.split(" + ", 1)
+            info.append(extra.strip())
+        fmt = re.search(r"\s*\((35mm|16mm|70mm|4K|디지털)\)\s*$", raw)
+        if fmt:
+            raw = raw[:fmt.start()]
+        if screen.endswith("_조조"):
+            screen = screen[:-3]
+            info.append("조조")
+        rows.append({"date": day, "start": sched.group(1), "end": sched.group(2), "title": raw.strip(),
+                     "screen": screen, "info": ", ".join(info), "format": fmt.group(1) if fmt else "",
+                     "seats": int(seats.group(1)) if seats else None})
+    rows.sort(key=lambda x: (x["date"], x["start"]))
+    return rows
 
 
 MOVIEE = "https://moviee.co.kr"
@@ -220,8 +285,28 @@ def main():
                "fetched_at": dt.datetime.now(KST).isoformat(timespec="minutes"), "shows": shows}
         (OUT / f"{t['name']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
         log.append(f"OK   {t['name']}: {len(shows)}회차" + (f" (오류 {len(errors)}일)" if errors else ""))
-    for name in unsupported_theaters():
-        log.append(f"SKIP {name}: 타이니티켓은 아직 자동 수집 안 됨")
+    tiny = list(tiny_theaters())
+    if tiny:
+        try:
+            texts = tiny_page_text([t["url"] for t in tiny])
+        except ImportError:
+            texts = None
+            for t in tiny:
+                log.append(f"SKIP {t['name']}: 타이니티켓 수집에 Playwright 설치가 필요함")
+        except Exception as e:
+            texts = None
+            for t in tiny:
+                log.append(f"FAIL {t['name']}: 브라우저 실행 실패 {e}")
+        for t in tiny if texts else []:
+            got = texts.get(t["url"])
+            if isinstance(got, Exception) or got is None:
+                log.append(f"FAIL {t['name']}: {got}")
+                continue
+            shows = parse_tiny(got, today, days)
+            doc = {"theater": t["name"], "source": "타이니티켓", "from": days[0], "to": days[-1],
+                   "fetched_at": dt.datetime.now(KST).isoformat(timespec="minutes"), "shows": shows}
+            (OUT / f"{t['name']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+            log.append(f"OK   {t['name']}: {len(shows)}회차")
     for t in theaters:
         shows, errors, empty_shape = [], [], 0
         for day in days:
