@@ -5,7 +5,7 @@
 
 1. RSS: `설정/리뷰 사이트.md` 표의 사이트들이 새로 올린 글. 제목이 영화 제목과 맞으면 후보.
    표의 RSS 칸이 비어 있으면 사이트 첫 화면에서 RSS 주소를 찾아 본다.
-3. 네이버 검색 API (웹문서·뉴스): 한국어 제목 + "리뷰"로 찾고, 표에 있는 사이트 주소만 남긴다.
+3. 네이버 검색 API (NAVER API HUB, 웹문서·뉴스): 한국어 제목 + "리뷰"로 찾고, 표에 있는 사이트 주소만 남긴다.
    NAVER_CLIENT_ID, NAVER_CLIENT_SECRET 이 없으면 건너뛴다. 영화마다 NAVER_RECHECK_DAYS 동안 다시 찾지 않는다.
 2. 위키백과: TMDB 번호로 위키데이터에서 영화 문서를 찾고, 영어·한국어 위키백과 문서의
    바깥 링크 중 표에 있는 사이트 링크만 후보로 남긴다. (공식 API만 쓴다)
@@ -265,9 +265,10 @@ def from_wiki(films, sites, seen, state, today):
 
 # ---- 3. 네이버 검색 ----
 def naver_search(kind, query, cid, secret):
-    url = f"https://openapi.naver.com/v1/search/{kind}.json?" + urllib.parse.urlencode(
-        {"query": query, "display": 30, "sort": "sim"})
-    req = urllib.request.Request(url, headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret,
+    # 2026년 7월부터 새 검색 키는 네이버 클라우드의 NAVER API HUB에서만 발급된다
+    url = f"https://naverapihub.apigw.ntruss.com/search/v1/{kind}?" + urllib.parse.urlencode(
+        {"query": query, "display": 30})
+    req = urllib.request.Request(url, headers={"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret,
                                                "User-Agent": UA})
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read()).get("items", [])
