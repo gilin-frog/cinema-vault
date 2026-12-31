@@ -66,6 +66,216 @@
     "typeNm": "장편"
    }
   },
+  "19910234": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "페파",
+      "castEn": "",
+      "peopleNm": "카르멘 마우라",
+      "peopleNmEn": "Carmen Maura"
+     },
+     {
+      "cast": "카를로스",
+      "castEn": "",
+      "peopleNm": "안토니오 반데라스",
+      "peopleNmEn": "Antonio Banderas"
+     },
+     {
+      "cast": "루시아",
+      "castEn": "",
+      "peopleNm": "줄리에타 세라노",
+      "peopleNmEn": "Julieta Serrano"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "89-125",
+      "watchGradeNm": "고등학생이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20217646",
+      "companyNm": "해피송",
+      "companyNmEn": "Happy Song",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20217646",
+      "companyNm": "해피송",
+      "companyNmEn": "Happy Song",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "페드로 알모도바르",
+      "peopleNmEn": "Pedro Almodovar"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "코미디"
+     },
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "19910234",
+    "movieNm": "신경쇠약 직전의 여자",
+    "movieNmEn": "Women On The Verge Of A Nervous Breakdown",
+    "movieNmOg": "Mujeres Al Borde De Un Ataque De Nervios",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "19910622",
+    "prdtStatNm": "개봉",
+    "prdtYear": "1988",
+    "showTm": "89",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "19970064": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "하비에르 바르뎀",
+      "peopleNmEn": "Javier Bardem"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "프란체스카 네리",
+      "peopleNmEn": "Francesca Neri"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "99-F122",
+      "watchGradeNm": "18세관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20102590",
+      "companyNm": "씨비 2000",
+      "companyNmEn": "CiBy 2000",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20103261",
+      "companyNm": "엘 데세오 S.A.",
+      "companyNmEn": "El Deseo S.A.",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20103701",
+      "companyNm": "프랑스3시네마",
+      "companyNmEn": "France 3 Cinema",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20217646",
+      "companyNm": "해피송",
+      "companyNmEn": "Happy Song",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20217646",
+      "companyNm": "해피송",
+      "companyNmEn": "Happy Song",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20103809",
+      "companyNm": "(주)미로비젼",
+      "companyNmEn": "Mirovision Inc. ",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "페드로 알모도바르",
+      "peopleNmEn": "Pedro Almodovar"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "19970064",
+    "movieNm": "라이브 플래쉬",
+    "movieNmEn": "Live Flesh",
+    "movieNmOg": "Live Flesh",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "19991009",
+    "prdtStatNm": "개봉",
+    "prdtYear": "1998",
+    "showTm": "90",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20050096": {
    "at": "2026-12-31",
    "movie": {
@@ -121,6 +331,94 @@
     "prdtStatNm": "개봉",
     "prdtYear": "1991",
     "showTm": "94",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20078751": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "미로슬라브 크로보트",
+      "peopleNmEn": "Miroslav Krobot"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "틸다 스윈튼",
+      "peopleNmEn": "Tilda Swinton"
+     }
+    ],
+    "audits": [],
+    "companys": [
+     {
+      "companyCd": "20203281",
+      "companyNm": "(주)에이유앤씨",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20203281",
+      "companyNm": "(주)에이유앤씨",
+      "companyNmEn": "",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20061718",
+      "companyNm": "찬란",
+      "companyNmEn": "Challan Film",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20111472",
+      "companyNm": "(주)51k",
+      "companyNmEn": "",
+      "companyPartNm": "공동제공"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "벨라 타르",
+      "peopleNmEn": "Bela Tarr"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20078751",
+    "movieNm": "런던에서 온 사나이",
+    "movieNmEn": "The Man from London",
+    "movieNmOg": "A londoni férfi",
+    "nations": [
+     {
+      "nationNm": "프랑스"
+     },
+     {
+      "nationNm": "독일"
+     },
+     {
+      "nationNm": "헝가리"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "2007",
+    "showTm": "139",
     "showTypes": [
      {
       "showTypeGroupNm": "필름",
@@ -317,6 +615,192 @@
     "prdtStatNm": "기타",
     "prdtYear": "1961",
     "showTm": "94",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20090588": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "페넬로페 크루즈",
+      "peopleNmEn": "Penelope Cruz"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "알레조 사우라스",
+      "peopleNmEn": "Alejo Sauras"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "안젤라 몰리나",
+      "peopleNmEn": "Angela Molina"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2009-F347",
+      "watchGradeNm": "청소년관람불가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20217646",
+      "companyNm": "해피송",
+      "companyNmEn": "Happy Song",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20100603",
+      "companyNm": "유니버설픽쳐스인터내셔널 코리아(유)",
+      "companyNmEn": "Universal Pictures International Korea",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20217646",
+      "companyNm": "해피송",
+      "companyNmEn": "Happy Song",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20100603",
+      "companyNm": "유니버설픽쳐스인터내셔널 코리아(유)",
+      "companyNmEn": "Universal Pictures International Korea",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20154928",
+      "companyNm": "스튜디오 초이스 주식회사",
+      "companyNmEn": "Studio CHOICE",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "페드로 알모도바르",
+      "peopleNmEn": "Pedro Almodovar"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "스릴러"
+     },
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "20090588",
+    "movieNm": "브로큰 임브레이스",
+    "movieNmEn": "Broken Hugs",
+    "movieNmOg": "Los Abrazos Rotos",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "20091119",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2009",
+    "showTm": "120",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20113795": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "아나 토렌트",
+      "peopleNmEn": "Ana Torrent"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이사벨 텔레리아",
+      "peopleNmEn": "Isabel Telleria"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2025-MF00054",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "빅토르 에리세",
+      "peopleNmEn": "Victor Erice"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20113795",
+    "movieNm": "벌집의 정령",
+    "movieNmEn": "The Spirit Of The Beehive",
+    "movieNmOg": "El Espiritu de la Colmena",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "20250129",
+    "prdtStatNm": "개봉",
+    "prdtYear": "1973",
+    "showTm": "98",
     "showTypes": [
      {
       "showTypeGroupNm": "필름",
@@ -1634,6 +2118,61 @@
     "typeNm": "장편"
    }
   },
+  "20211527": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [
+     {
+      "auditNo": "2021-MF03038",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "배급사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "호나스 트루에바",
+      "peopleNmEn": "Jonas Trueba"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "20211527",
+    "movieNm": "어거스트 버진",
+    "movieNmEn": "The August Virgin",
+    "movieNmOg": "La virgen de agosto",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "20220324",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2020",
+    "showTm": "129",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20212425": {
    "at": "2026-12-30",
    "movie": {
@@ -2633,6 +3172,104 @@
     "typeNm": "장편"
    }
   },
+  "20235535": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "호나스 트루에바",
+      "peopleNmEn": "Jonas Trueba"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20235535",
+    "movieNm": "와서 직접 봐봐",
+    "movieNmEn": "You Have to Come and See It",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "2022",
+    "showTm": "65",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20235557": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [
+     {
+      "auditNo": "2024-MF02606",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "빅토르 에리세",
+      "peopleNmEn": "Victor Erice"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20235557",
+    "movieNm": "클로즈 유어 아이즈",
+    "movieNmEn": "Close Your Eyes",
+    "movieNmOg": "Cerrar los ojos",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "20241106",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2023",
+    "showTm": "169",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20241642": {
    "at": "2026-12-30",
    "movie": {
@@ -3377,6 +4014,64 @@
     "prdtStatNm": "개봉예정",
     "prdtYear": "2024",
     "showTm": "110",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20246191": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [
+     {
+      "auditNo": "2025-MF00688 ",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20168613",
+      "companyNm": "엠엔엠인터내셔널(주)",
+      "companyNmEn": "M&M International Inc.",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "호나스 트루에바",
+      "peopleNmEn": "Jonas Trueba"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20246191",
+    "movieNm": "이제 다시 시작하려고 해",
+    "movieNmEn": "The other way around",
+    "movieNmOg": "Volveréis",
+    "nations": [
+     {
+      "nationNm": "스페인"
+     }
+    ],
+    "openDt": "20250423",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2024",
+    "showTm": "114",
     "showTypes": [
      {
       "showTypeGroupNm": "2D",
