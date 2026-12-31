@@ -1,6 +1,6 @@
 """KOBIS 개봉예정작으로 영화 노트 '초안'을 자동으로 만든다.
 
-- 오늘부터 WEEKS주 안에 개봉하는 장편만. 성인물(에로)·단편은 뺀다.
+- 오늘부터 두 달 뒤 달의 말일까지 개봉하는 장편만 (예: 12월 31일이면 2월 말까지). 성인물(에로)·단편은 뺀다.
 - 만든 노트는 approved: false (초안) → 사이트에 나가지 않는다. 올릴 영화만 approved: true 로 바꾸면 된다.
 - 이미 있는 노트(같은 KOBIS 코드나 같은 제목)는 건드리지 않는다.
 - 감독·출연·포스터 등 나머지는 다음 단계(enrich_films.py)가 채운다.
@@ -22,7 +22,8 @@ from apis import get_json as api_get_json  # noqa: E402
 import yaml  # noqa: E402
 
 KOBIS_LIST_URL = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieList.json"
-WEEKS = 8
+MONTHS_AHEAD = 2   # 두 달 뒤 달의 말일까지
+MAX_PAGES = 30     # 연도마다 최대 쪽 수 (한 쪽 100편, KOBIS 하루 호출 한도 안)
 SKIP_GENRE = re.compile(r"성인물")
 KST = dt.timezone(dt.timedelta(hours=9))
 
@@ -31,12 +32,28 @@ def get_json(params):
     return api_get_json(KOBIS_LIST_URL, params, timeout=30)
 
 
+def window_end(today):
+    """두 달 뒤 달의 말일."""
+    y, m = today.year, today.month + MONTHS_AHEAD
+    y, m = y + (m - 1) // 12, (m - 1) % 12 + 1
+    nxt = dt.date(y + (m == 12), m % 12 + 1, 1)
+    return nxt - dt.timedelta(days=1)
+
+
 def upcoming(key, today, fetch=get_json):
-    """개봉예정 + 기간 안 + 장편 + 성인물 아님."""
-    end = today + dt.timedelta(weeks=WEEKS)
+    """개봉예정 + 기간 안 + 장편 + 성인물 아님.
+    연도를 나눠서 묻는다: 두 해를 한꺼번에 물으면 결과가 너무 많아 뒤쪽(내년 개봉작)이 잘렸다."""
+    end = window_end(today)
+    out, seen = [], set()
+    for year in range(end.year, today.year - 1, -1):
+        out += upcoming_year(key, year, today, end, fetch, seen)
+    return out
+
+
+def upcoming_year(key, year, today, end, fetch, seen):
     out, page = [], 1
-    while page <= 30:
-        res = fetch({"key": key, "openStartDt": today.year, "openEndDt": end.year,
+    while page <= MAX_PAGES:
+        res = fetch({"key": key, "openStartDt": year, "openEndDt": year,
                      "itemPerPage": 100, "curPage": page})
         rows = res.get("movieList", [])
         for m in rows:
@@ -50,11 +67,15 @@ def upcoming(key, today, fetch=get_json):
                 continue
             if (m.get("typeNm") or "") not in ("장편", ""):
                 continue
+            if m.get("movieCd") in seen:
+                continue
+            seen.add(m.get("movieCd"))
             out.append(m)
         total = int(res.get("totCnt") or 0)
         if page * 100 >= total or not rows:
             break
         page += 1
+    print(f"  KOBIS {year}년: 전체 {total}편 중 {min(page, MAX_PAGES)}쪽 확인, 기간 안 개봉예정 {len(out)}편")
     return out
 
 
