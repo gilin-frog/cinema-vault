@@ -3452,6 +3452,108 @@
     "typeNm": "장편"
    }
   },
+  "20246331": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이영진",
+      "peopleNmEn": "RIE Young-zin"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "강진아",
+      "peopleNmEn": "KANG Jin-a"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "전채은",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "김레이",
+      "peopleNmEn": "Kim Rei"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03580",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20253361",
+      "companyNm": "시네마랩",
+      "companyNmEn": "Cinema Lab",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20123217",
+      "companyNm": "(주)시네마달",
+      "companyNmEn": "Cinema DAL",
+      "companyPartNm": "배급사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "김지현",
+      "peopleNmEn": "KIM Jee-hyun"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     },
+     {
+      "genreNm": "코미디"
+     }
+    ],
+    "movieCd": "20246331",
+    "movieNm": "이상 가족",
+    "movieNmEn": "Ideal and Weird Family",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "한국"
+     }
+    ],
+    "openDt": "20270120",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "101",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [
+     {
+      "peopleNm": "김지현",
+      "peopleNmEn": "KIM Jee-hyun",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "김지현",
+      "peopleNmEn": "KIM Jee-hyun",
+      "staffRoleNm": "시나리오(각본)"
+     },
+     {
+      "peopleNm": "전재희",
+      "peopleNmEn": "",
+      "staffRoleNm": "캐스팅디렉터"
+     }
+    ],
+    "typeNm": "장편"
+   }
+  },
   "20248218": {
    "at": "2026-12-30",
    "movie": {
@@ -7269,6 +7371,198 @@
     "typeNm": "장편"
    }
   },
+  "20263641": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "항나",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "아라타",
+      "peopleNmEn": "Arata"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이치카와 미와코",
+      "peopleNmEn": "Miwako Ichikawa"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "카사마츠 쇼",
+      "peopleNmEn": "Kasamatsu Sho"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03573",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20111582",
+      "companyNm": "(주)엣나인필름",
+      "companyNmEn": "Atnine Film Co., Ltd.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20267603",
+      "companyNm": "(주)케이투픽처스코리아",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20111582",
+      "companyNm": "(주)엣나인필름",
+      "companyNmEn": "Atnine Film Co., Ltd.",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20267603",
+      "companyNm": "(주)케이투픽처스코리아",
+      "companyNmEn": "",
+      "companyPartNm": "제공"
+     },
+     {
+      "companyCd": "20111582",
+      "companyNm": "(주)엣나인필름",
+      "companyNmEn": "Atnine Film Co., Ltd.",
+      "companyPartNm": "공동제공"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "손명아",
+      "peopleNmEn": ""
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20263641",
+    "movieNm": "트로피",
+    "movieNmEn": "Trophy",
+    "movieNmOg": "トロフィー",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "20270120",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "102",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [
+     {
+      "peopleNm": "손명아",
+      "peopleNmEn": "",
+      "staffRoleNm": "시나리오(각본)"
+     },
+     {
+      "peopleNm": "유다은",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이소흔",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "정하영",
+      "peopleNmEn": "JEONG HA YOUNG",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "박혜진",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "윤소정",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "정상진",
+      "peopleNmEn": "JUNG Sang-jin",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "이동형",
+      "peopleNmEn": "",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "최지웅",
+      "peopleNmEn": "CHOI Jee-woong",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "박동우",
+      "peopleNmEn": "Park Dong-u",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "권태영",
+      "peopleNmEn": "KWON Tae-yeong",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "김민선",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김혜림",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "주희",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김연이",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "오혜정",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "김지운",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "박선희",
+      "peopleNmEn": "PARK Seon-hee",
+      "staffRoleNm": "온라인마케팅"
+     }
+    ],
+    "typeNm": "장편"
+   }
+  },
   "20264148": {
    "at": "2026-12-30",
    "movie": {
@@ -9141,6 +9435,64 @@
     "typeNm": "장편"
    }
   },
+  "20268701": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [
+     {
+      "auditNo": "2026-MF03372",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100631",
+      "companyNm": "(주)영화사 진진",
+      "companyNmEn": "JINJIN Pictures",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20100631",
+      "companyNm": "(주)영화사 진진",
+      "companyNmEn": "JINJIN Pictures",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "일케르 차탁",
+      "peopleNmEn": "Ilker Çatak"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20268701",
+    "movieNm": "옐로우 레터스: 발신인 미상",
+    "movieNmEn": "Yellow Letters",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "독일"
+     }
+    ],
+    "openDt": "20270120",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "127",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20268761": {
    "at": "2026-12-30",
    "movie": {
@@ -9505,6 +9857,301 @@
      {
       "showTypeGroupNm": "2D",
       "showTypeNm": "디지털 더빙"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20269792": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "테아 소피 로흐 내스",
+      "peopleNmEn": "Thea Sofia Loch Naess"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03257",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20139196",
+      "companyNm": "TCO(주)더콘텐츠온",
+      "companyNmEn": "THE CONTENTS ON",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20139196",
+      "companyNm": "TCO(주)더콘텐츠온",
+      "companyNmEn": "THE CONTENTS ON",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [],
+    "genres": [
+     {
+      "genreNm": "스릴러"
+     },
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20269792",
+    "movieNm": "아이스 트랩: 북극 생존",
+    "movieNmEn": "Ice Skater",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "핀란드"
+     }
+    ],
+    "openDt": "20270107",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "82",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20269879": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [
+     {
+      "auditNo": "2026-MF03623",
+      "watchGradeNm": "전체관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20204721",
+      "companyNm": "씨지브이 아이스콘",
+      "companyNmEn": "CGV ICECON",
+      "companyPartNm": "배급사"
+     }
+    ],
+    "directors": [],
+    "genres": [
+     {
+      "genreNm": "공연"
+     },
+     {
+      "genreNm": "다큐멘터리"
+     }
+    ],
+    "movieCd": "20269879",
+    "movieNm": "마침내 성리",
+    "movieNmEn": "",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "한국"
+     }
+    ],
+    "openDt": "20270113",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "92",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20269889": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "후치가미 마이",
+      "peopleNmEn": "Mai Fuchigami"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "카야노 아이",
+      "peopleNmEn": "Ai Kayano"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "오자키 마미",
+      "peopleNmEn": "Mami Ozaki"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "나카가미 이쿠미",
+      "peopleNmEn": "Ikumi Nakagami"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이구치 유카",
+      "peopleNmEn": "Yuka Iguchi"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03609",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20158370",
+      "companyNm": "(주)디스테이션",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20139757",
+      "companyNm": "(주)엔케이컨텐츠",
+      "companyNmEn": "",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "미즈시마 츠토무",
+      "peopleNmEn": "Mizushima Tsutomu"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "애니메이션"
+     }
+    ],
+    "movieCd": "20269889",
+    "movieNm": "걸즈 앤 판처 최종장 제5화",
+    "movieNmEn": "GIRLS und PANZER das FINALE: Part V",
+    "movieNmOg": "ガールズ＆パンツァー 最終章 第5話",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "20270113",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "56",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "4D",
+      "showTypeNm": "4D"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20269899": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "쿠로사와 토모요",
+      "peopleNmEn": "Tomoyo Kurosawa"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "안자이 치카",
+      "peopleNmEn": "Chika Anzai"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "아사이 아야카",
+      "peopleNmEn": "Ayaka Asai"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "토요타 모에",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "토마츠 하루카",
+      "peopleNmEn": "Haruka Tomatsu"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03570",
+      "watchGradeNm": "전체관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20188721",
+      "companyNm": "(주)삼백상회",
+      "companyNmEn": "300 & Co.",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20060029",
+      "companyNm": "미라지엔터테인먼트",
+      "companyNmEn": "",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "이시하라 타츠야",
+      "peopleNmEn": "Tatsuya Ishihara"
+     },
+     {
+      "peopleNm": "오가와 타이치",
+      "peopleNmEn": "Taichi Ogawa"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "애니메이션"
+     }
+    ],
+    "movieCd": "20269899",
+    "movieNm": "최종악장 울려라! 유포니엄 전편",
+    "movieNmEn": "Sound! Euphonium, The Final Movie Part 1",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "20270120",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "120",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
      }
     ],
     "staffs": [],
