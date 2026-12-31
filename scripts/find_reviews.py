@@ -5,6 +5,8 @@
 
 1. RSS: `설정/리뷰 사이트.md` 표의 사이트들이 새로 올린 글. 제목이 영화 제목과 맞으면 후보.
    표의 RSS 칸이 비어 있으면 사이트 첫 화면에서 RSS 주소를 찾아 본다.
+3. 네이버 검색 API (웹문서·뉴스): 한국어 제목 + "리뷰"로 찾고, 표에 있는 사이트 주소만 남긴다.
+   NAVER_CLIENT_ID, NAVER_CLIENT_SECRET 이 없으면 건너뛴다. 영화마다 NAVER_RECHECK_DAYS 동안 다시 찾지 않는다.
 2. 위키백과: TMDB 번호로 위키데이터에서 영화 문서를 찾고, 영어·한국어 위키백과 문서의
    바깥 링크 중 표에 있는 사이트 링크만 후보로 남긴다. (공식 API만 쓴다)
 
@@ -29,6 +31,8 @@ import yaml  # noqa: E402
 UA = "cinema-vault-review-finder/1.0 (https://github.com/gilin-frog; personal film site)"
 WIKI_PER_RUN = 60          # 하루에 위키백과로 확인할 영화 수
 WIKI_RECHECK_DAYS = 60     # 한 영화를 다시 확인하기까지 쉬는 날
+NAVER_PER_RUN = 60         # 하루에 네이버로 찾을 영화 수 (영화당 2번 조회, 하루 한도 25,000번)
+NAVER_RECHECK_DAYS = 30
 KST = dt.timezone(dt.timedelta(hours=9))
 # 이 사이트들은 영화 소개 페이지도 많아서, 리뷰가 있는 경로만 후보로 삼는다
 REVIEW_PATHS = {"letterboxd.com": "/journal/", "mubi.com": "/notebook/"}
@@ -259,6 +263,56 @@ def from_wiki(films, sites, seen, state, today):
     return found
 
 
+# ---- 3. 네이버 검색 ----
+def naver_search(kind, query, cid, secret):
+    url = f"https://openapi.naver.com/v1/search/{kind}.json?" + urllib.parse.urlencode(
+        {"query": query, "display": 30, "sort": "sim"})
+    req = urllib.request.Request(url, headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret,
+                                               "User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read()).get("items", [])
+
+
+def from_naver(films, sites, seen, state, today, search=None):
+    import os
+    cid = os.environ.get("NAVER_CLIENT_ID", "").strip()
+    secret = os.environ.get("NAVER_CLIENT_SECRET", "").strip()
+    if not (cid and secret) and not search:
+        print("  네이버: 키 없음, 건너뜀")
+        return {}
+    search = search or (lambda kind, q: naver_search(kind, q, cid, secret))
+    found = {}
+    checked = state.setdefault("naver_checked", {})
+    todo = []
+    for f in films:
+        name = str(f["data"].get("title_ko") or "").strip()
+        last = checked.get(f["path"].stem)
+        if len(norm(name)) < 2 or (last and (today - dt.date.fromisoformat(last)).days < NAVER_RECHECK_DAYS):
+            continue
+        todo.append(f)
+    todo.sort(key=lambda f: (not f["data"].get("in_releases"), checked.get(f["path"].stem, "")))
+    for f in todo[:NAVER_PER_RUN]:
+        name = str(f["data"]["title_ko"]).strip()
+        try:
+            for kind in ("webkr", "news"):
+                for it in search(kind, f"{name} 리뷰"):
+                    link = it.get("originallink") or it.get("link") or ""
+                    title = html.unescape(re.sub(r"<[^>]+>", "", it.get("title", ""))).strip()
+                    s = site_for(link, sites)
+                    if not s or link in seen or norm(name) not in norm(title):
+                        continue
+                    if REVIEW_PATHS.get(s["domain"]) and REVIEW_PATHS[s["domain"]] not in link:
+                        continue
+                    found.setdefault(f["path"], []).append(f"{s['name']} · {title} (네이버에서 찾음) | {link}")
+                    seen[link] = "naver"
+                time.sleep(0.2)
+            checked[f["path"].stem] = today.isoformat()
+        except Exception as err:  # noqa: BLE001
+            print(f"  네이버 검색 실패 ({name}): {err}")
+    print(f"  네이버: 영화 {min(len(todo), NAVER_PER_RUN)}편 확인, 후보 {sum(len(v) for v in found.values())}개")
+    return found
+
+
 def main(vault):
     vault = Path(vault)
     state_path = vault / "data" / "review_state.json"
@@ -273,7 +327,8 @@ def main(vault):
     today = dt.datetime.now(KST).date()
     print(f"리뷰 사이트 {len(sites)}곳, 영화 {len(films)}편")
     found = {}
-    for part in (from_rss(sites, films, seen), from_wiki(films, sites, seen, state, today)):
+    for part in (from_rss(sites, films, seen), from_wiki(films, sites, seen, state, today),
+                 from_naver(films, sites, seen, state, today)):
         for p, lines in part.items():
             found.setdefault(p, []).extend(lines)
     changed = sum(1 for p, lines in found.items() if add_candidates(p, lines))
