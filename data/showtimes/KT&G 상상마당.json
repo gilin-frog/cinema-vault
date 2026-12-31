@@ -1,87 +1,10 @@
 {
  "theater": "KT&G 상상마당",
  "source": "무비이",
- "from": "2026-12-30",
- "to": "2027-01-06",
- "fetched_at": "2026-12-30T10:00+09:00",
+ "from": "2026-12-31",
+ "to": "2027-01-07",
+ "fetched_at": "2026-12-31T10:00+09:00",
  "shows": [
-  {
-   "date": "2026-12-30",
-   "start": "10:05",
-   "end": "11:34",
-   "title": "여행과 나날",
-   "moviee_movie": "M000120499",
-   "screen": "1관",
-   "info": "조조",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-30",
-   "start": "11:50",
-   "end": "13:12",
-   "title": "파더랜드",
-   "moviee_movie": "M000122156",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-30",
-   "start": "13:30",
-   "end": "15:01",
-   "title": "크리스마스에 기적을 만날 확률",
-   "moviee_movie": "M000122117",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-30",
-   "start": "15:15",
-   "end": "16:58",
-   "title": "스윙걸즈",
-   "moviee_movie": "M000120162",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-30",
-   "start": "17:15",
-   "end": "18:26",
-   "title": "천사의 알",
-   "moviee_movie": "M000122216",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-30",
-   "start": "18:40",
-   "end": "20:13",
-   "title": "트레인스포팅",
-   "moviee_movie": "M000121831",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
-  {
-   "date": "2026-12-30",
-   "start": "20:30",
-   "end": "22:02",
-   "title": "쉘부르의 우산",
-   "moviee_movie": "M000122213",
-   "screen": "1관",
-   "info": "",
-   "format": "",
-   "seats": 76
-  },
   {
    "date": "2026-12-31",
    "start": "10:05",
