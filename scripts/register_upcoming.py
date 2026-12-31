@@ -29,7 +29,8 @@ KST = dt.timezone(dt.timedelta(hours=9))
 
 
 def get_json(params):
-    return api_get_json(KOBIS_LIST_URL, params, timeout=30)
+    # KOBIS는 결과를 movieListResult 안에 담아 준다 (12.22 정리 때 이 한 줄이 빠져 등록이 멈췄었음)
+    return api_get_json(KOBIS_LIST_URL, params, timeout=30).get("movieListResult", {})
 
 
 def window_end(today):
