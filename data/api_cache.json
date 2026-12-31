@@ -66,6 +66,125 @@
     "typeNm": "장편"
    }
   },
+  "19648075": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "이마무라 쇼헤이",
+      "peopleNmEn": "Shohei Imamura"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "19648075",
+    "movieNm": "붉은 살의",
+    "movieNmEn": "Intentions Of Murder",
+    "movieNmOg": "赤い殺意",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1964",
+    "showTm": "150",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "19688117": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "미쿠니 렌타로",
+      "peopleNmEn": "Rentaro Mikuni"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "카와라자키 초이치로",
+      "peopleNmEn": "Choichiro Kawarazaki"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2014-MF00241 ",
+      "watchGradeNm": "청소년관람불가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20101135",
+      "companyNm": "주식회사 마운틴픽쳐스",
+      "companyNmEn": "Mountain Pictures Co.,Ltd",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20101135",
+      "companyNm": "주식회사 마운틴픽쳐스",
+      "companyNmEn": "Mountain Pictures Co.,Ltd",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "이마무라 쇼헤이",
+      "peopleNmEn": "Shohei Imamura"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "19688117",
+    "movieNm": "신들의 깊은 욕망",
+    "movieNmEn": "Deep Desire of Gods",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1968",
+    "showTm": "174",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "19910234": {
    "at": "2026-12-31",
    "movie": {
@@ -276,6 +395,90 @@
     "typeNm": "장편"
    }
   },
+  "19980047": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "아소 쿠미코",
+      "peopleNmEn": "Kumiko Aso"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "카라 주로",
+      "peopleNmEn": "Juro Kara"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "에모토 아키라",
+      "peopleNmEn": "Akira Emoto"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2001-F116",
+      "watchGradeNm": "15세관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20104149",
+      "companyNm": "이마무라프로덕션",
+      "companyNmEn": "Imamura Productions [jp]",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20104035",
+      "companyNm": "(주)새롬엔터테인먼트",
+      "companyNmEn": "",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "이마무라 쇼헤이",
+      "peopleNmEn": "Shohei Imamura"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "코미디"
+     },
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "19980047",
+    "movieNm": "간장선생",
+    "movieNmEn": "Kanzo sensei",
+    "movieNmOg": "カンゾ-先生",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "20010616",
+    "prdtStatNm": "개봉",
+    "prdtYear": "1998",
+    "showTm": "117",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20050096": {
    "at": "2026-12-31",
    "movie": {
@@ -419,6 +622,69 @@
     "prdtStatNm": "기타",
     "prdtYear": "2007",
     "showTm": "139",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20080852": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "신수분",
+      "peopleNmEn": "Shufen Xin"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "",
+      "watchGradeNm": ""
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100631",
+      "companyNm": "(주)영화사 진진",
+      "companyNmEn": "JINJIN Pictures",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "허우 샤오시엔",
+      "peopleNmEn": "Hsiao-Hsien Hou"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20080852",
+    "movieNm": "연연풍진",
+    "movieNmEn": "Dust in the Wind",
+    "movieNmOg": "戀戀風塵",
+    "nations": [
+     {
+      "nationNm": "대만"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1986",
+    "showTm": "109",
     "showTypes": [
      {
       "showTypeGroupNm": "필름",
@@ -740,6 +1006,122 @@
     "typeNm": "장편"
    }
   },
+  "20101383": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "에드몽 뷰챙",
+      "peopleNmEn": "Edmond Beauchamp"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "제랄드 블랑",
+      "peopleNmEn": "Gerard Blain"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "",
+      "watchGradeNm": ""
+     }
+    ],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "클로드 샤브롤",
+      "peopleNmEn": "Claude Chabrol"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20101383",
+    "movieNm": "미남 세르쥬",
+    "movieNmEn": "Bitter Reunion",
+    "movieNmOg": "Le Beau Serge",
+    "nations": [
+     {
+      "nationNm": "프랑스"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1958",
+    "showTm": "98",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20112688": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "조지 오브라이언",
+      "peopleNmEn": "George OBrien"
+     }
+    ],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "F.W. 무르나우",
+      "peopleNmEn": "F.W. Murnau"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "멜로/로맨스"
+     },
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20112688",
+    "movieNm": "선라이즈",
+    "movieNmEn": "Sunrise: A Song of Two Humans",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "미국"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1927",
+    "showTm": "95",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20113795": {
    "at": "2026-12-31",
    "movie": {
@@ -986,6 +1368,125 @@
     "prdtStatNm": "개봉",
     "prdtYear": "1969",
     "showTm": "80",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20127402": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "이마무라 쇼헤이",
+      "peopleNmEn": "Shohei Imamura"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20127402",
+    "movieNm": "돼지와 군함",
+    "movieNmEn": "Pigs And Battleships",
+    "movieNmOg": "豚と軍艦",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1961",
+    "showTm": "108",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20128467": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "하루카와 마스미",
+      "peopleNmEn": "Masumi Harukawa"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "히다리 사치코",
+      "peopleNmEn": "Sachiko Hidari"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2014-MF00326 ",
+      "watchGradeNm": "청소년관람불가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20101135",
+      "companyNm": "주식회사 마운틴픽쳐스",
+      "companyNmEn": "Mountain Pictures Co.,Ltd",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20101135",
+      "companyNm": "주식회사 마운틴픽쳐스",
+      "companyNmEn": "Mountain Pictures Co.,Ltd",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "이마무라 쇼헤이",
+      "peopleNmEn": "Shohei Imamura"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20128467",
+    "movieNm": "일본 곤충기",
+    "movieNmEn": "The Insect Woman",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1963",
+    "showTm": "122",
     "showTypes": [
      {
       "showTypeGroupNm": "필름",
@@ -1405,6 +1906,65 @@
      {
       "showTypeGroupNm": "2D",
       "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20172166": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이즈미야 시게루",
+      "peopleNmEn": "Shigeru Izumiya"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "모모이 카오리",
+      "peopleNmEn": "Kaori Momoi"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "쿠사카리 마사오",
+      "peopleNmEn": "Masao Kusakari"
+     }
+    ],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "이마무라 쇼헤이",
+      "peopleNmEn": "Shohei Imamura"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20172166",
+    "movieNm": "에에쟈나이카",
+    "movieNmEn": "Why Not?",
+    "movieNmOg": "ええじゃなか",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1981",
+    "showTm": "151",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
      }
     ],
     "staffs": [],
@@ -3090,6 +3650,793 @@
      }
     ],
     "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20231793": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "최화란",
+      "castEn": "",
+      "peopleNm": "김향기",
+      "peopleNmEn": "KIM Hyang-gi"
+     },
+     {
+      "cast": "이완",
+      "castEn": "",
+      "peopleNm": "안동구",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "안다정",
+      "castEn": "",
+      "peopleNm": "정이랑",
+      "peopleNmEn": "JUNG Yi-rang"
+     },
+     {
+      "cast": "허정직",
+      "castEn": "",
+      "peopleNm": "고훈목",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "작업반장",
+      "castEn": "",
+      "peopleNm": "배성일",
+      "peopleNmEn": "Bae Sung Il"
+     },
+     {
+      "cast": "집주인",
+      "castEn": "",
+      "peopleNm": "하준",
+      "peopleNmEn": "HA Jun"
+     },
+     {
+      "cast": "형사 목소리",
+      "castEn": "",
+      "peopleNm": "김학수",
+      "peopleNmEn": "Kim Hak Soo"
+     },
+     {
+      "cast": "물류센터 신입 조끼남",
+      "castEn": "",
+      "peopleNm": "정찬호",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "도배 할머니",
+      "castEn": "",
+      "peopleNm": "차희",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "고객서비스 센터 직원1",
+      "castEn": "",
+      "peopleNm": "서다해",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "고객서비스 센터 직원2",
+      "castEn": "",
+      "peopleNm": "한기옥",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "고객서비스 센터 직원3",
+      "castEn": "",
+      "peopleNm": "최민지",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "중개사2",
+      "castEn": "",
+      "peopleNm": "김한상",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "중개사3",
+      "castEn": "",
+      "peopleNm": "안영채",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "국밥집 이모",
+      "castEn": "",
+      "peopleNm": "문상희",
+      "peopleNmEn": "MOON Sang-hui"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": " 2026-MF03026",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20231461",
+      "companyNm": "오프너필름",
+      "companyNmEn": "",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20100545",
+      "companyNm": "(주)명필름",
+      "companyNmEn": "Myung Films",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20242681",
+      "companyNm": "재단법인 명필름문화재단",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20253341",
+      "companyNm": "주식회사 케이티스튜디오지니",
+      "companyNmEn": "KT StudioGenie",
+      "companyPartNm": "해외세일즈사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "고형주",
+      "peopleNmEn": "GO Hyeong-ju"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "멜로/로맨스"
+     }
+    ],
+    "movieCd": "20231793",
+    "movieNm": "옆에서 숨만 쉬어도 좋아",
+    "movieNmEn": "While You′re Here",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "한국"
+     }
+    ],
+    "openDt": "20261118",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2023",
+    "showTm": "92",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [
+     {
+      "peopleNm": "이영민",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "가민채",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "문영화",
+      "peopleNmEn": "MOON Young-hwa",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "이은",
+      "peopleNmEn": "LEE Eun",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "이영민",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "가민채",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "서은정",
+      "peopleNmEn": "SEO Eun-jung",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "심재명",
+      "peopleNmEn": "Jamie SHIM",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "문영화",
+      "peopleNmEn": "MOON Young-hwa",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "이서현",
+      "peopleNmEn": "Gina S.H LEE",
+      "staffRoleNm": "프로듀서"
+     },
+     {
+      "peopleNm": "류승희",
+      "peopleNmEn": "",
+      "staffRoleNm": "라인프로듀서"
+     },
+     {
+      "peopleNm": "백지헌",
+      "peopleNmEn": "Jeeheon Baeck",
+      "staffRoleNm": "라인프로듀서"
+     },
+     {
+      "peopleNm": "지봉근",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작팀"
+     },
+     {
+      "peopleNm": "강미선",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작회계"
+     },
+     {
+      "peopleNm": "정미암",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작회계"
+     },
+     {
+      "peopleNm": "이주은",
+      "peopleNmEn": "",
+      "staffRoleNm": "데이타매니저"
+     },
+     {
+      "peopleNm": "손진우",
+      "peopleNmEn": "SON Jin-woo",
+      "staffRoleNm": "데이타매니저"
+     },
+     {
+      "peopleNm": "고형주",
+      "peopleNmEn": "GO Hyeong-ju",
+      "staffRoleNm": "시나리오(각본)"
+     },
+     {
+      "peopleNm": "김한울",
+      "peopleNmEn": "KIM Han-ul",
+      "staffRoleNm": "조감독"
+     },
+     {
+      "peopleNm": "정효정",
+      "peopleNmEn": "",
+      "staffRoleNm": "연출팀"
+     },
+     {
+      "peopleNm": "최이다",
+      "peopleNmEn": "CHOI iida",
+      "staffRoleNm": "스크립터"
+     },
+     {
+      "peopleNm": "박송이",
+      "peopleNmEn": "PARK Song-i",
+      "staffRoleNm": "스토리보드"
+     },
+     {
+      "peopleNm": "최자영",
+      "peopleNmEn": "",
+      "staffRoleNm": "현장편집"
+     },
+     {
+      "peopleNm": "황승윤",
+      "peopleNmEn": "HWANG Seung-yun",
+      "staffRoleNm": "촬영"
+     },
+     {
+      "peopleNm": "고대환",
+      "peopleNmEn": "GO Dae-hwan",
+      "staffRoleNm": "촬영"
+     },
+     {
+      "peopleNm": "이준상",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "심상영",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "진영찬",
+      "peopleNmEn": "",
+      "staffRoleNm": "그립"
+     },
+     {
+      "peopleNm": "신효문",
+      "peopleNmEn": "",
+      "staffRoleNm": "그립"
+     },
+     {
+      "peopleNm": "안우현",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수촬영"
+     },
+     {
+      "peopleNm": "현일",
+      "peopleNmEn": "Hyun il",
+      "staffRoleNm": "특수촬영"
+     },
+     {
+      "peopleNm": "남기혁",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수촬영"
+     },
+     {
+      "peopleNm": "노승회",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수촬영"
+     },
+     {
+      "peopleNm": "권중백",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영장비"
+     },
+     {
+      "peopleNm": "이종호",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영장비"
+     },
+     {
+      "peopleNm": "한두한",
+      "peopleNmEn": "",
+      "staffRoleNm": "촬영장비"
+     },
+     {
+      "peopleNm": "박명훈",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명"
+     },
+     {
+      "peopleNm": "이호정",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "박재우",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "이학준",
+      "peopleNmEn": "LEE HAK JOON",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "설승호",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "이용주",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "나상조",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "홍지성",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "이병관",
+      "peopleNmEn": "LEE Byung-kwan",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "백승민",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명팀"
+     },
+     {
+      "peopleNm": "서대식",
+      "peopleNmEn": "",
+      "staffRoleNm": "조명장비"
+     },
+     {
+      "peopleNm": "김희진",
+      "peopleNmEn": "KIM Hee-jin",
+      "staffRoleNm": "미술/프로덕션 디자인"
+     },
+     {
+      "peopleNm": "전성하",
+      "peopleNmEn": "",
+      "staffRoleNm": "미술팀"
+     },
+     {
+      "peopleNm": "양진",
+      "peopleNmEn": "",
+      "staffRoleNm": "미술팀"
+     },
+     {
+      "peopleNm": "김나혜",
+      "peopleNmEn": "",
+      "staffRoleNm": "미술팀"
+     },
+     {
+      "peopleNm": "오진택",
+      "peopleNmEn": "",
+      "staffRoleNm": "세트팀"
+     },
+     {
+      "peopleNm": "이정현",
+      "peopleNmEn": "",
+      "staffRoleNm": "세트미술팀"
+     },
+     {
+      "peopleNm": "진훈",
+      "peopleNmEn": "JIN Hoon",
+      "staffRoleNm": "소품"
+     },
+     {
+      "peopleNm": "박인성",
+      "peopleNmEn": "",
+      "staffRoleNm": "소품팀"
+     },
+     {
+      "peopleNm": "신혜원",
+      "peopleNmEn": "",
+      "staffRoleNm": "소품팀"
+     },
+     {
+      "peopleNm": "배수찬",
+      "peopleNmEn": "BAE Soochan",
+      "staffRoleNm": "동시녹음"
+     },
+     {
+      "peopleNm": "김형중",
+      "peopleNmEn": "KIM Hyungjoong",
+      "staffRoleNm": "동시녹음팀"
+     },
+     {
+      "peopleNm": "이지성",
+      "peopleNmEn": "LEE Jisung",
+      "staffRoleNm": "동시녹음팀"
+     },
+     {
+      "peopleNm": "김다정",
+      "peopleNmEn": "KIM Da-jung",
+      "staffRoleNm": "의상"
+     },
+     {
+      "peopleNm": "유다나",
+      "peopleNmEn": "",
+      "staffRoleNm": "의상팀"
+     },
+     {
+      "peopleNm": "이슬미",
+      "peopleNmEn": "",
+      "staffRoleNm": "의상팀"
+     },
+     {
+      "peopleNm": "강윤희",
+      "peopleNmEn": "KANG Yoon-hui",
+      "staffRoleNm": "분장"
+     },
+     {
+      "peopleNm": "김영신",
+      "peopleNmEn": "Kim Young-sin",
+      "staffRoleNm": "분장팀"
+     },
+     {
+      "peopleNm": "조서진",
+      "peopleNmEn": "",
+      "staffRoleNm": "분장팀"
+     },
+     {
+      "peopleNm": "최동헌",
+      "peopleNmEn": "CHOI Dong-hun",
+      "staffRoleNm": "액션/스턴트"
+     },
+     {
+      "peopleNm": "전종석",
+      "peopleNmEn": "Jeon Jong-seok",
+      "staffRoleNm": "액션/스턴트팀"
+     },
+     {
+      "peopleNm": "김동운",
+      "peopleNmEn": "",
+      "staffRoleNm": "액션/스턴트팀"
+     },
+     {
+      "peopleNm": "박대훈",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수효과"
+     },
+     {
+      "peopleNm": "박철회",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수효과팀"
+     },
+     {
+      "peopleNm": "김진규",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수효과팀"
+     },
+     {
+      "peopleNm": "김창규",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수효과팀"
+     },
+     {
+      "peopleNm": "김요한",
+      "peopleNmEn": "",
+      "staffRoleNm": "특수효과팀"
+     },
+     {
+      "peopleNm": "박경숙",
+      "peopleNmEn": "Park Kyoung Sook",
+      "staffRoleNm": "편집"
+     },
+     {
+      "peopleNm": "구자완",
+      "peopleNmEn": "",
+      "staffRoleNm": "음악"
+     },
+     {
+      "peopleNm": "문하영",
+      "peopleNmEn": "",
+      "staffRoleNm": "작사/작곡/편곡"
+     },
+     {
+      "peopleNm": "이용윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "작사/작곡/편곡"
+     },
+     {
+      "peopleNm": "구자완",
+      "peopleNmEn": "",
+      "staffRoleNm": "작사/작곡/편곡"
+     },
+     {
+      "peopleNm": "김석원",
+      "peopleNmEn": "KIM Suk-won",
+      "staffRoleNm": "사운드"
+     },
+     {
+      "peopleNm": "김석원",
+      "peopleNmEn": "KIM Suk-won",
+      "staffRoleNm": "사운드믹싱"
+     },
+     {
+      "peopleNm": "김현준",
+      "peopleNmEn": "",
+      "staffRoleNm": "사운드믹싱"
+     },
+     {
+      "peopleNm": "조민경",
+      "peopleNmEn": "",
+      "staffRoleNm": "대사"
+     },
+     {
+      "peopleNm": "강민석",
+      "peopleNmEn": "",
+      "staffRoleNm": "사운드효과"
+     },
+     {
+      "peopleNm": "유의정",
+      "peopleNmEn": "Yoo Euijung",
+      "staffRoleNm": "사운드효과"
+     },
+     {
+      "peopleNm": "이용후",
+      "peopleNmEn": "lee yonghoo",
+      "staffRoleNm": "사운드효과"
+     },
+     {
+      "peopleNm": "이지연",
+      "peopleNmEn": "LEE Ji-yeon",
+      "staffRoleNm": "폴리"
+     },
+     {
+      "peopleNm": "김현준",
+      "peopleNmEn": "",
+      "staffRoleNm": "폴리"
+     },
+     {
+      "peopleNm": "고형주",
+      "peopleNmEn": "GO Hyeong-ju",
+      "staffRoleNm": "기획"
+     },
+     {
+      "peopleNm": "지용현",
+      "peopleNmEn": "JI YONG-HYUN",
+      "staffRoleNm": "캐스팅"
+     },
+     {
+      "peopleNm": "송승환",
+      "peopleNmEn": "SONG Seung hwan",
+      "staffRoleNm": "시각효과"
+     },
+     {
+      "peopleNm": "손배호",
+      "peopleNmEn": "SON Bae-ho",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "최석원",
+      "peopleNmEn": "Choi Seok Won",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "윤정주",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이주연",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "강진권",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "김태주",
+      "peopleNmEn": "KIM Tae-joo",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이석화",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "김민지",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "최진희",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "유승연",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "정수연",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김지은",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "조아현",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "임성윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김규민",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "조윤서",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김호진",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "송한희",
+      "peopleNmEn": "",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "김설우",
+      "peopleNmEn": "Kim Seol-woo",
+      "staffRoleNm": "스틸"
+     },
+     {
+      "peopleNm": "조세훈",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "이철수",
+      "peopleNmEn": "CHEOL SU LEE",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "이석화",
+      "peopleNmEn": "",
+      "staffRoleNm": "광고동영상"
+     },
+     {
+      "peopleNm": "안소현",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정해민",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "이수련",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "조은진",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "박여주",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김혜미",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정민화",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김민호",
+      "peopleNmEn": "KIM Min-ho",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "지준수",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정근욱",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정동호",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "권용채",
+      "peopleNmEn": "",
+      "staffRoleNm": "캐스팅"
+     },
+     {
+      "peopleNm": "문영화",
+      "peopleNmEn": "MOON Young-hwa",
+      "staffRoleNm": "기획"
+     }
+    ],
     "typeNm": "장편"
    }
   },

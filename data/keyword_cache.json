@@ -926,6 +926,16 @@
   ],
   "year": 2026
  },
+ "tmdb:1125315": {
+  "kobis_genres": [
+   "멜로/로맨스"
+  ],
+  "tmdb_genres": [
+   "Romance"
+  ],
+  "tmdb_keywords": [],
+  "year": 2025
+ },
  "tmdb:1134463": {
   "kobis_genres": [
    "드라마",
@@ -4418,7 +4428,8 @@
    "social criticism",
    "introspective",
    "welder",
-   "filmmaker"
+   "filmmaker",
+   "psychological drama"
   ],
   "year": 2026
  },
@@ -5373,6 +5384,14 @@
   "tmdb_keywords": [],
   "year": 2026
  },
+ "tmdb:1801638": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": 2022
+ },
  "tmdb:1803870": {
   "kobis_genres": [
    "애니메이션"
@@ -5421,6 +5440,12 @@
    "ancient temple"
   ],
   "year": 1999
+ },
+ "tmdb:1857091": {
+  "kobis_genres": [],
+  "tmdb_genres": [],
+  "tmdb_keywords": [],
+  "year": null
  },
  "tmdb:1888939": {
   "kobis_genres": [
@@ -5544,6 +5569,23 @@
   ],
   "tmdb_keywords": [],
   "year": 2011
+ },
+ "tmdb:2": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Drama",
+   "Romance",
+   "Crime"
+  ],
+  "tmdb_keywords": [
+   "prison",
+   "underdog",
+   "helsinki, finland",
+   "factory worker",
+   "prisoner",
+   "falling in love"
+  ],
+  "year": 1988
  },
  "tmdb:209274": {
   "kobis_genres": [
@@ -5948,6 +5990,35 @@
    "independent film"
   ],
   "year": 2015
+ },
+ "tmdb:31104": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Crime",
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "japan",
+   "gangster",
+   "yakuza",
+   "u.s. navy",
+   "gang rape",
+   "poverty",
+   "prostitution",
+   "hoodlum",
+   "forced prostitution",
+   "post war japan",
+   "pimps",
+   "port city",
+   "japanese new wave",
+   "naval base",
+   "pigs",
+   "sailors",
+   "local criminals"
+  ],
+  "year": 1961
  },
  "tmdb:31262": {
   "kobis_genres": [
@@ -6451,6 +6522,64 @@
   ],
   "year": 1970
  },
+ "tmdb:42718": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "based on novel or book",
+   "film in film",
+   "osaka, japan",
+   "japanese new wave",
+   "carp"
+  ],
+  "year": 1966
+ },
+ "tmdb:42984": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "adultery",
+   "japan",
+   "prostitute",
+   "buddhism",
+   "parent child relationship",
+   "confession",
+   "brothel",
+   "pregnancy",
+   "greed",
+   "commune",
+   "cynicism",
+   "family relationships",
+   "poverty",
+   "prostitution",
+   "lust",
+   "freeze frame",
+   "incest",
+   "starvation",
+   "prostitution ring",
+   "1920s",
+   "1940s",
+   "1950s",
+   "1960s",
+   "1910s",
+   "1930s",
+   "serf",
+   "spanning generations",
+   "breastfeeding",
+   "abusive stepfather",
+   "political allegory",
+   "taisho period"
+  ],
+  "year": 1963
+ },
  "tmdb:431492": {
   "kobis_genres": [
    "드라마"
@@ -6556,6 +6685,23 @@
   ],
   "year": 1998
  },
+ "tmdb:45996": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "taiwan",
+   "mining town",
+   "taipei",
+   "20th century",
+   "admiring"
+  ],
+  "year": 1986
+ },
  "tmdb:461291": {
   "kobis_genres": [
    "공포(호러)"
@@ -6591,6 +6737,25 @@
    "complicity"
   ],
   "year": 2023
+ },
+ "tmdb:4689": {
+  "kobis_genres": [],
+  "tmdb_genres": [
+   "Action",
+   "Drama",
+   "Thriller"
+  ],
+  "tmdb_keywords": [
+   "factory",
+   "kidnapping",
+   "kidney transplant ",
+   "revenge",
+   "disability",
+   "radical politics",
+   "south korea",
+   "organ trafficking"
+  ],
+  "year": 2002
  },
  "tmdb:47002": {
   "kobis_genres": [],
@@ -6728,6 +6893,19 @@
   "tmdb_keywords": [],
   "year": 2018
  },
+ "tmdb:49571": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "adultery",
+   "japanese new wave"
+  ],
+  "year": 1964
+ },
  "tmdb:503919": {
   "kobis_genres": [],
   "tmdb_genres": [
@@ -6753,6 +6931,32 @@
    "1890s"
   ],
   "year": 2019
+ },
+ "tmdb:50696": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "japan",
+   "pacific island",
+   "incest",
+   "remote island",
+   "tropical island",
+   "japanese family",
+   "japanese folklore",
+   "japanese mythology",
+   "tribal people",
+   "sexual exploitation",
+   "isolated island",
+   "brother sister relationship",
+   "industrialization",
+   "farmers exploitation",
+   "creation myths"
+  ],
+  "year": 1968
  },
  "tmdb:508": {
   "kobis_genres": [],
@@ -6877,6 +7081,28 @@
    "short film"
   ],
   "year": 2017
+ },
+ "tmdb:5562": {
+  "kobis_genres": [
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama"
+  ],
+  "tmdb_keywords": [
+   "friendship",
+   "baby",
+   "france",
+   "pregnancy",
+   "pastor",
+   "disabled child",
+   "alcoholism",
+   "rural area",
+   "illness",
+   "childhood friends",
+   "brawl"
+  ],
+  "year": 1959
  },
  "tmdb:55847": {
   "kobis_genres": [
@@ -7084,6 +7310,34 @@
   ],
   "year": 1996
  },
+ "tmdb:631": {
+  "kobis_genres": [
+   "멜로/로맨스",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Drama",
+   "Romance"
+  ],
+  "tmdb_keywords": [
+   "adultery",
+   "lake",
+   "love triangle",
+   "pig",
+   "marriage crisis",
+   "country life",
+   "indian summer ",
+   "redemption",
+   "rural area",
+   "black and white",
+   "storm",
+   "silent film",
+   "farmer",
+   "troubled marriage",
+   "german expressionism"
+  ],
+  "year": 1927
+ },
  "tmdb:634807": {
   "kobis_genres": [
    "드라마",
@@ -7250,6 +7504,19 @@
    "human connection in film"
   ],
   "year": 2025
+ },
+ "tmdb:68528": {
+  "kobis_genres": [
+   "코미디",
+   "드라마"
+  ],
+  "tmdb_genres": [
+   "Comedy",
+   "Drama",
+   "History"
+  ],
+  "tmdb_keywords": [],
+  "year": 1998
  },
  "tmdb:687163": {
   "kobis_genres": [
