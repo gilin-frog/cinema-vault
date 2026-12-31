@@ -55,3 +55,27 @@ def read_notes(vault, kind):
         if not isinstance(data, dict):
             data = {}
         yield path.stem, jsonable(data), body
+
+
+# ---- 자동으로 만든 초안 기억 (지운 초안을 다시 만들지 않으려고) ----
+# data/auto_made.json = {"titles": [...], "codes": [...], "programs": {"극장|기획전": [영화...]}}
+def load_made(vault):
+    import json
+    from pathlib import Path
+    p = Path(vault) / "data" / "auto_made.json"
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        d = {}
+    return {"titles": set(d.get("titles", [])), "codes": set(d.get("codes", [])),
+            "programs": {k: set(v) for k, v in (d.get("programs") or {}).items()}}
+
+
+def save_made(vault, made):
+    import json
+    from pathlib import Path
+    p = Path(vault) / "data" / "auto_made.json"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    out = {"titles": sorted(made["titles"]), "codes": sorted(made["codes"]),
+           "programs": {k: sorted(v) for k, v in sorted(made["programs"].items())}}
+    p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

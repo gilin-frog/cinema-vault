@@ -96,6 +96,9 @@ def main(vault):
     vault = Path(vault)
     films_dir = vault / "films"
     seen = known_titles(films_dir)
+    from vaultlib import load_made, save_made
+    made_before = load_made(vault)
+    seen |= made_before["titles"]   # 예전에 만들었다가 주인이 지운 초안은 다시 만들지 않는다
     found = {}
     for path in sorted((vault / "data" / "showtimes").glob("*.json")):
         if path.name.startswith("_"):
@@ -121,6 +124,8 @@ def main(vault):
             continue
         path.write_text(NOTE.format(title=json.dumps(title, ensure_ascii=False), year=year or "", first=first), encoding="utf-8")
         made.append(title)
+        made_before["titles"].add(norm(title))
+    save_made(vault, made_before)
     for t in made:
         print(f"new: {t}")
     print(f"registered {len(made)} films")

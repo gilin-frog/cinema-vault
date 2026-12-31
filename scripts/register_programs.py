@@ -130,6 +130,8 @@ def main(vault):
     links = film_links(vault / "films")
     seen = collect(vault / "data" / "showtimes")
     existing = load_programs(programs_dir)
+    from vaultlib import load_made, save_made
+    made_before = load_made(vault)
     made, updated = [], []
 
     for theater, films in sorted(seen.items()):
@@ -148,11 +150,16 @@ def main(vault):
             if norm(link) in approved_films:
                 continue
             entries.setdefault(link, []).extend(d for d in dates if d)
+        draft = next(((p, d, b) for p, d, b in mine if d.get("approved") is not True), None)
+        proposed = made_before["programs"].setdefault(key, set())
+        if not draft:
+            # 초안이 없으면: 예전 초안에 들어갔던 영화는 주인이 지운 것이므로 다시 넣지 않는다
+            entries = {k: v for k, v in entries.items() if norm(k) not in proposed}
         if not entries:
             continue
+        proposed.update(norm(k) for k in entries)
         dates = sorted(d for ds in entries.values() for d in ds)
 
-        draft = next(((p, d, b) for p, d, b in mine if d.get("approved") is not True), None)
         if draft:
             path, data, body = draft
             old = list(data.get("films") or [])
@@ -189,6 +196,7 @@ def main(vault):
         path.write_text(dump(data, BODY), encoding="utf-8")
         made.append(path.name)
 
+    save_made(vault, made_before)
     print(f"기획전 초안 새로 만듦 {len(made)}개, 갱신 {len(updated)}개")
     for n in made + updated:
         print(" -", n)
