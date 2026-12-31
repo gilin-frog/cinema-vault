@@ -29,8 +29,6 @@ jobs:
         env:
           KOBIS_API_KEY: ${{ secrets.KOBIS_API_KEY }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
-          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         run: |
           pip install pyyaml
           # 한 단계가 실패해도(예: KOBIS 응답 지연) 나머지 단계는 계속 돌고, 실패는 경고로 남긴다
