@@ -66,6 +66,75 @@
     "typeNm": "장편"
    }
   },
+  "20050096": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "부바 바이야르",
+      "peopleNmEn": "Buba Bayour"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "파하드 케라만드",
+      "peopleNmEn": "Farhad Kheradmand"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "K97-76",
+      "watchGradeNm": "12세 미만인 자는 관람할 수 없는 등급"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100132",
+      "companyNm": "㈜영화사 백두대간",
+      "companyNmEn": "BaekDu-DaeGan Flims Co. Ltd",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "압바스 키아로스타미",
+      "peopleNmEn": "Abbas Kiarostami"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "다큐멘터리"
+     }
+    ],
+    "movieCd": "20050096",
+    "movieNm": "그리고 삶은 계속된다",
+    "movieNmEn": "And Life Goes on...",
+    "movieNmOg": "Zendegi va digar hich",
+    "nations": [
+     {
+      "nationNm": "이란"
+     }
+    ],
+    "openDt": "19980314",
+    "prdtStatNm": "개봉",
+    "prdtYear": "1991",
+    "showTm": "94",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
   "20080897": {
    "at": "2026-12-30",
    "movie": {
@@ -248,6 +317,117 @@
     "prdtStatNm": "기타",
     "prdtYear": "1961",
     "showTm": "94",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20124427": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "에리카 보크",
+      "peopleNmEn": "Erika Bok"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "야노스 데르즈시",
+      "peopleNmEn": "Janos Derzsi"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2012-F76",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100652",
+      "companyNm": "(재)전주국제영화제조직위원회",
+      "companyNmEn": "Jeonju International Film Festival",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20203281",
+      "companyNm": "(주)에이유앤씨",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20100652",
+      "companyNm": "(재)전주국제영화제조직위원회",
+      "companyNmEn": "Jeonju International Film Festival",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20203281",
+      "companyNm": "(주)에이유앤씨",
+      "companyNmEn": "",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20061718",
+      "companyNm": "찬란",
+      "companyNmEn": "Challan Film",
+      "companyPartNm": "수입사"
+     },
+     {
+      "companyCd": "20111472",
+      "companyNm": "(주)51k",
+      "companyNmEn": "",
+      "companyPartNm": "공동제공"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "벨라 타르",
+      "peopleNmEn": "Bela Tarr"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20124427",
+    "movieNm": "토리노의 말",
+    "movieNmEn": "The Turin Horse",
+    "movieNmOg": "A torinói ló",
+    "nations": [
+     {
+      "nationNm": "헝가리"
+     },
+     {
+      "nationNm": "프랑스"
+     },
+     {
+      "nationNm": "독일"
+     },
+     {
+      "nationNm": "스위스"
+     },
+     {
+      "nationNm": "미국"
+     }
+    ],
+    "openDt": "20120223",
+    "prdtStatNm": "개봉",
+    "prdtYear": "2011",
+    "showTm": "155",
     "showTypes": [
      {
       "showTypeGroupNm": "필름",
@@ -514,6 +694,63 @@
     "prdtStatNm": "기타",
     "prdtYear": "1994",
     "showTm": "439",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "필름",
+      "showTypeNm": "필름"
+     },
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20147517": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "미츠이시 켄",
+      "peopleNmEn": "Ken Mitsuishi"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "이사야마 히로코",
+      "peopleNmEn": "Hiroko Isayama"
+     }
+    ],
+    "audits": [],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "아오야마 신지",
+      "peopleNmEn": "Shinji Aoyama"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "범죄"
+     }
+    ],
+    "movieCd": "20147517",
+    "movieNm": "헬프리스",
+    "movieNmEn": "Helpless",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "일본"
+     }
+    ],
+    "openDt": "",
+    "prdtStatNm": "기타",
+    "prdtYear": "1996",
+    "showTm": "80",
     "showTypes": [
      {
       "showTypeGroupNm": "필름",
@@ -2516,6 +2753,441 @@
     "typeNm": "장편"
    }
   },
+  "20244181": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "김대중",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "내레이션",
+      "castEn": "",
+      "peopleNm": "장현성",
+      "peopleNmEn": "JANG Hyun-sung"
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "한홍구",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "변영주",
+      "peopleNmEn": "BYUN Young-joo"
+     },
+     {
+      "cast": "인터뷰 출연",
+      "castEn": "",
+      "peopleNm": "문동환",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "추미애",
+      "peopleNmEn": ""
+     },
+     {
+      "cast": "인터뷰 출연",
+      "castEn": "",
+      "peopleNm": "한완상",
+      "peopleNmEn": ""
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF03495",
+      "watchGradeNm": "12세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100545",
+      "companyNm": "(주)명필름",
+      "companyNmEn": "Myung Films",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20191402",
+      "companyNm": "(주)시네마6411",
+      "companyNmEn": "",
+      "companyPartNm": "제작사"
+     },
+     {
+      "companyCd": "20242681",
+      "companyNm": "재단법인 명필름문화재단",
+      "companyNmEn": "",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20110922",
+      "companyNm": "(주)아이오케이이엔엠",
+      "companyNmEn": "",
+      "companyPartNm": "제공"
+     },
+     {
+      "companyCd": "20100545",
+      "companyNm": "(주)명필름",
+      "companyNmEn": "Myung Films",
+      "companyPartNm": "제공"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "정성훈",
+      "peopleNmEn": "JEONG Seong-hoon"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "다큐멘터리"
+     }
+    ],
+    "movieCd": "20244181",
+    "movieNm": "대통령 김대중",
+    "movieNmEn": "President Kim Dae Jung",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "한국"
+     }
+    ],
+    "openDt": "20260106",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2026",
+    "showTm": "95",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [
+     {
+      "peopleNm": "인병훈",
+      "peopleNmEn": "IN Byung-hoon",
+      "staffRoleNm": "촬영"
+     },
+     {
+      "peopleNm": "박재인",
+      "peopleNmEn": "PARK Jae-in",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "민환기",
+      "peopleNmEn": "MIN Hwan-ki",
+      "staffRoleNm": "연출팀"
+     },
+     {
+      "peopleNm": "박명진",
+      "peopleNmEn": "",
+      "staffRoleNm": "연출팀"
+     },
+     {
+      "peopleNm": "모진수",
+      "peopleNmEn": "MO Jinsu",
+      "staffRoleNm": "조감독"
+     },
+     {
+      "peopleNm": "김지수",
+      "peopleNmEn": "",
+      "staffRoleNm": "조감독"
+     },
+     {
+      "peopleNm": "정성훈",
+      "peopleNmEn": "JEONG Seong-hoon",
+      "staffRoleNm": "시나리오(각본)"
+     },
+     {
+      "peopleNm": "강미선",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작회계"
+     },
+     {
+      "peopleNm": "이도희",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작팀"
+     },
+     {
+      "peopleNm": "심재명",
+      "peopleNmEn": "Jamie SHIM",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "이은",
+      "peopleNmEn": "LEE Eun",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "최낙용",
+      "peopleNmEn": "",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "정성훈",
+      "peopleNmEn": "JEONG Seong-hoon",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "이은",
+      "peopleNmEn": "LEE Eun",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "최낙용",
+      "peopleNmEn": "",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "정대훈",
+      "peopleNmEn": "Chung Dae-hun",
+      "staffRoleNm": "투자"
+     },
+     {
+      "peopleNm": "김석원",
+      "peopleNmEn": "KIM Suk-won",
+      "staffRoleNm": "사운드"
+     },
+     {
+      "peopleNm": "정용진",
+      "peopleNmEn": "JEONG Yong-jin",
+      "staffRoleNm": "음악"
+     },
+     {
+      "peopleNm": "정성훈",
+      "peopleNmEn": "JEONG Seong-hoon",
+      "staffRoleNm": "편집"
+     },
+     {
+      "peopleNm": "모진수",
+      "peopleNmEn": "MO Jinsu",
+      "staffRoleNm": "편집"
+     },
+     {
+      "peopleNm": "오정옥",
+      "peopleNmEn": "OH Jung-ok, OH Cheong-ok",
+      "staffRoleNm": "촬영팀"
+     },
+     {
+      "peopleNm": "박봉남",
+      "peopleNmEn": "Park Bong-Nam",
+      "staffRoleNm": "연출팀"
+     },
+     {
+      "peopleNm": "이재윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "이창준",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "이동근",
+      "peopleNmEn": "LEE Dong-keun",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "안소현",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "이수련",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "조은진",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "박여주",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김혜미",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정민화",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "김민호",
+      "peopleNmEn": "KIM Min-ho",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "지준수",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정근욱",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "변영철",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "정동호",
+      "peopleNmEn": "",
+      "staffRoleNm": "배급진행"
+     },
+     {
+      "peopleNm": "최낙용",
+      "peopleNmEn": "",
+      "staffRoleNm": "기타"
+     },
+     {
+      "peopleNm": "이은",
+      "peopleNmEn": "LEE Eun",
+      "staffRoleNm": "기타"
+     },
+     {
+      "peopleNm": "심재명",
+      "peopleNmEn": "Jamie SHIM",
+      "staffRoleNm": "기타"
+     },
+     {
+      "peopleNm": "김수빈",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "이희윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "예고편"
+     },
+     {
+      "peopleNm": "최지웅",
+      "peopleNmEn": "CHOI Jee-woong",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "박동우",
+      "peopleNmEn": "Park Dong-u",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "이동형",
+      "peopleNmEn": "",
+      "staffRoleNm": "광고디자인"
+     },
+     {
+      "peopleNm": "최진희",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김민지",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김호진",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "조윤서",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김규민",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "임성윤",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "조아현",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "김지은",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "정수연",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     },
+     {
+      "peopleNm": "달시 파켓",
+      "peopleNmEn": "Darcy Paquet",
+      "staffRoleNm": "기타"
+     },
+     {
+      "peopleNm": "이석화",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이도희",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "김태주",
+      "peopleNmEn": "KIM Tae-joo",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "강진권",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "이주연",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "손효정",
+      "peopleNmEn": "Son",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "윤정주",
+      "peopleNmEn": "",
+      "staffRoleNm": "홍보/마케팅 진행"
+     },
+     {
+      "peopleNm": "김형희",
+      "peopleNmEn": "KIM Hyung-hee",
+      "staffRoleNm": "DI팀"
+     },
+     {
+      "peopleNm": "유승연",
+      "peopleNmEn": "",
+      "staffRoleNm": "온라인마케팅"
+     }
+    ],
+    "typeNm": "장편"
+   }
+  },
   "20244607": {
    "at": "2026-12-30",
    "movie": {
@@ -2705,6 +3377,71 @@
     "prdtStatNm": "개봉예정",
     "prdtYear": "2024",
     "showTm": "110",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [],
+    "typeNm": "장편"
+   }
+  },
+  "20246317": {
+   "at": "2026-12-31",
+   "movie": {
+    "actors": [
+     {
+      "cast": "",
+      "castEn": "",
+      "peopleNm": "자오 타오",
+      "peopleNmEn": "Tao Zhao"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": " 2026-MF01181",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [
+     {
+      "companyCd": "20100827",
+      "companyNm": "(주)에스와이코마드",
+      "companyNmEn": "SYcomad",
+      "companyPartNm": "배급사"
+     },
+     {
+      "companyCd": "20100827",
+      "companyNm": "(주)에스와이코마드",
+      "companyNmEn": "SYcomad",
+      "companyPartNm": "수입사"
+     }
+    ],
+    "directors": [
+     {
+      "peopleNm": "지아 장 커",
+      "peopleNmEn": "Zhang Ke Jia"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "드라마"
+     }
+    ],
+    "movieCd": "20246317",
+    "movieNm": "풍류일대",
+    "movieNmEn": "Caught by the Tides",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "중국"
+     }
+    ],
+    "openDt": "20261231",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2024",
+    "showTm": "111",
     "showTypes": [
      {
       "showTypeGroupNm": "2D",

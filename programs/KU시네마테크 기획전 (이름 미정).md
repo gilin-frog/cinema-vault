@@ -3,7 +3,7 @@ type: "program"
 kind: "기획전"
 title: "KU시네마테크 기획전 (이름 미정)"
 start: 2026-12-24
-end: 2026-12-29
+end: 2027-01-01
 theaters:
   - "[[KU시네마테크]]"
 films:

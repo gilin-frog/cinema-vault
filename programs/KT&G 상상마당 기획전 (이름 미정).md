@@ -3,7 +3,7 @@ type: "program"
 kind: "기획전"
 title: "KT&G 상상마당 기획전 (이름 미정)"
 start: 2026-12-24
-end: 2026-12-26
+end: 2027-01-03
 theaters:
   - "[[KT&G 상상마당]]"
 films:
