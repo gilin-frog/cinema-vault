@@ -1850,7 +1850,7 @@
    }
   },
   "20161523": {
-   "at": "2026-12-23",
+   "at": "2027-01-01",
    "movie": {
     "actors": [
      {
@@ -4514,6 +4514,126 @@
       "peopleNm": "김대현",
       "peopleNmEn": "KIM Dae-hyun",
       "staffRoleNm": "시나리오(각본)"
+     }
+    ],
+    "typeNm": "장편"
+   }
+  },
+  "20234715": {
+   "at": "2027-01-01",
+   "movie": {
+    "actors": [
+     {
+      "cast": "홍샤인",
+      "castEn": "HONG Shine",
+      "peopleNm": "홍샤인",
+      "peopleNmEn": "HONG Shine"
+     },
+     {
+      "cast": "마승길",
+      "castEn": "MA Seunggil",
+      "peopleNm": "마승길",
+      "peopleNmEn": "MA Seung-gil"
+     }
+    ],
+    "audits": [
+     {
+      "auditNo": "2026-MF00225",
+      "watchGradeNm": "15세이상관람가"
+     }
+    ],
+    "companys": [],
+    "directors": [
+     {
+      "peopleNm": "구파수 륜호이",
+      "peopleNmEn": "GUPASU Ryunhoi"
+     }
+    ],
+    "genres": [
+     {
+      "genreNm": "다큐멘터리"
+     },
+     {
+      "genreNm": "SF"
+     },
+     {
+      "genreNm": "공연"
+     }
+    ],
+    "movieCd": "20234715",
+    "movieNm": "소리굴다리",
+    "movieNmEn": "Sorigouldari: The Sound Underpass",
+    "movieNmOg": "",
+    "nations": [
+     {
+      "nationNm": "한국"
+     }
+    ],
+    "openDt": "20270127",
+    "prdtStatNm": "개봉예정",
+    "prdtYear": "2023",
+    "showTm": "66",
+    "showTypes": [
+     {
+      "showTypeGroupNm": "2D",
+      "showTypeNm": "디지털"
+     }
+    ],
+    "staffs": [
+     {
+      "peopleNm": "신부연",
+      "peopleNmEn": "SHIN Bu-yeon",
+      "staffRoleNm": "제작"
+     },
+     {
+      "peopleNm": "신부연",
+      "peopleNmEn": "SHIN Bu-yeon",
+      "staffRoleNm": "프로듀서"
+     },
+     {
+      "peopleNm": "구파수 륜호이",
+      "peopleNmEn": "GUPASU Ryunhoi",
+      "staffRoleNm": "시나리오(각본)"
+     },
+     {
+      "peopleNm": "구파수 륜호이",
+      "peopleNmEn": "GUPASU Ryunhoi",
+      "staffRoleNm": "촬영"
+     },
+     {
+      "peopleNm": "신부연",
+      "peopleNmEn": "SHIN Bu-yeon",
+      "staffRoleNm": "미술/프로덕션 디자인"
+     },
+     {
+      "peopleNm": "구파수 륜호이",
+      "peopleNmEn": "GUPASU Ryunhoi",
+      "staffRoleNm": "미술/프로덕션 디자인"
+     },
+     {
+      "peopleNm": "구파수 륜호이",
+      "peopleNmEn": "GUPASU Ryunhoi",
+      "staffRoleNm": "편집"
+     },
+     {
+      "peopleNm": "신부연",
+      "peopleNmEn": "SHIN Bu-yeon",
+      "staffRoleNm": "편집"
+     },
+     {
+      "peopleNm": "홍샤인",
+      "peopleNmEn": "HONG Shine",
+      "staffRoleNm": "음악"
+     },
+     {
+      "peopleNm": "마승길",
+      "peopleNmEn": "MA Seung-gil",
+      "staffRoleNm": "음악"
+     },
+     {
+      "peopleNm": "정보라",
+      "peopleNmEn": "Jung Bora",
+      "staffRoleNm": "배급진행"
      }
     ],
     "typeNm": "장편"

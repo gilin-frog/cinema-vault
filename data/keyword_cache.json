@@ -1358,6 +1358,19 @@
   ],
   "year": 2026
  },
+ "tmdb:1172555": {
+  "kobis_genres": [
+   "다큐멘터리",
+   "SF",
+   "공연"
+  ],
+  "tmdb_genres": [
+   "Science Fiction",
+   "Documentary"
+  ],
+  "tmdb_keywords": [],
+  "year": 2027
+ },
  "tmdb:1182861": {
   "kobis_genres": [
    "드라마",
@@ -4653,8 +4666,7 @@
   "tmdb_keywords": [
    "anthology",
    "filmmaking",
-   "anniversary",
-   "cinema"
+   "anniversary"
   ],
   "year": 2026
  },
@@ -6866,20 +6878,27 @@
   "tmdb_keywords": [
    "friendship",
    "southern usa",
+   "racial segregation",
    "based on true story",
    "road trip",
    "racism",
+   "class differences",
    "pianist",
    "driver",
    "lgbt",
+   "racial prejudice",
    "road movie",
    "music tour",
    "1960s",
+   "jim crow laws",
    "roadtrip",
    "gay theme",
    "feelgood",
    "grand",
-   "appreciative"
+   "deep south",
+   "appreciative",
+   "racial inequality",
+   "jim crow era"
   ],
   "year": 2018
  },
